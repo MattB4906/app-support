@@ -1,1 +1,77 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="How FixtureLane handles preferences, optional location access, iCloud sync and support requests."><title>Privacy — FixtureLane</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="./">FixtureLane</a><nav aria-label="Main navigation"><a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header><main><div class="eyebrow">Privacy policy · 26 October 2026</div><h1>Your settings and your privacy.</h1><p class="lead">FixtureLane is developed by Matteo Benvenuti. You do not need a FixtureLane account to use the app.</p><h2>Preferences and iCloud</h2><p>Your competition choices, their order and the services selected for each country are saved on your device. When iCloud is available, these preferences and the revision information needed to merge edits are stored in your private iCloud key-value store. FixtureLane’s developer does not receive access to that store.</p><p>The active home base, date, filters and location preference remain local to each device. The app does not ask for or store streaming-service passwords or payment details.</p><h2>Optional location</h2><p>With your permission, FixtureLane uses approximate foreground location to determine local game times and estimate viewing availability. It does not request background location. Coordinates and the derived location are kept in memory rather than written into schedule caches or synced preferences.</p><p>The operating system’s geocoding service may process coordinates to provide a city, postal code and time zone. For supported local coverage checks, the app sends a postal code to the relevant coverage service. It does not send your coordinates to the sports-listing and coverage sites.</p><p>You can disable location in Your setup or in your device’s privacy settings. The schedule remains available using your device’s time zone and selected home base; some local coverage checks will be unavailable.</p><h2>Listing requests and external services</h2><p>FixtureLane retrieves schedules and viewing information from external websites and network services. Requests identify the requested competition, event or date and include standard connection information such as your IP address. Postal-code lookups additionally include the requested postal code.</p><p>Some listings are read through temporary embedded web sessions. Those pages can load scripts and resources operated by their providers. Embedded sessions use nonpersistent website storage, but external operators may keep network, security or access logs according to their own policies. FixtureLane’s developer does not control their retention practices.</p><p>Opening a viewing option takes you to another app or website. Its account, subscription, location and privacy rules apply there.</p><h2>Advertising and analytics</h2><p>FixtureLane has no advertising placements, analytics SDK or advertising-identifier collection of its own. It does not sell personal information. This does not prevent independent websites contacted by the app from processing the network requests described above.</p><h2>Cached information</h2><p>Schedules, programme listings and coverage data may be cached locally to improve refreshes and allow previously loaded information to remain visible. Personal coordinates and postal-code lookup results are not written into those caches. Uninstalling the app removes its local data; private iCloud preferences may remain in your iCloud account.</p><h2>Support messages</h2><p>If you email support, the email address, message and attachments you send are used to investigate and respond. They are processed by the email provider and retained as needed to resolve the issue and maintain support records. You may request deletion of support correspondence by emailing the address below. Please avoid sending sensitive information.</p><h2>Your choices</h2><p>You can edit competition and service selections in the app, disable location access, and manage iCloud access through your device settings. The developer cannot access or erase your private iCloud preferences. To ask about support correspondence or other information you supplied directly, contact support.</p><h2>This website</h2><p>These support pages contain no forms, advertising or analytics scripts. The hosting service processes ordinary network requests and may retain operational and security logs.</p><h2>Contact and updates</h2><p>Privacy questions and requests can be sent to <a href="mailto:matteo.benvenuti3399@gmail.com">matteo.benvenuti3399@gmail.com</a>. This policy may be updated when the app’s behaviour changes; the date above identifies the current revision.</p></main><footer><span>© 2026 Matteo Benvenuti</span><a href="./">Help & support</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="How FixtureLane handles preferences, optional location, outside services, Live Activities, widgets, iCloud and support requests.">
+  <title>Privacy — FixtureLane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./">FixtureLane</a><nav aria-label="Main navigation"><a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header>
+<main>
+<div class="eyebrow">Privacy policy · 1 December 2026</div>
+<h1>Your settings and your privacy.</h1>
+<p class="lead">FixtureLane is developed by Matteo Benvenuti. You do not need a FixtureLane account. The app has no advertising, analytics or tracking.</p>
+
+<h2>Preferences and iCloud</h2>
+<p>FixtureLane stores your competition choices and order, services for each country, Open with choices and followed teams on your device. If iCloud sync is available, the app copies changes to your private iCloud key-value store with a device identifier and revision information so your devices can merge edits.</p>
+<p>Follow live choices include games you start or stop following. The app expires those choices two days after the scheduled start and removes expired entries during sync. When Live Activities are enabled, the app also shares each device’s Live Activity start token, device identifier, push environment, app language and last update time with your other devices through the same private store. A token entry expires 90 days after its last update and is removed during sync. FixtureLane’s developer does not receive the contents of that store. The live-score server receives certain start tokens as described below.</p>
+<p>The active home base, language, location setting, VPN suggestions, Live Activities and widgets, and background refresh settings stay on each device. FixtureLane does not ask for or store streaming-service passwords or payment details.</p>
+
+<h2>Optional location</h2>
+<p>Use approximate location in Your setup is off by default. If you turn it on and grant permission, FixtureLane requests reduced accuracy while the app is in use. The app uses it to show local game times, estimate which games are shown in your area and help choose a VPN server city to suggest. It gives the position to Apple’s geocoder, which can return a city, postal code and time zone. FixtureLane does not request background location or write device coordinates or postal codes to its app caches or iCloud. The derived time zone can be part of a schedule cache key.</p>
+<p>In the United States, when the app obtains a five-digit ZIP code and you have selected a supported league and its matching US service, FixtureLane sends that ZIP code to the league’s blackout lookup. If VPN suggestions are enabled and the app finds a restricted viewing option for an eligible game, it can also send the ZIP codes of up to three candidate server cities per relevant league. The leagues’ lookups receive the ZIP codes. Device coordinates go to Apple’s geocoder.</p>
+
+<h2>Services the app contacts</h2>
+<p>App and browser requests carry ordinary connection information, including an IP address and a user agent. The service operators process these requests under their own policies and may keep access or security logs.</p>
+<ul>
+<li><strong>ESPN sports data</strong> (site.api.espn.com) receives requests by competition, date, team or game for schedules, scores, game details, standings and team lists. Widgets also read ESPN scores. ESPN’s image host (a.espncdn.com) receives requests identifying the team logos to display.</li>
+<li><strong>Apple</strong> handles the geocoder, iCloud and push delivery. In the foreground the app also uses the Apple TV web catalogue (uts-api.itunes.apple.com, with settings from tv.apple.com). It searches by team or event name to find US viewing links.</li>
+<li><strong>JustWatch Sports</strong> (sports.justwatch.com) receives requests for country, competition and event pages. The app looks up saved foreign service regions even when the active home base is the US. It also looks up links for US Peacock and Paramount+ options.</li>
+<li><strong>RaiPlay</strong> (www.raiplay.it) receives requests by guide channel and date if RaiPlay is saved for Italy.</li>
+<li><strong>League lookups</strong> at content.mlb.com, api-web.nhle.com and content-api-prod.nba.com receive the ZIP codes described above. The MLB restrictions file at paywall.mlbstatic.com and the NBA and WNBA League Pass pages at nba.com and wnba.com are read without sending ZIP codes to those pages.</li>
+<li><strong>506sports.com</strong> supplies NFL maps when location is on and the NFL is selected. The app compares an eligible map with the area and, for VPN suggestions, candidate city positions on the device. The map request does not include those positions.</li>
+</ul>
+<p>Some foreground pages open off screen in temporary web views. The app copies 506sports map images, reads JustWatch competition listings missing from direct responses near kickoff or when requested, and clicks Formula 1 session tabs to read offers. These views run the sites’ scripts and load their resources. Cookies or other website data used during those views are not kept in persistent storage. Optional background listing refresh uses direct requests for schedules and eligible listings and can update widgets. iOS controls its timing.</p>
+<p>To choose an app or website for a service button, FixtureLane can ask iOS whether the service’s app is installed. That result stays on the device. Opening the service takes you to its app or website, where its account, location and privacy rules apply.</p>
+
+<h2>Live Activities, widgets and the live-score server</h2>
+<p>FixtureLane uses a Cloudflare Worker to coordinate Live Activities and prompt widgets to refresh. The Worker receives the following information.</p>
+<ul>
+<li>The game ID, push environment and app protocol version when the foreground app requests a broadcast channel to start, schedule or reconnect a Live Activity.</li>
+<li>Game ID, protocol version, push environment and device tokens with app language when an eligible manual Follow live choice starts a game on other registered devices using the same iCloud account. A cancellation request can include this device’s token.</li>
+<li>On iOS and iPadOS 26 or later, the token and push environment for placed widgets and up to 12 game IDs to watch per request. Removal requests also identify the games to drop.</li>
+</ul>
+<p>The server stores game records, including game identifiers, current game data and APNs channel identifiers. A queued start token is kept until sent or discarded, usually around kickoff. Retries can take longer. A shortened hash of the token can remain with the game record until cleanup to prevent duplicate starts. Widget registrations expire 12 hours after the last accepted registration and are deleted during cleanup, or earlier if removed. The Worker holds IP addresses and counters temporarily in memory to rate-limit an address on each Worker instance. The Worker code does not persist IP addresses to storage or log them.</p>
+<p>FixtureLane does not collect a name, account or contact details to run this service. Apple delivers Live Activity game data and localized start alerts to eligible devices. Cross-device start alerts include a title and body and omit a sound field. Widget push sends a reload signal. The widgets then fetch updated scores.</p>
+
+<h2>Cached information</h2>
+<p>The app caches schedules, listings, links and coverage data for faster refreshes and to keep earlier information available. During housekeeping, the app removes source feed files older than seven days and eligible schedule and listing cache files older than 14 days. Some caches, including saved NFL maps and listing routes, follow separate rules. Listing and link entries age out of normal use after about six hours under their reuse rules. Logo files in shared app and widget storage are refreshed when requested after 14 days and pruned if they have not been refreshed in 60 days.</p>
+<p>Deleting the app removes its local app data. Private iCloud entries can remain in your account.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li><strong>Use approximate location</strong> (Your setup &gt; Location &amp; times). Turning it off stops new location readings, ZIP checks and map loads. A map load already in progress can finish, and previously loaded NFL maps can still be used where applicable. You can also manage the permission in your device’s settings.</li>
+<li><strong>Show VPN suggestions</strong> (Your setup &gt; VPN suggestions). Turning it off hides city hints and stops new candidate-city ZIP requests. A request already in progress can finish.</li>
+<li><strong>Live Activities and widgets</strong> (Your setup &gt; Live games). Turning it off ends local Live Activities, puts placed widgets in their off state and asks the server to remove existing widget registrations when needed. A cross-device start already queued on the server may still be sent. Stopping Follow live for that game requests cancellation.</li>
+<li><strong>Background listing refresh</strong> (Your setup &gt; Automatic updates). Turning it off cancels scheduled background refresh requests. A refresh already in progress can finish.</li>
+<li><strong>Competitions and Streaming services</strong>. Removing a league or the US service its ZIP lookup requires prevents new checks for that league once the change takes effect.</li>
+<li><strong>iCloud</strong>. Manage access in your device’s settings. The developer cannot erase your private iCloud data.</li>
+</ul>
+
+<h2>Advertising and analytics</h2>
+<p>FixtureLane has no advertising, analytics SDK or advertising identifier. FixtureLane does not sell personal information.</p>
+
+<h2>Support messages</h2>
+<p>If you email support, we use the address, message and attachments you send to investigate and respond. The email provider processes those messages. We retain them as needed to resolve the issue and keep support records. You can ask us to delete your support correspondence. Please avoid sending sensitive information.</p>
+
+<h2>This website</h2>
+<p>These pages contain no forms, advertising or analytics scripts. The hosting provider processes network requests and may keep operational and security logs.</p>
+
+<h2>Contact and updates</h2>
+<p>Send privacy questions and requests through the <a href="../">support contact</a>. The date at the top of this page identifies the policy revision.</p>
+</main>
+<footer><span>© 2026 Matteo Benvenuti</span><a href="./">Help &amp; support</a></footer>
+</body>
+</html>
