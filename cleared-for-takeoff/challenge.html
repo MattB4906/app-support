@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="description" content="Cleared for Takeoff: Rivals friend challenge"><title>Challenge — Cleared for Takeoff: Rivals</title>
+<script>
+// Page text grouped for 9-language localization (it, es, fr, de, pt-BR, ja, ko, zh-Hans).
+var STRINGS={
+ en:{title:'Beat this race',code:'Challenge code',open:'Open in the app',openHint:'If the app doesn’t open, open Cleared for Takeoff first and return to this link.',manual:'How challenges work',step1:'Open Cleared for Takeoff on your iPhone or iPad.',step2:'Tap Open in the app to load the exact airport, weather, and rivals.',step3:'Enter your airline name and beat the benchmark.',noApp:'Don’t have the app?',store:'Get it on the App Store',noCode:'This link has no valid challenge code. Ask your friend to share the challenge again.',help:'Help & support',privacy:'Privacy policy',points:'points',shift:'min shift',beatTime:'Beat time',beatScore:'Beat score'},
+ it:{title:'Batti questa gara',code:'Codice sfida',open:'Apri nell’app',openHint:'Se l’app non si apre, apri prima Cleared for Takeoff e torna su questo link.',manual:'Come funziona la sfida',step1:'Apri Cleared for Takeoff sul tuo iPhone o iPad.',step2:'Tocca Apri nell’app per caricare aeroporto, meteo e avversari identici.',step3:'Inserisci il nome della tua compagnia e supera il risultato.',noApp:'Non hai l’app?',store:'Scaricala dall’App Store',noCode:'Questo link non contiene un codice sfida valido. Chiedi al tuo amico di condividere di nuovo la sfida.',help:'Aiuto e supporto',privacy:'Informativa privacy',points:'punti',shift:'min turno',beatTime:'Tempo da battere',beatScore:'Punteggio da battere'},
+ es:{title:'Supera esta carrera',code:'Código de desafío',open:'Abrir en la app',openHint:'Si la app no se abre, abre primero Cleared for Takeoff y vuelve a este enlace.',manual:'Cómo funciona el desafío',step1:'Abre Cleared for Takeoff en tu iPhone o iPad.',step2:'Toca Abrir en la app para cargar el mismo aeropuerto, clima y rivales.',step3:'Escribe el nombre de tu aerolínea y supera la marca.',noApp:'¿No tienes la app?',store:'Consíguela en el App Store',noCode:'Este enlace no tiene un código de desafío válido. Pide a tu amigo que vuelva a compartir el desafío.',help:'Ayuda y soporte',privacy:'Política de privacidad',points:'puntos',shift:'min turno',beatTime:'Tiempo a batir',beatScore:'Puntuación a batir'},
+ fr:{title:'Battez cette course',code:'Code de défi',open:'Ouvrir dans l’app',openHint:'Si l’app ne s’ouvre pas, ouvrez d’abord Cleared for Takeoff puis revenez sur ce lien.',manual:'Comment fonctionne le défi',step1:'Ouvrez Cleared for Takeoff sur votre iPhone ou iPad.',step2:'Touchez Ouvrir dans l’app pour charger exactement le même aéroport, la météo et les rivaux.',step3:'Saisissez le nom de votre compagnie et battez le score.',noApp:'Vous n’avez pas l’app ?',store:'Téléchargez-la sur l’App Store',noCode:'Ce lien ne contient pas de code de défi valide. Demandez à votre ami de partager le défi à nouveau.',help:'Aide et assistance',privacy:'Politique de confidentialité',points:'points',shift:'min service',beatTime:'Temps à battre',beatScore:'Score à battre'},
+ de:{title:'Schlage dieses Rennen',code:'Herausforderungscode',open:'In der App öffnen',openHint:'Wenn sich die App nicht öffnet, öffne zuerst Cleared for Takeoff und kehre zu diesem Link zurück.',manual:'So funktioniert die Herausforderung',step1:'Öffne Cleared for Takeoff auf deinem iPhone oder iPad.',step2:'Tippe auf In der App öffnen, um Flughafen, Wetter und Gegner zu laden.',step3:'Gib deinen Airline-Namen ein und unterbiete die Marke.',noApp:'Du hast die App noch nicht?',store:'Hol sie dir im App Store',noCode:'Dieser Link enthält keinen gültigen Herausforderungscode. Bitte deinen Freund, den Link erneut zu teilen.',help:'Hilfe & Support',privacy:'Datenschutzerklärung',points:'Punkte',shift:'Min. Schicht',beatTime:'Zielzeit',beatScore:'Zielpunktzahl'},
+ 'pt-BR':{title:'Vença esta corrida',code:'Código de desafio',open:'Abrir no app',openHint:'Se o app não abrir, abra primeiro o Cleared for Takeoff e volte a este link.',manual:'Como funciona o desafio',step1:'Abra o Cleared for Takeoff no seu iPhone ou iPad.',step2:'Toque em Abrir no app para carregar o mesmo aeroporto, clima e rivais.',step3:'Digite o nome da sua companhia e supere a marca.',noApp:'Ainda não tem o app?',store:'Baixe na App Store',noCode:'Este link não tem um código de desafio válido. Peça para seu amigo compartilhar novamente.',help:'Ajuda e suporte',privacy:'Política de privacidade',points:'pontos',shift:'min turno',beatTime:'Tempo a vencer',beatScore:'Pontos a vencer'},
+ ja:{title:'このレースに挑戦',code:'チャレンジコード',open:'アプリで開く',openHint:'アプリが開かない場合は、先にCleared for Takeoffを開いてからこのリンクに戻ってください。',manual:'チャレンジの方法',step1:'iPhoneまたはiPadでCleared for Takeoffを開きます。',step2:'「アプリで開く」をタップして同じ空港・天候・ライバルを読み込みます。',step3:'航空会社名を入力して記録に挑戦します。',noApp:'アプリをお持ちでないですか？',store:'App Storeで入手',noCode:'このリンクには有効なチャレンジコードが含まれていません。友達にもう一度共有してもらってください。',help:'ヘルプとサポート',privacy:'プライバシーポリシー',points:'ポイント',shift:'分シフト',beatTime:'目標タイム',beatScore:'目標スコア'},
+ ko:{title:'이 레이스에 도전하기',code:'도전 코드',open:'앱에서 열기',openHint:'앱이 열리지 않으면 먼저 Cleared for Takeoff를 연 뒤 이 링크로 돌아오세요.',manual:'도전 방법',step1:'iPhone 또는 iPad에서 Cleared for Takeoff를 엽니다.',step2:'앱에서 열기를 눌러 같은 공항, 날씨, 경쟁사를 불러옵니다.',step3:'항공사 이름을 입력하고 기록에 도전하세요.',noApp:'아직 앱이 없나요?',store:'App Store에서 받기',noCode:'이 링크에는 올바른 도전 코드가 없어요. 친구에게 링크를 다시 공유해 달라고 하세요.',help:'도움말 및 지원',privacy:'개인정보 처리방침',points:'점',shift:'분 근무',beatTime:'목표 시간',beatScore:'목표 점수'},
+ 'zh-Hans':{title:'挑战这场比赛',code:'挑战代码',open:'在应用中打开',openHint:'如果应用没有打开，请先打开 Cleared for Takeoff 再返回此链接。',manual:'挑战说明',step1:'在 iPhone 或 iPad 上打开 Cleared for Takeoff。',step2:'轻点“在应用中打开”以载入相同的机场、天气和对手。',step3:'输入航空公司名称并打破纪录。',noApp:'还没有应用？',store:'在 App Store 获取',noCode:'此链接没有有效的挑战代码。请让好友重新分享挑战链接。',help:'帮助与支持',privacy:'隐私政策',points:'分',shift:'分钟班次',beatTime:'目标用时',beatScore:'目标分数'}
+};
+</script>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#102b43;font:16px/1.7 system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:40px 24px}h1{font-size:32px;line-height:1.2;margin:24px 0}h2{font-size:21px;margin:28px 0 8px}p{margin:12px 0;overflow-wrap:anywhere}a{color:#226b80;text-decoration:underline}ol{margin:12px 0;padding-left:24px}footer{margin-top:40px;padding-top:20px;border-top:1px solid #d9e1e6}
+.code{margin:16px 0 8px}.code span{display:block;font-size:14px;color:#64788c}.code strong{display:inline-block;margin-top:4px;padding:12px 18px;border-radius:13px;background:#071e37;color:#fff6e6;font-size:22px;letter-spacing:.06em;font-variant-numeric:tabular-nums;word-break:break-all}
+.summary{margin:10px 0 4px;font-weight:600;color:#102b43}
+.open{display:inline-flex;align-items:center;justify-content:center;min-height:50px;margin-top:12px;padding:12px 22px;border-radius:13px;background:#071e37;color:#fff9ec;font-weight:600;text-decoration:none}.hint{font-size:14px;color:#64788c}[hidden]{display:none!important}</style></head>
+<body><main><a href="./support.html">Cleared for Takeoff: Rivals</a><h1 data-t="title">Beat this race</h1>
+<section id="with-code" hidden><p class="summary" id="summary"></p><p class="code"><span data-t="code">Challenge code</span><strong id="code"></strong></p><p><a class="open" id="open" href="#" data-t="open">Open in the app</a></p><p class="hint" data-t="openHint">If the app doesn’t open, open Cleared for Takeoff first and return to this link.</p></section>
+<p id="no-code" data-t="noCode">This link has no valid challenge code. Ask your friend to share the challenge again.</p>
+<section><h2 data-t="manual">How challenges work</h2><ol><li data-t="step1">Open Cleared for Takeoff on your iPhone or iPad.</li><li data-t="step2">Tap Open in the app to load the exact airport, weather, and rivals.</li><li data-t="step3">Enter your airline name and beat the benchmark.</li></ol></section>
+<section><h2 data-t="noApp">Don’t have the app?</h2><p><a href="https://apps.apple.com/app/id6826722649" data-t="store">Get it on the App Store</a></p></section>
+<footer><a href="./support.html" data-t="help">Help & support</a> · <a href="./privacy.html" data-t="privacy">Privacy policy</a></footer></main>
+<script>
+// Reads the challenge code from the address fragment (#C1-... to #C4-...), which browsers never send to the server.
+// C3 and C4 play on a re-laid map, which only the four large classic airports (indexes 1, 3, 5, 8) can have.
+// Validates syntax, FNV-1a 20-bit checksum, airport bounds, and parameter ranges before enabling the app button.
+(function(){
+ var langs=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']),lang=null;
+ for(var i=0;i<langs.length&&!lang;i++){
+  var parts=String(langs[i]||'').toLowerCase().replace(/_/g,'-').split('-'),primary=parts[0],rest=parts.slice(1),pick=null;
+  if(primary==='en')pick='en';else if(primary==='pt')pick='pt-BR';
+  else if(primary==='zh'){if(!rest.length||rest.some(function(p){return ['hans','cn','sg','my'].indexOf(p)>=0;}))pick='zh-Hans';}
+  else for(var key in STRINGS)if(key.toLowerCase()===primary)pick=key;
+  if(pick&&STRINGS[pick])lang=pick;
+ }
+ lang=lang||'en';
+ var s=STRINGS[lang],nodes=document.querySelectorAll('[data-t]');document.documentElement.lang=lang;
+ for(var j=0;j<nodes.length;j++){var k=nodes[j].getAttribute('data-t');if(s[k]||STRINGS.en[k])nodes[j].textContent=s[k]||STRINGS.en[k];}
+ if(s.title)document.title=s.title+' — Cleared for Takeoff: Rivals';
+
+ var AIRPORTS=[
+  {short:'Alder Cove',maxPlayers:10},{short:'Redstone',maxPlayers:6},{short:'Vespera Bay',maxPlayers:8},{short:'Lumen Coast',maxPlayers:8},{short:'Boreal Ridge',maxPlayers:9},
+  {short:'Solstice Gateway',maxPlayers:8},{short:'Cindervale',maxPlayers:8},{short:'Halcyon Strait',maxPlayers:10},{short:'Atlas Meridian',maxPlayers:10},{short:'Zenith Crown',maxPlayers:10}
+ ];
+ function fnv1a20(text){
+  var h=2166136261;
+  for(var idx=0;idx<text.length;idx++){h^=text.charCodeAt(idx);h=Math.imul(h,16777619);}
+  var folded=(((h>>>20)^h)&0xfffff).toString(36).toUpperCase();
+  while(folded.length<4)folded='0'+folded;
+  return folded;
+ }
+ function parseBase36(part,min,max){
+  if(!/^[0-9A-Z]+$/.test(part))return null;
+  var n=parseInt(part,36);
+  if(isNaN(n)||n<min||n>max||n.toString(36).toUpperCase()!==part)return null;
+  return n;
+ }
+ function formatTime(sec){var m=Math.floor(sec/60),rem=sec%60;return m+':'+(rem<10?'0'+rem:String(rem));}
+
+ var raw=String(location.hash||'').slice(1).toUpperCase();
+ var m=/^C[1-4]-([0-9])-([RT])([1-5])([1-9])-([0-9A-Z]+)-([0-9A-Z]+)-([0-9A-Z]+)-([0-9A-Z]{4})$/.exec(raw);
+ if(raw.length<=48&&m){
+  var prefix=raw.slice(0,-5),chk=m[8],airport=AIRPORTS[Number(m[1])],mode=m[2],rivals=Number(m[4]);
+  var seed=parseBase36(m[6],1,4294967295);
+  var param=mode==='T'?parseBase36(m[5],8,15):parseBase36(m[5],25,1000);
+  var bench=parseBase36(m[7],1,mode==='T'?9999:7200);
+  var validShift=mode!=='T'||[8,10,12,15].indexOf(param)>=0;
+  if(chk===fnv1a20(prefix)&&airport&&!(raw.startsWith('C2-')&&m[1]==='0')&&!(/^C[34]-/.test(raw)&&['1','3','5','8'].indexOf(m[1])<0)&&rivals>=1&&rivals<airport.maxPlayers&&seed!==null&&param!==null&&bench!==null&&validShift){
+   document.getElementById('code').textContent=raw;
+   document.getElementById('summary').textContent=airport.short+' · '+(mode==='T'?(param+' '+(s.shift||STRINGS.en.shift)+' · '+(s.beatScore||STRINGS.en.beatScore)+': '+bench+' '+(s.points||STRINGS.en.points)):(param+' '+(s.points||STRINGS.en.points)+' · '+(s.beatTime||STRINGS.en.beatTime)+': '+formatTime(bench)));
+   document.getElementById('open').setAttribute('href','clearedfortakeoff://challenge/'+raw);
+   document.getElementById('with-code').hidden=false;
+   document.getElementById('no-code').hidden=true;
+  }
+ }
+})();
+</script></body></html>
