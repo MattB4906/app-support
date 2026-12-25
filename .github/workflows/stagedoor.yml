@@ -6,12 +6,21 @@ on:
     paths: ['.github/workflows/stagedoor.yml', '.github/stagedoor/**', 'stagedoor/shows.json']
 permissions:
   contents: read
+concurrency:
+  group: stagedoor-programmes
+  cancel-in-progress: false
+
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 .github/stagedoor/validate.py stagedoor/shows.json
+      - run: python3 -m pip install --disable-pip-version-check beautifulsoup4==4.14.3
+      - name: Check both cities and collect public performances
+        run: |
+          python3 -u .github/stagedoor/refresh.py
+          python3 .github/stagedoor/validate.py stagedoor/shows.json
+          git diff --stat -- stagedoor/shows.json
