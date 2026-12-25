@@ -168,7 +168,7 @@ def zarzuela(reader, today):
                 stage = "teatro-de-la-zarzuela-ambigu" if section == "ambigu" else "teatro-de-la-zarzuela"
                 return run(text(card.h3), stage, days, genre, shop_link(page, ".descripcionWrapper .contButton a[href]"), url)
 
-            yield from each(index.select("li:has(h3.titulo a)") if index else [], read)
+            yield from each([li for li in index.select("li") if li.select_one("h3.titulo a")] if index else [], read)
 
 
 def mixed_case(title, page):

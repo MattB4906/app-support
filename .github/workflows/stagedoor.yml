@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m pip install --disable-pip-version-check beautifulsoup4==4.14.3
+      - run: python3 -m pip install --disable-pip-version-check beautifulsoup4==4.14.3 soupsieve==4.1.6
       - name: Test the extractors and publication checks
         working-directory: .github/stagedoor
         run: |
