@@ -70,7 +70,8 @@ def validate_town(city, seen):
     venues = {v["id"] for v in city["theatres"]}
     require(len(venues) == len(city["theatres"]), "repeated venue")
     for v in city["theatres"]:
-        require(set(v) == {"id", "name", "latitude", "longitude", "site"}, "unexpected venue fields")
+        require(set(v) - {"town"} == {"id", "name", "latitude", "longitude", "site"}, "unexpected venue fields")
+        require("town" not in v or re.fullmatch(r"[^<>\n]{2,60}", v["town"]), "invalid town of a venue")
         require(
             abs(v["latitude"] - city["latitude"]) < 1 and abs(v["longitude"] - city["longitude"]) < 1.3,
             "venue is far from its town",
@@ -135,7 +136,8 @@ def validate_show(s, venues, seen, town):
 
 def late(data, days, today):
     """The towns whose last good check is more than `days` old. Their programmes stay published; the run only ends in red."""
-    return [t["id"] for t in data["towns"] if (today - date.fromisoformat(t["updated"])).days > days]
+    there = {t["id"] for t in data["towns"]}
+    return [t["id"] for t in data["towns"] if (today - date.fromisoformat(t["updated"])).days > days] + [t for t in TOWNS if t not in there]
 
 
 if __name__ == "__main__":

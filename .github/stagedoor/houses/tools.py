@@ -35,8 +35,9 @@ def key(title):
     return re.sub("[^a-z0-9]+", "-", plain).strip("-")
 
 
-def venue(id, name, latitude, longitude, site):
-    return dict(id=id, name=name, latitude=latitude, longitude=longitude, site=site)
+def venue(id, name, latitude, longitude, site, town=None):
+    """`town` only for a house that lies in another place than the town of its module: Pasadena, not Los Angeles."""
+    return dict(id=id, name=name, latitude=latitude, longitude=longitude, site=site, **({"town": town} if town else {}))
 
 
 def month(word, language):

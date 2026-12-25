@@ -6,7 +6,7 @@ The read-only job runs offline tests, checks existing performances and adds show
 
 ## Each town for itself
 
-Every town has its own check date, minimum confirmation rate and change limits. A town that cannot be checked keeps its last good programme with its old date, and the others are published. In a town of `houses/`, each theatre is also judged for itself: one that suddenly shows less than 60 % of its known runs counts as broken, and its runs stay for up to 14 days. pending.json keeps the last confirmation of every such run, so refreshing the rest of the town cannot extend that. Cancelled and expired entries are removed. The run stops without publishing only if no town could be checked or the whole file is invalid. It ends in red, after publishing, when a town has not been checked for more than four days.
+Every town has its own check date, minimum confirmation rate and change limits. A town that cannot be checked keeps its last good programme with its old date, for each run up to 14 days, and the others are published. In a town of `houses/`, each theatre is also judged for itself: one that suddenly shows less than 60 % of its known runs counts as broken, and its runs stay for up to 14 days. The same holds for runs that are missing while any page of the theatre gave no answer: only a programme read without gaps takes a run away. pending.json keeps the last confirmation of every such run, so refreshing the rest of the town cannot extend that. Cancelled and expired entries are removed. The run stops without publishing only if no town could be checked or the whole file is invalid. After 25 minutes it asks no further pages and publishes what it has. It ends in red, after publishing, when a town has not been checked for more than four days or is missing.
 
 A second job validates the data, commits only the programme and its pending dates, requests a Pages build if needed and checks the public URL. A concurrent change to the updater or list stops publication. See the run summary for exceptions.
 
@@ -16,6 +16,7 @@ A second job validates the data, commits only the programme and its pending date
 
 1. Read the theatre's robots.txt and terms. Leave out houses that refuse, ask for written consent or block automatic requests.
 2. Add `houses/<town>.py` with the same names as `houses/newyork.py`: ID, TOWN, PAGES, TICKETS, DELAYS, NOTES, SOURCES. PAGES and TICKETS hold one exact form of address per host. robots.txt is read again on every run.
+   A house in another place than the town, such as Pasadena, names it as the last value of `venue`: the app shows it.
 3. `python3 try_town.py <town>` reads it without publishing. Compare every run with the theatre's page.
 4. Add saved examples to test_refresh.py, run `python3 credits.py` for the support page, then the tests.
 

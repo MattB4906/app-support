@@ -7285,35 +7285,40 @@
           "name": "Pasadena Playhouse",
           "latitude": 34.1456,
           "longitude": -118.1369,
-          "site": "https://www.pasadenaplayhouse.org"
+          "site": "https://www.pasadenaplayhouse.org",
+          "town": "Pasadena"
         },
         {
           "id": "a-noise-within",
           "name": "A Noise Within",
           "latitude": 34.15,
           "longitude": -118.0813,
-          "site": "https://www.anoisewithin.org"
+          "site": "https://www.anoisewithin.org",
+          "town": "Pasadena"
         },
         {
           "id": "la-mirada-theatre",
           "name": "La Mirada Theatre for the Performing Arts",
           "latitude": 33.8962,
           "longitude": -118.0099,
-          "site": "https://lamiradatheatre.gov"
+          "site": "https://lamiradatheatre.gov",
+          "town": "La Mirada"
         },
         {
           "id": "carpenter-center",
           "name": "Carpenter Performing Arts Center",
           "latitude": 33.7881,
           "longitude": -118.1119,
-          "site": "https://musical.org"
+          "site": "https://musical.org",
+          "town": "Long Beach"
         },
         {
           "id": "south-coast-repertory",
           "name": "South Coast Repertory",
           "latitude": 33.6921,
           "longitude": -117.8824,
-          "site": "https://www.scr.org"
+          "site": "https://www.scr.org",
+          "town": "Costa Mesa"
         },
         {
           "id": "odyssey-theatre",
@@ -7327,7 +7332,8 @@
           "name": "Antaeus Theatre Company",
           "latitude": 34.1462,
           "longitude": -118.2548,
-          "site": "https://antaeus.org"
+          "site": "https://antaeus.org",
+          "town": "Glendale"
         },
         {
           "id": "fountain-theatre",
@@ -7369,14 +7375,16 @@
           "name": "BroadStage",
           "latitude": 34.0229,
           "longitude": -118.4899,
-          "site": "https://broadstage.org"
+          "site": "https://broadstage.org",
+          "town": "Santa Monica"
         },
         {
           "id": "the-soraya",
           "name": "The Soraya",
           "latitude": 34.2417,
           "longitude": -118.5283,
-          "site": "https://thesoraya.org"
+          "site": "https://thesoraya.org",
+          "town": "Northridge"
         }
       ],
       "shows": [
@@ -11108,7 +11116,8 @@
           "name": "Fonderie Limone",
           "latitude": 45.0052,
           "longitude": 7.6662,
-          "site": "https://www.teatrostabiletorino.it"
+          "site": "https://www.teatrostabiletorino.it",
+          "town": "Moncalieri"
         },
         {
           "id": "teatro-regio-torino",
@@ -11143,7 +11152,8 @@
           "name": "Teatro della Concordia",
           "latitude": 45.1166,
           "longitude": 7.625,
-          "site": "https://www.teatrodellaconcordia.it"
+          "site": "https://www.teatrodellaconcordia.it",
+          "town": "Venaria Reale"
         }
       ],
       "shows": [
@@ -12748,14 +12758,16 @@
           "name": "Teatro Toniolo",
           "latitude": 45.49349,
           "longitude": 12.23947,
-          "site": "https://www.dalvivoeventi.it"
+          "site": "https://www.dalvivoeventi.it",
+          "town": "Mestre"
         },
         {
           "id": "teatro-corso-mestre",
           "name": "Teatro Corso",
           "latitude": 45.4904,
           "longitude": 12.2441,
-          "site": "https://www.dalvivoeventi.it"
+          "site": "https://www.dalvivoeventi.it",
+          "town": "Mestre"
         }
       ],
       "shows": [

@@ -125,7 +125,7 @@ SOURCES = [
     ),
     Source(
         "dalvivo",
-        [venue("teatro-toniolo", "Teatro Toniolo", 45.49349, 12.23947, DALVIVO), venue("teatro-corso-mestre", "Teatro Corso", 45.4904, 12.2441, DALVIVO)],
+        [venue("teatro-toniolo", "Teatro Toniolo", 45.49349, 12.23947, DALVIVO, "Mestre"), venue("teatro-corso-mestre", "Teatro Corso", 45.4904, 12.2441, DALVIVO, "Mestre")],
         dalvivo,
     ),
 ]

@@ -16,10 +16,16 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 35
+    outputs:
+      base: ${{ steps.base.outputs.commit }}
     steps:
+      # A run that waited for another one starts from what that one published.
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           persist-credentials: false
+      - id: base
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - run: python3 -m pip install --disable-pip-version-check beautifulsoup4==4.14.3 soupsieve==4.1.6
       - name: Test the extractors and publication checks
         working-directory: .github/stagedoor
@@ -53,22 +59,29 @@ jobs:
       pages: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/download-artifact@v4
         with:
           name: checked-programme
           path: ${{ runner.temp }}/checked
       - name: Validate the data and publish only the programme and its check dates
+        env:
+          BASE: ${{ needs.collect.outputs.base }}
         run: |
           python3 .github/stagedoor/validate.py "$RUNNER_TEMP/checked/shows.json"
           cp "$RUNNER_TEMP/checked/shows.json" stagedoor/shows.json
           cp "$RUNNER_TEMP/checked/pending.json" .github/stagedoor/pending.json
           git add -- stagedoor/shows.json .github/stagedoor/pending.json
+          # Nothing to do when this very list is there already, as after "Re-run failed jobs".
           if ! git diff --cached --quiet; then
+            git diff --quiet "$BASE" HEAD -- stagedoor/shows.json .github/stagedoor .github/workflows/stagedoor.yml
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Refresh StageDoor programmes"
             git fetch --no-tags origin main
-            git diff --quiet "$GITHUB_SHA" origin/main -- stagedoor/shows.json .github/stagedoor .github/workflows/stagedoor.yml
+            git diff --quiet "$BASE" origin/main -- stagedoor/shows.json .github/stagedoor .github/workflows/stagedoor.yml
             git rebase origin/main
             git push origin HEAD:main
           fi

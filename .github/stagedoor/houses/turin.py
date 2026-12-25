@@ -297,7 +297,7 @@ SOURCES = [
         [
             venue("teatro-carignano", "Teatro Carignano", 45.0693, 7.6846, STABILE),
             venue("teatro-gobetti", "Teatro Gobetti", 45.0694, 7.6914, STABILE),
-            venue("fonderie-limone", "Fonderie Limone", 45.0052, 7.6662, STABILE),
+            venue("fonderie-limone", "Fonderie Limone", 45.0052, 7.6662, STABILE, "Moncalieri"),
         ],
         stabile,
     ),
@@ -305,5 +305,5 @@ SOURCES = [
     Source("alfieri-torino", [venue("teatro-alfieri-torino", "Teatro Alfieri", 45.0699, 7.6771, ALFIERI)], operator(ALFIERI, "teatro-alfieri-torino")),
     Source("gioiello-torino", [venue("teatro-gioiello-torino", "Teatro Gioiello", 45.0572, 7.6624, GIOIELLO)], operator(GIOIELLO, "teatro-gioiello-torino")),
     Source("astra-torino", [venue("teatro-astra-torino", "Teatro Astra", 45.0773, 7.6502, ASTRA)], astra),
-    Source("concordia-venaria", [venue("teatro-della-concordia-venaria", "Teatro della Concordia", 45.1166, 7.6250, CONCORDIA)], concordia),
+    Source("concordia-venaria", [venue("teatro-della-concordia-venaria", "Teatro della Concordia", 45.1166, 7.6250, CONCORDIA, "Venaria Reale")], concordia),
 ]

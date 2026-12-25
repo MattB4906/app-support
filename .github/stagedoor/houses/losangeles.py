@@ -404,13 +404,13 @@ def soraya(reader, today):
 
 
 SOURCES = [
-    Source("pasadena-playhouse", [venue("pasadena-playhouse", "Pasadena Playhouse", 34.1456, -118.1369, PLAYHOUSE)], playhouse),
-    Source("a-noise-within", [venue("a-noise-within", "A Noise Within", 34.15, -118.0813, NOISE)], noise),
-    Source("la-mirada", [venue("la-mirada-theatre", "La Mirada Theatre for the Performing Arts", 33.8962, -118.0099, MIRADA)], la_mirada),
-    Source("musical-theatre-west", [venue("carpenter-center", "Carpenter Performing Arts Center", 33.7881, -118.1119, WEST)], west),
-    Source("south-coast-repertory", [venue("south-coast-repertory", "South Coast Repertory", 33.6921, -117.8824, SCR)], south_coast),
+    Source("pasadena-playhouse", [venue("pasadena-playhouse", "Pasadena Playhouse", 34.1456, -118.1369, PLAYHOUSE, "Pasadena")], playhouse),
+    Source("a-noise-within", [venue("a-noise-within", "A Noise Within", 34.15, -118.0813, NOISE, "Pasadena")], noise),
+    Source("la-mirada", [venue("la-mirada-theatre", "La Mirada Theatre for the Performing Arts", 33.8962, -118.0099, MIRADA, "La Mirada")], la_mirada),
+    Source("musical-theatre-west", [venue("carpenter-center", "Carpenter Performing Arts Center", 33.7881, -118.1119, WEST, "Long Beach")], west),
+    Source("south-coast-repertory", [venue("south-coast-repertory", "South Coast Repertory", 33.6921, -117.8824, SCR, "Costa Mesa")], south_coast),
     Source("odyssey", [venue("odyssey-theatre", "Odyssey Theatre", 34.0422, -118.4397, ODYSSEY)], odyssey),
-    Source("antaeus", [venue("antaeus-theatre", "Antaeus Theatre Company", 34.1462, -118.2548, ANTAEUS)], antaeus),
+    Source("antaeus", [venue("antaeus-theatre", "Antaeus Theatre Company", 34.1462, -118.2548, ANTAEUS, "Glendale")], antaeus),
     Source("fountain", [venue("fountain-theatre", "Fountain Theatre", 34.0952, -118.2999, FOUNTAIN)], fountain),
     Source("redcat", [venue("redcat", "REDCAT", 34.0551, -118.2505, REDCAT)], redcat),
     Source(
@@ -422,6 +422,6 @@ SOURCES = [
         ],
         cap,
     ),
-    Source("broadstage", [venue("broadstage", "BroadStage", 34.0229, -118.4899, BROAD)], broad_stage),
-    Source("the-soraya", [venue("the-soraya", "The Soraya", 34.2417, -118.5283, SORAYA)], soraya),
+    Source("broadstage", [venue("broadstage", "BroadStage", 34.0229, -118.4899, BROAD, "Santa Monica")], broad_stage),
+    Source("the-soraya", [venue("the-soraya", "The Soraya", 34.2417, -118.5283, SORAYA, "Northridge")], soraya),
 ]

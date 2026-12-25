@@ -67,9 +67,12 @@ class Programmes(TestCase):
     def setUp(self):
         # Never the network, and only the two first towns unless a test brings its own.
         house = {"www.teatrocarcano.com": r"https://www\.teatrocarcano\.com/eventi/[a-z0-9/.?=-]+(#table)?"}
-        for change in [patch.dict(towns.PAGES, new=house), patch.dict(towns.TICKETS, new=house), patch.object(r, "SOURCES", {}), patch.object(r, "download", side_effect=AssertionError("network"))]:
+        for change in [patch.dict(towns.PAGES, new=house), patch.dict(towns.TICKETS, new=house), patch.object(r, "SOURCES", {}), patch.object(r, "MISSED", r.defaultdict(int))]:
             change.start()
             self.addCleanup(change.stop)
+        self.lost = patch.object(r, "download", side_effect=AssertionError("network"))
+        self.lost.start()
+        self.addCleanup(self.lost.stop)
 
     def test_dates(self):
         self.assertEqual(dates("29 dicembre / 6 gennaio 2027"), [date(2026, 12, 29), date(2027, 1, 6)])
@@ -206,6 +209,85 @@ class Programmes(TestCase):
             with self.assertRaises(ValueError):
                 self.other_town(found, self.runs(1, 2, 3, 4), "2026-12-26")
 
+    def test_a_page_without_an_answer_takes_no_run_away(self):
+        def missing(reader, day):
+            for s in self.runs(1, 2, 3):
+                yield {k: v for k, v in s.items() if k != "id"}
+            r.MISSED["www.teatrocarcano.com"] += 1
+
+        source = Source("carcano", [dict(id="teatro-carcano")], missing)
+        with patch.object(r, "TODAY", date(2026, 12, 26)):
+            shows, waiting = r.collect(dict(id="new", updated="2026-12-25", shows=self.runs(1, 2, 3, 4)), [source], {})
+        self.assertEqual((len(shows), waiting), (4, {"lanterna-4": "2026-12-25"}))
+
+    def test_a_canceled_run_goes_even_when_a_page_is_missing(self):
+        def read(reader, day):
+            r.MISSED["www.teatrocarcano.com"] += 1
+            return self.runs(1, 2, 3) + [dict(self.runs(5)[0], title="ANNULLATO Lanterna f")]
+
+        source = Source("carcano", [dict(id="teatro-carcano")], read)
+        with patch.object(r, "TODAY", date(2026, 12, 26)):
+            shows, waiting = r.collect(dict(id="new", updated="2026-12-25", shows=self.runs(1, 2, 3, 5)), [source], {})
+        self.assertEqual((len(shows), waiting), (3, {}))
+
+    def test_a_small_house_may_lose_a_run(self):
+        big = Source("carcano", [dict(id="teatro-carcano")], lambda reader, day: self.runs(1, 2, 3))
+        small = Source("small", [dict(id="piccolo-faro")], lambda reader, day: [dict(self.runs(4)[0], theatre="piccolo-faro")])
+        before = self.runs(1, 2, 3) + [dict(s, theatre="piccolo-faro") for s in self.runs(4, 5)]
+        with patch.object(r, "TODAY", date(2026, 12, 26)):
+            shows, waiting = r.collect(dict(id="new", updated="2026-12-25", shows=before), [big, small], {})
+        self.assertEqual((len(shows), waiting), (4, {}))
+
+    def test_a_title_without_latin_letters_does_not_stop_its_town(self):
+        shows, _ = self.other_town(self.runs(1, 2, 3) + [dict(self.runs(4)[0], title="銀河鉄道の夜")], [], "2026-12-26", updated=None)
+        self.assertIn("teatro-carcano-show-2027-01-05", [s["id"] for s in shows])
+
+    def test_a_connection_lost_midway_is_one_missing_page(self):
+        class Cut:
+            status, headers = 200, None
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *_):
+                return False
+
+            def read(self, size):
+                raise r.HTTPException("incomplete")
+
+        self.lost.stop()
+        try:
+            with patch.object(r, "build_opener") as opener, patch.object(r.time, "sleep"):
+                Cut.headers = type("H", (), {"get_content_type": lambda self: "text/html"})()
+                opener.return_value.open.return_value = Cut()
+                before = r.MISSED["www.teatrocarcano.com"]
+                self.assertIsNone(r.fetch("https://www.teatrocarcano.com/eventi/cut", "text/html"))
+                self.assertEqual(r.MISSED["www.teatrocarcano.com"], before + 1)
+        finally:
+            self.lost.start()
+
+    @patch.object(r, "TODAY", date(2027, 1, 8))
+    def test_a_town_that_fails_for_long_loses_its_runs_one_by_one(self):
+        city = dict(id="roma", updated="2026-12-25", theatres=[], shows=[dict(entry(1), last="2027-01-07"), entry(2), entry(3)])
+        failed = []
+
+        def broken(city):
+            raise RuntimeError("anything")
+
+        kept = r.attempt(city, {"lanterna-2": "2026-12-20"}, {}, failed, broken)
+        self.assertEqual(([s["id"] for s in kept["shows"]], kept["updated"], failed), (["lanterna-3"], "2026-12-25", ["roma"]))
+
+    @patch.object(r, "TODAY", date(2027, 1, 12))
+    def test_a_house_silent_for_too_long_frees_its_town(self):
+        shows = [dict(entry(i), last="2027-02-01") for i in range(10)]
+        checked = {s["id"]: ("confirmed", s) for s in shows[:5]}
+        city = dict(id="milano", updated="2026-12-25", theatres=[dict(id="teatro-carcano")], shows=shows)
+        kept, waiting = r.recheck(city, checked, [], {})
+        self.assertEqual((len(kept), waiting), (5, {}))
+
+    def test_a_town_taken_out_leaves_the_file(self):
+        self.assertIsNone(r.known_town(dict(id="atlantis", shows=[])))
+
     def test_tours_and_canceled_entries_are_left_out(self):
         extra = dict(self.runs(5)[0], title="Lanterna: visita guidata")
         shows, _ = self.other_town(self.runs(1, 2, 3) + [extra], [], "2026-12-26", updated=None)
@@ -223,8 +305,9 @@ class Programmes(TestCase):
         self.assertFalse(r.fully_booked(html('<div class="sold_out">Hidden message</div>')))
 
     def test_a_late_town_is_named_but_stays_valid(self):
-        towns = [dict(id="a", updated="2026-12-20"), dict(id="b", updated="2026-12-24")]
-        self.assertEqual(late(dict(towns=towns), 4, date(2026, 12, 25)), ["a"])
+        towns = [dict(id=t, updated="2026-12-24") for t in TOWNS if t != "verona"]
+        towns[0]["updated"] = "2026-12-20"
+        self.assertEqual(late(dict(towns=towns), 4, date(2026, 12, 25)), ["milano", "verona"])
 
     def test_the_support_page_names_every_house(self):
         self.assertEqual(credits.PAGE.read_text("utf-8"), credits.render(credits.PAGE.read_text("utf-8"), loads(r.PROGRAMME.read_text("utf-8"))))

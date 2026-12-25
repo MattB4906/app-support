@@ -10,6 +10,7 @@ from copy import deepcopy
 from datetime import date, datetime, timedelta
 from functools import lru_cache
 from hashlib import sha256
+from http.client import HTTPException
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.error import HTTPError
@@ -32,7 +33,7 @@ from sources import (
     text,
 )
 from houses.tools import NOT_A_SHOW
-from towns import DELAYS, HOSTS, LEGACY, SOURCES, TOWNS, summary
+from towns import DELAYS, HOSTS, LEGACY, PAGES, SOURCES, TOWNS, summary
 from validate import SITES, address, require, validate, validate_show, validate_town
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -49,9 +50,15 @@ CACHE = Path(os.environ.get("STAGEDOOR_CACHE", _scratch.name))
 REFUSED = set()
 LAST = {}
 ERRORS = defaultdict(int)
+# Pages that gave no answer, by host, and those that are really gone. Only a programme read without gaps may take a run away.
+MISSED = defaultdict(int)
+GONE = set()
+STARTED = time.monotonic()
+# The job may take 35 minutes. What is not read by then counts as missed, and everything else is still published.
+LONGEST = 25 * 60
 DAYS = 14
 # What a changed page can lead to in a reader.
-UNREADABLE = (ValueError, TypeError, IndexError, AttributeError, KeyError, OSError)
+UNREADABLE = (ValueError, TypeError, IndexError, AttributeError, KeyError, OSError, HTTPException)
 AHEAD = 240
 
 
@@ -87,7 +94,7 @@ def pause(host):
 
 def download(url, kind):
     host = urlsplit(url).netloc
-    if host in REFUSED or ERRORS[host] >= 3 or os.getenv("OFFLINE"):
+    if host in REFUSED or ERRORS[host] >= 3 or time.monotonic() - STARTED > LONGEST or os.getenv("OFFLINE"):
         return None
     time.sleep(max(0, LAST.get(host, 0) + pause(host) - time.monotonic()))
     LAST[host] = time.monotonic()
@@ -105,16 +112,20 @@ def download(url, kind):
             data = res.read(6_000_001)
             if len(data) > 6_000_000:
                 return None
+            size = res.headers.get("Content-Length", "")
+            require(not size.isdigit() or int(size) == len(data), "answer cut short")
             ERRORS[host] = 0
             return data
     except HTTPError as e:
         if e.code in (401, 403, 429):
             REFUSED.add(host)
-        elif not kind and e.code in (404, 410):
-            MISSING_ROBOTS.add(host)
+        elif e.code in (404, 410):
+            GONE.add(url)
+            if not kind:
+                MISSING_ROBOTS.add(host)
         if e.code >= 500:
             ERRORS[host] += 1
-    except (ValueError, OSError):
+    except (ValueError, OSError, HTTPException):
         ERRORS[host] += 1
     return None
 
@@ -124,8 +135,11 @@ def fetch(url, kind):
     require(u.scheme == "https" and u.netloc in FETCH and not u.fragment, "unknown host")
     file = CACHE / sha256(url.encode()).hexdigest()
     if not file.exists():
-        data = download(url, kind) if allowed(u) else None
+        may = allowed(u)
+        data = download(url, kind) if may else None
         if data is None:
+            if (may and url not in GONE) or u.netloc in REFUSED:
+                MISSED[u.netloc] += 1
             return None
         file.write_bytes(data)
     return file.read_bytes()
@@ -352,6 +366,7 @@ def refresh(data, pending):
         # The file of version 1.1 (5) had one date for its two towns and no radius.
         city.setdefault("updated", data["updated"])
         city.setdefault("radius", TOWNS[city["id"]]["radius"])
+    data["towns"] = [t for t in map(known_town, data["towns"]) if t]
     validate(data)
     old = defaultdict(list)
     for city in data["towns"]:
@@ -387,11 +402,13 @@ def refresh(data, pending):
         city = before.get(town) or dict(id=town, updated=None, shows=[])
         return attempt(city, pending, skipped, failed, lambda c: collect(c, SOURCES[town], pending))
 
-    # No two towns share a website, so each keeps its own pauses.
-    with ThreadPoolExecutor(6) as pool:
+    # No two towns share a website, so each keeps its own pauses and all can be read at once.
+    with ThreadPoolExecutor(20) as pool:
         towns += [t for t in pool.map(other, others) if t["shows"]]
     # A town whose module was taken out of houses/ leaves the file.
     require(any(t["id"] not in failed for t in towns), "no city could be checked")
+    for host in sorted(REFUSED | {h for h, n in ERRORS.items() if n}):
+        print("No answer from", host, "- refused" if host in REFUSED else "- errors")
     if skipped:
         print(f"{len(skipped)} unresolved runs retained temporarily. See pending.json for their last verification dates.")
         print("::warning::Some venue pages were inconclusive. The next run will retry them.")
@@ -400,15 +417,32 @@ def refresh(data, pending):
     return data, skipped
 
 
+def known_town(city):
+    """The published town by the rules of today: a module taken out or changed since must not hold up the others."""
+    if city["id"] in LEGACY:
+        return city
+    if city["id"] not in SOURCES:
+        print("Taken out", city["id"])
+        return None
+    venues = {v["id"] for s in SOURCES[city["id"]] for v in s.venues}
+    city = dict(city, **TOWNS[city["id"]], shows=[s for s in city["shows"] if s["theatre"] in venues and sound(s, venues, city["id"])])
+    return dict(city, theatres=theatres(city)) if city["shows"] else None
+
+
 def attempt(city, pending, skipped, failed, work):
     """One city. A failure keeps its last good programme with its own old date and holds nobody else up."""
     try:
         shows, unresolved = work(deepcopy(city))
         town = dict(id=city["id"], **TOWNS[city["id"]], updated=TODAY.isoformat(), theatres=theatres(dict(city, shows=shows)), shows=shows)
         validate_town(town, set())
-    except ValueError as error:
+    except Exception as error:  # Whatever it is, it is this town's trouble only.
         failed.append(city["id"])
-        print(f"::warning::{city['id']} keeps its programme of {city['updated']}: {error}")
+        print(f"::warning::{city['id']} keeps its programme of {city['updated']}: {type(error).__name__} {error}")
+        # No run stays longer without a confirmation than in a town that could be checked.
+        left = [s for s in city["shows"] if s["last"] >= TODAY.isoformat() and grace(s["id"], city, pending)]
+        if left or city["id"] not in LEGACY:  # The two first towns may never be empty.
+            city = dict(city, shows=left)
+            city["theatres"] = theatres(city)
         ids = {s["id"] for s in city["shows"]}
         skipped.update({sid: day for sid, day in pending.items() if sid in ids})
         return city
@@ -442,7 +476,7 @@ def recheck(city, checked, results, pending):
     """Milan and Rome: every known run is looked up on its own page."""
     active = [s for s in city["shows"] if s["last"] >= TODAY.isoformat()]
     venues = {v["id"] for v in city["theatres"]}
-    verified, kept, waiting, unresolved = 0, [], {}, defaultdict(int)
+    verified, expired, kept, waiting, unresolved = 0, 0, [], {}, defaultdict(int)
     for previous in active:
         sid = previous["id"]
         status, s = checked.get(sid, ("uncertain", previous))
@@ -455,6 +489,7 @@ def recheck(city, checked, results, pending):
             unresolved[source_for(s)] += 1
             last = grace(sid, city, pending)
             if not last:
+                expired += 1
                 continue
             waiting[sid] = last
         if s["last"] >= TODAY.isoformat():
@@ -468,8 +503,10 @@ def recheck(city, checked, results, pending):
         additions.append(s)
         print("Added", s["id"])
     print(city["id"], len(active), "active,", verified, "confirmed,", len(additions), "new, unresolved", dict(unresolved))
-    require(verified >= len(active) * 0.65 and verified + len(additions) >= 3, "too few independently confirmed runs")
-    require(len(kept) >= len(active) * 0.7 and len(additions) <= max(40, len(active) // 2), "unusual programme change")
+    # A house that has been silent for too long no longer holds up the others.
+    known = len(active) - expired
+    require(verified >= known * 0.65 and verified + len(additions) >= 3, "too few independently confirmed runs")
+    require(len(kept) >= known * 0.7 and len(additions) <= max(40, len(active) // 2), "unusual programme change")
     return ordered(kept + additions), waiting
 
 
@@ -480,14 +517,19 @@ def collect(city, sources, pending):
     for source in sources:
         venues = {v["id"] for v in source.venues}
         before = [s for s in active if s["theatre"] in venues]
-        found = []
+        found, whole, canceled = [], True, set()
+        missed = sum(MISSED[host] for host in PAGES[city["id"]])
         try:
             for s in source.read(Reader, TODAY):
+                if s and NOT_A_SHOW.search(s["title"]):
+                    canceled.add(s["tickets"])
                 if s and usable(s, venues) and sound(s, venues, city["id"]):
                     found.append(s)
         except UNREADABLE as error:
-            # What was read before stays. Below 60 % of the known runs the source counts as broken.
+            whole = False
             print(f"::warning::{source.id} could not be read to the end: {type(error).__name__} {error}")
+        gaps = sum(MISSED[host] for host in PAGES[city["id"]]) - missed
+        whole = whole and not gaps
         merged, matched = [], set()
         for s in found:
             old = next((o for o in before if o["id"] not in matched and (o["tickets"] == s["tickets"] or same_run(o, s))), None)
@@ -496,16 +538,17 @@ def collect(city, sources, pending):
                 # Houses that list only the dates to come would otherwise move the first day of a run that has begun.
                 if old["first"] < TODAY.isoformat() and s["first"] > old["first"]:
                     s = dict(s, first=old["first"])
-            s = dict(s, id=old["id"] if old else "-".join([s["theatre"], key(s["title"]), s["first"]]))
+            s = dict(s, id=old["id"] if old else "-".join([s["theatre"], key(s["title"]) or "show", s["first"]]))
             if not any(r["id"] == s["id"] or r["tickets"] == s["tickets"] or same_run(r, s) for r in shows + merged):
                 merged.append(s)
-        works = bool(found) and len(matched) >= len(before) * 0.6
+        # Below 60 % of the known runs the source counts as broken. In a house with two or three, one that ends is no sign of that.
+        works = bool(found) and (len(matched) >= len(before) * 0.6 or (whole and len(before) < 5))
         working += works
         confirmed += len(merged)
         shows += merged
-        lost = [o for o in before if o["id"] not in matched]
-        print(("" if works else "::warning::") + f"{source.id}: {len(merged)} runs, {len(merged) - len(matched)} new, {len(lost)} gone" + ("" if works else ", source incomplete"))
-        if not works:
+        lost = [o for o in before if o["id"] not in matched and o["tickets"] not in canceled]
+        print(("" if works else "::warning::") + f"{source.id}: {len(merged)} runs, {len(merged) - len(matched)} new, {len(lost)} gone" + ("" if works else ", source incomplete") + (f", {gaps} pages without an answer" if gaps else ""))
+        if not (works and whole):
             for o in lost:
                 last = grace(o["id"], city, pending)
                 if last:
