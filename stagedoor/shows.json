@@ -1938,6 +1938,106 @@
           "genre": "play",
           "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528153",
           "page": "https://www.elfo.org/spettacoli/2026-2027/a-mirror.htm"
+        },
+        {
+          "title": "In cerca dei sei personaggi",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-04-02",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228683831062",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/in-cerca-dei-sei-personaggi",
+          "id": "piccolo-teatro-strehler-in-cerca-dei-sei-personaggi-2027-04-02"
+        },
+        {
+          "title": "LA RIVOLTA DELLA GIOIA",
+          "theatre": "teatro-carcano",
+          "first": "2027-04-02",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/la-rivolta-della-gioia-silvia-gallerano-cristian-ceresoli-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/la-rivolta-della-gioia-silvia-gallerano-cristian-ceresoli-2627.htm",
+          "id": "teatro-carcano-la-rivolta-della-gioia-2027-04-02"
+        },
+        {
+          "title": "VE NE DICO QUATTRO",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-04-02",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528176",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/ve-ne-dico-quattro.htm",
+          "id": "teatro-elfo-puccini-ve-ne-dico-quattro-2027-04-02"
+        },
+        {
+          "title": "La vita agra",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-04-03",
+          "last": "2027-04-24",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284770",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-vita-agra",
+          "id": "piccolo-teatro-grassi-la-vita-agra-2027-04-03"
+        },
+        {
+          "title": "Jean-Guihen Queyras",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-04-05",
+          "last": "2027-04-05",
+          "genre": "concert",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228706107115",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/jean-guihen-queyras",
+          "id": "piccolo-teatro-studio-melato-jean-guihen-queyras-2027-04-05"
+        },
+        {
+          "title": "Sounds of Legends",
+          "theatre": "teatro-manzoni",
+          "first": "2027-04-05",
+          "last": "2027-04-05",
+          "genre": "concert",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4140405",
+          "page": "https://www.teatromanzoni.it/eventi/sounds-of-legends/",
+          "id": "teatro-manzoni-sounds-of-legends-2027-04-05"
+        },
+        {
+          "title": "Algoritmo",
+          "theatre": "teatro-manzoni",
+          "first": "2027-04-06",
+          "last": "2027-04-06",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4180827",
+          "page": "https://www.teatromanzoni.it/eventi/algoritmo/",
+          "id": "teatro-manzoni-algoritmo-2027-04-06"
+        },
+        {
+          "title": "All you need is love",
+          "theatre": "teatro-manzoni",
+          "first": "2027-04-07",
+          "last": "2027-04-07",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4202342",
+          "page": "https://www.teatromanzoni.it/eventi/all-you-need-is-love/",
+          "id": "teatro-manzoni-all-you-need-is-love-2027-04-07"
+        },
+        {
+          "title": "THE NIGHT OF MUSICALS",
+          "theatre": "teatro-nazionale",
+          "first": "2027-04-07",
+          "last": "2027-04-07",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/eventseries/the-night-of-musicals-4218953/",
+          "page": "https://teatronazionale.it/produzione/the-night-of-musicals/",
+          "id": "teatro-nazionale-the-night-of-musicals-2027-04-07"
+        },
+        {
+          "title": "ELETTRA 1944",
+          "theatre": "teatro-carcano",
+          "first": "2027-04-08",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/elettra-1944-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/elettra-1944-2627.htm",
+          "id": "teatro-carcano-elettra-1944-2027-04-08"
         }
       ]
     },
@@ -2059,6 +2159,16 @@
           "genre": "concert",
           "tickets": "https://teatrodiroma.vivaticket.it/it/event/operette-le-grandi-melodie-di-franz-lehar/328411",
           "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/dialoghi-sinfonici-operette/"
+        },
+        {
+          "title": "SPECIALE CAPODANNO: ASSASSINIO SULL’ORIENT EXPRESS",
+          "theatre": "teatro-brancaccio",
+          "first": "2026-12-31",
+          "last": "2026-12-31",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/assassinio-sullorient-express-teatro-brancaccio-22191692/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/speciale-capodanno-assassinio-sullorient-express/",
+          "id": "teatro-brancaccio-speciale-capodanno-assassinio-sull-orient-express-2026-12-31"
         },
         {
           "id": "teatro-argentina-la-pazzia-di-re-giorgio-2027-01-09",
@@ -2767,6 +2877,36 @@
           "genre": "play",
           "tickets": "https://teatrodiroma.vivaticket.it/it/event/platonov/319279",
           "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/platonov/"
+        },
+        {
+          "title": "Neanche parenti",
+          "theatre": "teatro-india",
+          "first": "2027-04-01",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/neanche-parenti/316058",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/neanche-parenti/",
+          "id": "teatro-india-neanche-parenti-2027-04-01"
+        },
+        {
+          "title": "Asfalto",
+          "theatre": "teatro-india",
+          "first": "2027-04-02",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/asfalto/319253",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/la-storia-del-rider-e-della-napoli-violenta/",
+          "id": "teatro-india-asfalto-2027-04-02"
+        },
+        {
+          "title": "Visita al padre",
+          "theatre": "teatro-valle",
+          "first": "2027-04-08",
+          "last": "2027-04-18",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/visita-al-padre/318961",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/visita-al-padre/",
+          "id": "teatro-valle-visita-al-padre-2027-04-08"
         }
       ]
     }
