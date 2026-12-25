@@ -1,0 +1,2774 @@
+{
+  "format": 1,
+  "updated": "2026-12-25",
+  "towns": [
+    {
+      "id": "milano",
+      "name": "Milano",
+      "country": "IT",
+      "zone": "Europe/Rome",
+      "latitude": 45.464,
+      "longitude": 9.19,
+      "theatres": [
+        {
+          "name": "Piccolo Teatro Strehler",
+          "latitude": 45.473,
+          "longitude": 9.182,
+          "site": "https://www.piccoloteatro.org",
+          "id": "piccolo-teatro-strehler"
+        },
+        {
+          "name": "Piccolo Teatro Grassi",
+          "latitude": 45.467,
+          "longitude": 9.185,
+          "site": "https://www.piccoloteatro.org",
+          "id": "piccolo-teatro-grassi"
+        },
+        {
+          "name": "Piccolo Teatro Studio Melato",
+          "latitude": 45.473,
+          "longitude": 9.183,
+          "site": "https://www.piccoloteatro.org",
+          "id": "piccolo-teatro-studio-melato"
+        },
+        {
+          "name": "Teatro Elfo Puccini",
+          "latitude": 45.479,
+          "longitude": 9.21,
+          "site": "https://www.elfo.org",
+          "id": "teatro-elfo-puccini"
+        },
+        {
+          "name": "Teatro Manzoni",
+          "latitude": 45.471,
+          "longitude": 9.194,
+          "site": "https://www.teatromanzoni.it",
+          "id": "teatro-manzoni"
+        },
+        {
+          "name": "Teatro Franco Parenti",
+          "latitude": 45.454,
+          "longitude": 9.206,
+          "site": "https://teatrofrancoparenti.it",
+          "id": "teatro-franco-parenti"
+        },
+        {
+          "id": "teatro-nazionale",
+          "name": "Teatro Nazionale",
+          "latitude": 45.4668,
+          "longitude": 9.15395,
+          "site": "https://teatronazionale.it/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi",
+          "name": "Teatro degli Arcimboldi",
+          "latitude": 45.5147,
+          "longitude": 9.2112,
+          "site": "https://www.teatroarcimboldi.it/"
+        },
+        {
+          "id": "stm-studio-teatro-degli-arcimboldi",
+          "name": "STM Studio – Teatro degli Arcimboldi",
+          "latitude": 45.5147,
+          "longitude": 9.2112,
+          "site": "https://www.teatroarcimboldi.it/"
+        },
+        {
+          "id": "teatro-carcano",
+          "name": "Teatro Carcano",
+          "latitude": 45.4561,
+          "longitude": 9.195,
+          "site": "https://www.teatrocarcano.com/"
+        },
+        {
+          "id": "teatro-alla-scala",
+          "name": "Teatro alla Scala",
+          "latitude": 45.4675,
+          "longitude": 9.1892,
+          "site": "https://www.teatroallascala.org/"
+        }
+      ],
+      "shows": [
+        {
+          "id": "teatro-nazionale-sister-act-il-musical-2026-10-08",
+          "title": "Sister Act il musical",
+          "theatre": "teatro-nazionale",
+          "first": "2026-10-08",
+          "last": "2027-01-17",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/eventseries/sister-act-il-musical-compagnia-della-rancia-4188843/",
+          "page": "https://teatronazionale.it/produzione/sister-act-il-musical-2/"
+        },
+        {
+          "id": "teatro-elfo-puccini-un-marito-ideale-2026-11-12",
+          "title": "Un marito ideale",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2026-11-12",
+          "last": "2027-01-06",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528141",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm"
+        },
+        {
+          "id": "teatro-nazionale-il-piccolo-principe-2026-11-21",
+          "title": "Il piccolo principe",
+          "theatre": "teatro-nazionale",
+          "first": "2026-11-21",
+          "last": "2027-01-16",
+          "genre": "play",
+          "tickets": "https://www.ticketone.it/eventseries/il-piccolo-principe-4142305/",
+          "page": "https://teatronazionale.it/produzione/il-piccolo-principe/"
+        },
+        {
+          "id": "teatro-manzoni-e-fuori-nevica-2026-12-15",
+          "title": "...e fuori nevica!",
+          "theatre": "teatro-manzoni",
+          "first": "2026-12-15",
+          "last": "2027-01-01",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4152592",
+          "page": "https://www.teatromanzoni.it/eventi/e-fuori-nevica/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-peter-pan-il-musical-2026-12-23",
+          "title": "Peter Pan – Il musical",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2026-12-23",
+          "last": "2027-01-10",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=629",
+          "page": "https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/"
+        },
+        {
+          "id": "teatro-franco-parenti-c-era-2-volte-1-cuore-2026-12-27",
+          "title": "C'era 2 volte 1 cuore",
+          "theatre": "teatro-franco-parenti",
+          "first": "2026-12-27",
+          "last": "2026-12-27",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228701683010",
+          "page": "https://teatrofrancoparenti.it/spettacolo/cera-2-volte-1-cuore/"
+        },
+        {
+          "id": "piccolo-teatro-grassi-la-lampada-di-aladino-2026-12-27",
+          "title": "La lampada di Aladino",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2026-12-27",
+          "last": "2027-01-06",
+          "genre": "other",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284767",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino"
+        },
+        {
+          "id": "stm-studio-teatro-degli-arcimboldi-rent-2026-12-28",
+          "title": "Rent",
+          "theatre": "stm-studio-teatro-degli-arcimboldi",
+          "first": "2026-12-28",
+          "last": "2027-01-06",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=686",
+          "page": "https://www.teatroarcimboldi.it/fat-event/rent-stm/?sd=1798482600&ed=1798491600"
+        },
+        {
+          "id": "piccolo-teatro-strehler-la-noce-d-alfonse-2026-12-29",
+          "title": "La noce d'Alfonse",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2026-12-29",
+          "last": "2027-01-10",
+          "genre": "other",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284768",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse"
+        },
+        {
+          "id": "teatro-alla-scala-otello-2026-12-29",
+          "title": "Otello",
+          "theatre": "teatro-alla-scala",
+          "first": "2026-12-29",
+          "last": "2027-01-05",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
+        },
+        {
+          "id": "teatro-franco-parenti-age-pride-2026-12-31",
+          "title": "Age Pride",
+          "theatre": "teatro-franco-parenti",
+          "first": "2026-12-31",
+          "last": "2026-12-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968851",
+          "page": "https://teatrofrancoparenti.it/spettacolo/age-pride/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-angelo-pintus-loro-non-sanno-niente-2026-12-31",
+          "title": "Angelo Pintus – Loro non sanno niente",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2026-12-31",
+          "last": "2027-01-03",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=648",
+          "page": "https://www.teatroarcimboldi.it/fat-event/angelo-pintus-loro-non-sanno-niente/?sd=1798751700&ed=1798757940"
+        },
+        {
+          "id": "teatro-franco-parenti-confesso-che-ho-vissuto-2026-12-31",
+          "title": "Confesso che ho vissuto",
+          "theatre": "teatro-franco-parenti",
+          "first": "2026-12-31",
+          "last": "2026-12-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968849",
+          "page": "https://teatrofrancoparenti.it/spettacolo/confesso-che-ho-vissuto/"
+        },
+        {
+          "id": "teatro-carcano-gioele-dix-late-night-show-chi-ride-a-capodanno-2026-12-31",
+          "title": "Gioele Dix Late Night Show – Chi ride a Capodanno…",
+          "theatre": "teatro-carcano",
+          "first": "2026-12-31",
+          "last": "2026-12-31",
+          "genre": "other",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/gioele-dix-late-night-show-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/gioele-dix-late-night-show-2627.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-terzo-tempo-2026-12-31",
+          "title": "Terzo Tempo",
+          "theatre": "teatro-franco-parenti",
+          "first": "2026-12-31",
+          "last": "2026-12-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968850",
+          "page": "https://teatrofrancoparenti.it/spettacolo/terzo-tempo/"
+        },
+        {
+          "id": "teatro-franco-parenti-age-pride-2027-01-02",
+          "title": "Age Pride",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-02",
+          "last": "2027-01-06",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228689806938",
+          "page": "https://teatrofrancoparenti.it/spettacolo/age-pride/"
+        },
+        {
+          "id": "teatro-franco-parenti-il-gatto-con-gli-stivali-2027-01-02",
+          "title": "Il gatto con gli stivali",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-02",
+          "last": "2027-01-03",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449789",
+          "page": "https://teatrofrancoparenti.it/spettacolo/il-gatto-con-gli-stivali/"
+        },
+        {
+          "id": "teatro-franco-parenti-terzo-tempo-2027-01-02",
+          "title": "Terzo Tempo",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-02",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228689806936",
+          "page": "https://teatrofrancoparenti.it/spettacolo/terzo-tempo/"
+        },
+        {
+          "id": "teatro-manzoni-buon-compleanno-raul-2027-01-03",
+          "title": "Buon Compleanno Raul",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-03",
+          "last": "2027-01-06",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4244282",
+          "page": "https://www.teatromanzoni.it/eventi/buon-compleanno-raul/"
+        },
+        {
+          "id": "teatro-nazionale-usa-il-cervello-2027-01-05",
+          "title": "Usa il cervello",
+          "theatre": "teatro-nazionale",
+          "first": "2027-01-05",
+          "last": "2027-01-05",
+          "genre": "other",
+          "tickets": "https://www.clappit.com/biglietti-hce/biglietti-hce/biglietti/usa-il-cervello-05-gennaio-2027-teatro-nazionale-italiana-assicurazioni-milano-41113.html",
+          "page": "https://teatronazionale.it/produzione/paolo-borzacchiello-usa-il-cervello/"
+        },
+        {
+          "id": "teatro-franco-parenti-apprendisti-narratori-2027-01-06",
+          "title": "Apprendisti Narratori",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-06",
+          "last": "2027-01-06",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449788",
+          "page": "https://teatrofrancoparenti.it/spettacolo/apprendisti-narratori/"
+        },
+        {
+          "id": "teatro-elfo-puccini-l-ombra-perduta-di-peter-schlemihl-2027-01-07",
+          "title": "L'ombra perduta di Peter Schlemihl",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-07",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528166",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/l-ombra-perduta-di-peter-schlemihl.htm"
+        },
+        {
+          "id": "teatro-elfo-puccini-le-dieu-du-carnage-2027-01-07",
+          "title": "Le dieu du carnage",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-07",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528142",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/le-dieu-du-carnage.htm"
+        },
+        {
+          "id": "teatro-elfo-puccini-in-riva-al-mare-2027-01-08",
+          "title": "In riva al mare",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-08",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528187",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/in-riva-al-mare.htm"
+        },
+        {
+          "id": "teatro-manzoni-intelligenza-artigianale-2027-01-08",
+          "title": "Intelligenza artigianale",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-08",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4002068",
+          "page": "https://www.teatromanzoni.it/eventi/intelligenza-artigianale/"
+        },
+        {
+          "id": "teatro-franco-parenti-cosa-c-e-2027-01-09",
+          "title": "Cosa c'è...?",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-09",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449787",
+          "page": "https://teatrofrancoparenti.it/spettacolo/cosa-ce/"
+        },
+        {
+          "id": "teatro-manzoni-la-carica-dei-101-2027-01-09",
+          "title": "La carica dei 101",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-09",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4245254",
+          "page": "https://www.teatromanzoni.it/eventi/la-carica-del-101/"
+        },
+        {
+          "id": "teatro-carcano-la-fille-mal-gardee-2027-01-09",
+          "title": "La fille mal gardée",
+          "theatre": "teatro-carcano",
+          "first": "2027-01-09",
+          "last": "2027-01-10",
+          "genre": "dance",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/la-fille-mal-gardee-tam-ballet-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/la-fille-mal-gardee-tam-ballet-2627.htm"
+        },
+        {
+          "id": "teatro-alla-scala-lo-schiaccianoci-2027-01-10",
+          "title": "Lo schiaccianoci",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-10",
+          "last": "2027-01-10",
+          "genre": "dance",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html"
+        },
+        {
+          "id": "teatro-alla-scala-alexander-soddy-leonidas-kavakos-2027-01-11",
+          "title": "Alexander Soddy – Leonidas Kavakos",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-11",
+          "last": "2027-01-14",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/alexander-soddy-beethoven-sostakovic.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/alexander-soddy-beethoven-sostakovic.html"
+        },
+        {
+          "id": "teatro-manzoni-daniele-racconta-daniele-2027-01-11",
+          "title": "Daniele racconta Daniele",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-11",
+          "last": "2027-01-11",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/nello-daniele-daniele-racconta-daniele-teatro-manzoni-21951820/",
+          "page": "https://www.teatromanzoni.it/eventi/daniele-racconta-daniele/"
+        },
+        {
+          "id": "teatro-franco-parenti-costellazioni-constellations-2027-01-12",
+          "title": "Costellazioni / Constellations",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-12",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228689806941",
+          "page": "https://teatrofrancoparenti.it/spettacolo/costellazioni/"
+        },
+        {
+          "id": "piccolo-teatro-grassi-dopo-la-prova-2027-01-12",
+          "title": "Dopo la prova",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-01-12",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284759",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/dopo-la-prova"
+        },
+        {
+          "id": "teatro-elfo-puccini-incendi-2027-01-12",
+          "title": "Incendi",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-12",
+          "last": "2027-01-17",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528143",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/incendi.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-l-ultimo-nastro-di-krapp-press-conference-2027-01-12",
+          "title": "L'ultimo nastro di Krapp / Press Conference",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-12",
+          "last": "2027-01-17",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884883",
+          "page": "https://teatrofrancoparenti.it/spettacolo/lultimo-nastro-di-krapp-press-conference/"
+        },
+        {
+          "id": "piccolo-teatro-strehler-la-cosmicomica-vita-di-q-2027-01-12",
+          "title": "La cosmicomica vita di Q",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-01-12",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284766",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-cosmicomica-vita-di-q"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-shen-yun-2027-01-12",
+          "title": "Shen Yun",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-12",
+          "last": "2027-01-24",
+          "genre": "dance",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=687",
+          "page": "https://www.teatroarcimboldi.it/fat-event/shen-yun/"
+        },
+        {
+          "id": "teatro-elfo-puccini-amleto-una-storia-per-il-cinema-2027-01-13",
+          "title": "Amleto. Una storia per il cinema",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-13",
+          "last": "2027-01-17",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528167",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/non-per-amore-ma-per-odio.htm"
+        },
+        {
+          "id": "teatro-carcano-madre-courage-e-i-suoi-figli-2027-01-13",
+          "title": "Madre Courage e i suoi figli",
+          "theatre": "teatro-carcano",
+          "first": "2027-01-13",
+          "last": "2027-01-17",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/madre-courage-e-i-suoi-figli-lunetta-savino-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/madre-courage-e-i-suoi-figli-lunetta-savino-2627.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-giovedix-anche-i-tedeschi-ridono-2027-01-14",
+          "title": "Giovedix. Anche i tedeschi ridono",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-14",
+          "last": "2027-01-14",
+          "genre": "other",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228714091252",
+          "page": "https://teatrofrancoparenti.it/spettacolo/giovedix-anche-i-tedeschi-ridono/"
+        },
+        {
+          "id": "teatro-elfo-puccini-momo-il-dio-della-burla-2027-01-15",
+          "title": "Momo. Il dio della burla",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-15",
+          "last": "2027-01-17",
+          "genre": "other",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228687284512",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/momo-il-dio-della-burla.htm"
+        },
+        {
+          "id": "teatro-elfo-puccini-poesia-e-tarocchi-2027-01-16",
+          "title": "Poesia e tarocchi",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-16",
+          "last": "2027-01-16",
+          "genre": "other",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228702933979",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/il-menu-della-poesia-tarocchi-2027.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-tutti-in-valigia-2027-01-16",
+          "title": "Tutti in valigia",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-16",
+          "last": "2027-01-17",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449790",
+          "page": "https://teatrofrancoparenti.it/spettacolo/tutti-in-valigia/"
+        },
+        {
+          "id": "teatro-alla-scala-concerto-della-filarmonica-della-scala-diretta-da-riccardo-chailly-2027-01-18",
+          "title": "Concerto della Filarmonica della Scala diretta da Riccardo Chailly",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-18",
+          "last": "2027-01-18",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/serate-benefiche/concerto-della-filarmonica-della-scala-diretta-da-riccardo-chailly.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/serate-benefiche/concerto-della-filarmonica-della-scala-diretta-da-riccardo-chailly.html"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-gianrico-carofiglio-il-mistero-della-stupidita-2027-01-18",
+          "title": "Gianrico Carofiglio – Il mistero della stupidità",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-18",
+          "last": "2027-01-18",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=643",
+          "page": "https://www.teatroarcimboldi.it/fat-event/gianrico-carofiglio-il-mistero-della-stupidita/?sd=1800302400&ed=1800309600"
+        },
+        {
+          "id": "teatro-elfo-puccini-baby-reindeer-piccola-renna-2027-01-19",
+          "title": "Baby Reindeer. Piccola renna",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-19",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528169",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/baby-reindeer-piccola-renna.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-il-medico-dei-pazzi-2027-01-19",
+          "title": "Il medico dei pazzi",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-19",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884885",
+          "page": "https://teatrofrancoparenti.it/spettacolo/il-medico-dei-pazzi/"
+        },
+        {
+          "id": "teatro-elfo-puccini-beatrice-rigillo-guardiamo-ma-non-giudichiamo-2027-01-20",
+          "title": "Beatrice Rigillo - Guardiamo ma non giudichiamo",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-20",
+          "last": "2027-01-20",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/beatrice-rigillo-guardiamo-ma-non-giudichiamo-teatro-elfo-puccini-21723437/",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/beatrice-rigillo-guardiamo-ma-non-giudichiamo.htm"
+        },
+        {
+          "id": "teatro-nazionale-frida-opera-musical-2027-01-20",
+          "title": "Frida Opera Musical",
+          "theatre": "teatro-nazionale",
+          "first": "2027-01-20",
+          "last": "2027-01-24",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/artist/frida-opera-musical/",
+          "page": "https://teatronazionale.it/produzione/frida-opera-musical/"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-faust-prima-parte-2027-01-21",
+          "title": "Faust - Prima parte",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-01-21",
+          "last": "2027-02-18",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284761",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/faust-prima-parte"
+        },
+        {
+          "id": "teatro-elfo-puccini-donna-non-rieducabile-2027-01-22",
+          "title": "Donna non rieducabile",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-22",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528145",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/donna-non-rieducabile.htm"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-faust-seconda-parte-2027-01-22",
+          "title": "Faust - Seconda parte",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-01-22",
+          "last": "2027-02-19",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685426534",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/faust-seconda-parte"
+        },
+        {
+          "id": "teatro-alla-scala-les-pecheurs-de-perles-2027-01-22",
+          "title": "Les Pêcheurs de perles",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-22",
+          "last": "2027-02-07",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/les-pecheurs-de-perles.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/les-pecheurs-de-perles.html"
+        },
+        {
+          "id": "teatro-franco-parenti-la-storia-di-nicola-che-non-voleva-andare-a-scuola-2027-01-23",
+          "title": "La storia di Nicola che non voleva andare a scuola",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-23",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449791",
+          "page": "https://teatrofrancoparenti.it/spettacolo/la-storia-di-nicola-che-non-voleva-andare-a-scuola/"
+        },
+        {
+          "id": "teatro-manzoni-strenger-tins-2027-01-23",
+          "title": "Strenger tins",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-23",
+          "last": "2027-01-23",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4245255",
+          "page": "https://www.teatromanzoni.it/eventi/strenger-tings/"
+        },
+        {
+          "id": "teatro-manzoni-le-donne-non-fanno-ridere-2027-01-25",
+          "title": "Le donne non fanno ridere",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-25",
+          "last": "2027-01-25",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4173515",
+          "page": "https://www.teatromanzoni.it/eventi/le-donne-non-fanno-ridere-3/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-din-don-down-2027-01-26",
+          "title": "Din Don Down",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-26",
+          "last": "2027-01-27",
+          "genre": "play",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=699",
+          "page": "https://www.teatroarcimboldi.it/fat-event/din-down-down/"
+        },
+        {
+          "id": "teatro-elfo-puccini-il-torto-del-soldato-2027-01-26",
+          "title": "Il torto del soldato",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-26",
+          "last": "2027-01-27",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528144",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/il-torto-del-soldato.htm"
+        },
+        {
+          "id": "piccolo-teatro-strehler-orestea-2027-01-26",
+          "title": "Orestea",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228683831058",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/orestea"
+        },
+        {
+          "id": "teatro-carcano-otello-2027-01-26",
+          "title": "Otello",
+          "theatre": "teatro-carcano",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/otello-giacomo-giorgio-pasotti-giorgio-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/otello-giacomo-giorgio-pasotti-giorgio-2627.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-riccardo-iii-2027-01-26",
+          "title": "Riccardo III",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884887",
+          "page": "https://teatrofrancoparenti.it/spettacolo/riccardo-iii/"
+        },
+        {
+          "id": "piccolo-teatro-grassi-se-dicessimo-la-verita-2027-01-26",
+          "title": "Se dicessimo la verità",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228683831073",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/se-dicessimo-la-verita"
+        },
+        {
+          "id": "teatro-franco-parenti-tanto-vale-divertirsi-2027-01-26",
+          "title": "Tanto vale divertirsi",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464659",
+          "page": "https://teatrofrancoparenti.it/spettacolo/tanto-vale-divertirsi/"
+        },
+        {
+          "id": "teatro-nazionale-roberta-bruzzone-l-epoca-della-rabbia-2027-01-27",
+          "title": "Roberta Bruzzone – L’epoca della rabbia",
+          "theatre": "teatro-nazionale",
+          "first": "2027-01-27",
+          "last": "2027-01-27",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/roberta-bruzzone-lepoca-della-rabbia-allombra-di-narciso-teatro-nazionale-italiana-assicurazioni-21817131/",
+          "page": "https://teatronazionale.it/produzione/roberta-bruzzone-lepoca-della-rabbia/"
+        },
+        {
+          "id": "stm-studio-teatro-degli-arcimboldi-dear-evan-hansen-2027-01-28",
+          "title": "Dear Evan Hansen",
+          "theatre": "stm-studio-teatro-degli-arcimboldi",
+          "first": "2027-01-28",
+          "last": "2027-02-28",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=732",
+          "page": "https://www.teatroarcimboldi.it/fat-event/dear-evan-hansen-stm/"
+        },
+        {
+          "id": "teatro-elfo-puccini-fuggire-cadere-e-altre-cose-inutili-2027-01-28",
+          "title": "Fuggire, cadere e altre cose inutili",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-28",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528146",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/fuggire-cadere-e-altre-cose-inutili.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-il-badante-2027-01-28",
+          "title": "Il badante",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-28",
+          "last": "2027-01-29",
+          "genre": "play",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=662",
+          "page": "https://www.teatroarcimboldi.it/fat-event/il-badante-paolo-ruffini/"
+        },
+        {
+          "id": "teatro-elfo-puccini-l-agnese-va-a-morire-2027-01-28",
+          "title": "L'Agnese va a morire",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-01-28",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228687846898",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/l-agnese-va-a-morire.htm"
+        },
+        {
+          "id": "teatro-nazionale-amelie-il-musical-2027-01-29",
+          "title": "Amélie – Il musical",
+          "theatre": "teatro-nazionale",
+          "first": "2027-01-29",
+          "last": "2027-01-31",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/eventseries/amelie-il-musical-4171655/",
+          "page": "https://teatronazionale.it/produzione/amelie-il-musical/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-din-don-down-2027-01-30",
+          "title": "Din Don Down",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-30",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=699",
+          "page": "https://www.teatroarcimboldi.it/fat-event/din-down-down/"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-guida-pratica-per-orientarsi-nella-selva-oscura-2027-01-30",
+          "title": "Guida pratica per orientarsi nella selva oscura",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-01-30",
+          "last": "2027-01-30",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228687284507",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/guida-pratica-per-orientarsi-nella-selva-oscura"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-hakuna-matata-2027-01-31",
+          "title": "Hakuna Matata",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-01-31",
+          "last": "2027-01-31",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=678",
+          "page": "https://www.teatroarcimboldi.it/fat-event/hakuna-matata-tam-kids/?sd=1801389600&ed=1801396800"
+        },
+        {
+          "id": "teatro-manzoni-prima-pagina-edizione-straordinaria-2027-01-31",
+          "title": "Prima pagina - Edizione straordinaria",
+          "theatre": "teatro-manzoni",
+          "first": "2027-01-31",
+          "last": "2027-01-31",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/vincenzo-comunale-prima-pagina-tour-2027-teatro-manzoni-21782486/",
+          "page": "https://www.teatromanzoni.it/eventi/prima-pagina/"
+        },
+        {
+          "id": "teatro-franco-parenti-the-best-of-jaakko-jaakko-eino-kalevi-live-2027-01-31",
+          "title": "The best of Jaakko. Jaakko Eino Kalevi live",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-01-31",
+          "last": "2027-01-31",
+          "genre": "concert",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228713580916",
+          "page": "https://teatrofrancoparenti.it/spettacolo/i-boreali/"
+        },
+        {
+          "id": "teatro-alla-scala-robin-ticciati-beethoven-mahler-2027-02-01",
+          "title": "Robin Ticciati – Beethoven, Mahler",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-01",
+          "last": "2027-02-05",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/robin-ticciati-beethoven-mahler.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/robin-ticciati-beethoven-mahler.html"
+        },
+        {
+          "id": "teatro-franco-parenti-silvio-ci-manchi-2027-02-01",
+          "title": "Silvio, ci manchi?",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-01",
+          "last": "2027-02-01",
+          "genre": "other",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464660",
+          "page": "https://teatrofrancoparenti.it/spettacolo/silvio-ci-manchi/"
+        },
+        {
+          "id": "piccolo-teatro-grassi-isidoro-2027-02-02",
+          "title": "Isidoro",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-02-02",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284765",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/isidoro"
+        },
+        {
+          "id": "teatro-carcano-le-false-confidenze-2027-02-02",
+          "title": "Le false confidenze",
+          "theatre": "teatro-carcano",
+          "first": "2027-02-02",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/le-false-confidenze-elena-sofia-ricci-arturo-cirillo-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/le-false-confidenze-elena-sofia-ricci-arturo-cirillo-2627.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-notte-tempo-2027-02-02",
+          "title": "Notte tempo",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-02",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464667",
+          "page": "https://teatrofrancoparenti.it/spettacolo/notte-tempo/"
+        },
+        {
+          "id": "teatro-franco-parenti-prometeo-2027-02-02",
+          "title": "Prometeo",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-02",
+          "last": "2027-02-04",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884888",
+          "page": "https://teatrofrancoparenti.it/spettacolo/prometeo/"
+        },
+        {
+          "id": "teatro-alla-scala-don-giovanni-2027-02-03",
+          "title": "Don Giovanni",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-03",
+          "last": "2027-02-28",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/don-giovanni.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/don-giovanni.html"
+        },
+        {
+          "id": "teatro-elfo-puccini-due-vecchiette-vanno-a-nord-2027-02-03",
+          "title": "Due vecchiette vanno a nord",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-03",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528188",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/due-vecchiette-vanno-a-nord.htm"
+        },
+        {
+          "id": "teatro-nazionale-aggiungi-un-posto-a-tavola-2027-02-04",
+          "title": "Aggiungi un posto a tavola",
+          "theatre": "teatro-nazionale",
+          "first": "2027-02-04",
+          "last": "2027-02-07",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/artist/aggiungi-posto-a-tavola/",
+          "page": "https://teatronazionale.it/produzione/aggiungi-un-posto-a-tavola-4/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-angelo-pintus-loro-non-sanno-niente-2027-02-04",
+          "title": "Angelo Pintus – Loro non sanno niente",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-04",
+          "last": "2027-02-07",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=648",
+          "page": "https://www.teatroarcimboldi.it/fat-event/angelo-pintus-loro-non-sanno-niente/?sd=1798751700&ed=1798757940"
+        },
+        {
+          "id": "piccolo-teatro-strehler-la-pazzia-di-re-giorgio-2027-02-04",
+          "title": "La pazzia di Re Giorgio",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-02-04",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228683831065",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-pazzia-di-re-giorgio"
+        },
+        {
+          "id": "teatro-franco-parenti-antigone-e-i-suoi-fratelli-2027-02-05",
+          "title": "Antigone e i suoi fratelli",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-05",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884889",
+          "page": "https://teatrofrancoparenti.it/spettacolo/antigone-e-i-suoi-fratelli/"
+        },
+        {
+          "id": "teatro-elfo-puccini-figli-d-anima-2027-02-05",
+          "title": "Figli d'anima",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-05",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528193",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/figli-d-anima.htm"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-guida-pratica-per-orientarsi-nella-selva-oscura-2027-02-06",
+          "title": "Guida pratica per orientarsi nella selva oscura",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-02-06",
+          "last": "2027-02-06",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228687284507",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/guida-pratica-per-orientarsi-nella-selva-oscura"
+        },
+        {
+          "id": "teatro-franco-parenti-oggi-fuga-a-quattro-mani-per-nonna-e-bambino-2027-02-06",
+          "title": "Oggi. Fuga a quattro mani per nonna e bambino",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-06",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449792",
+          "page": "https://teatrofrancoparenti.it/spettacolo/oggi/"
+        },
+        {
+          "id": "teatro-alla-scala-mimi-teo-e-un-carnevale-allo-zoo-2027-02-07",
+          "title": "Mimì & Teo e... Un Carnevale allo zoo",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-07",
+          "last": "2027-02-07",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/grandi-spettacoli-per-piccoli/concerti-per-i-bambini/mimi-teo-e-un-carnevale-allo-zoo.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/grandi-spettacoli-per-piccoli/concerti-per-i-bambini/mimi-teo-e-un-carnevale-allo-zoo.html"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-roberto-saviano-quel-che-resta-di-me-2027-02-07",
+          "title": "Roberto Saviano – Quel che resta di me",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-07",
+          "last": "2027-02-07",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=674",
+          "page": "https://www.teatroarcimboldi.it/fat-event/roberto-saviano-quel-che-resta-di-me/?sd=1802023200&ed=1802030400"
+        },
+        {
+          "id": "teatro-manzoni-un-amore-che-cura-2027-02-07",
+          "title": "Un amore che cura",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-07",
+          "last": "2027-02-07",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4233946",
+          "page": "https://www.teatromanzoni.it/eventi/un-amore-che-cura/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-federico-buffa-number-23-2027-02-08",
+          "title": "Federico Buffa – Number 23",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-08",
+          "last": "2027-02-08",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=671",
+          "page": "https://www.teatroarcimboldi.it/fat-event/federico-buffa-number-23/?sd=1802116800&ed=1802124000"
+        },
+        {
+          "id": "teatro-manzoni-galattica-2027-02-08",
+          "title": "Galattica",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-08",
+          "last": "2027-02-08",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4187903",
+          "page": "https://www.teatromanzoni.it/eventi/galattica/"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-mozart-con-albrecht-mayer-2027-02-08",
+          "title": "Mozart! con Albrecht Mayer",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-02-08",
+          "last": "2027-02-08",
+          "genre": "concert",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228706107098",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/mozart-con-albrecht-mayer"
+        },
+        {
+          "id": "teatro-franco-parenti-piccolo-sushi-2027-02-09",
+          "title": "Piccolo Sushi",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-09",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449793",
+          "page": "https://teatrofrancoparenti.it/spettacolo/piccolo-sushi/"
+        },
+        {
+          "id": "piccolo-teatro-grassi-the-forest-2027-02-09",
+          "title": "The Forest",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-02-09",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685339677",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/the-forest"
+        },
+        {
+          "id": "teatro-elfo-puccini-il-teatro-comico-di-carlo-goldoni-2027-02-10",
+          "title": "Il teatro comico di Carlo Goldoni",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-10",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528172",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/teatro-comico-di-carlo-goldoni.htm"
+        },
+        {
+          "id": "teatro-carcano-stato-contro-nolan-2027-02-10",
+          "title": "Stato contro Nolan",
+          "theatre": "teatro-carcano",
+          "first": "2027-02-10",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/stato-contro-nolan-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/stato-contro-nolan-2627.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-il-lago-dei-cigni-2027-02-11",
+          "title": "Il lago dei cigni",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-11",
+          "last": "2027-02-14",
+          "genre": "dance",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=664",
+          "page": "https://www.teatroarcimboldi.it/fat-event/il-lago-dei-cigni/"
+        },
+        {
+          "id": "teatro-nazionale-c-era-una-volta-disney-2027-02-12",
+          "title": "C’era una volta Disney",
+          "theatre": "teatro-nazionale",
+          "first": "2027-02-12",
+          "last": "2027-02-12",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/eventseries/cera-una-volta-disney-il-concerto-le-piu-belle-colonne-sonore-4039971/",
+          "page": "https://teatronazionale.it/produzione/cera-una-volta-disney/"
+        },
+        {
+          "id": "teatro-nazionale-bubbles-revolution-2027-02-13",
+          "title": "Bubbles Revolution",
+          "theatre": "teatro-nazionale",
+          "first": "2027-02-13",
+          "last": "2027-02-14",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/artist/bubbles/",
+          "page": "https://teatronazionale.it/produzione/bubbles-revolution/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-cenerentola-2027-02-13",
+          "title": "Cenerentola",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-13",
+          "last": "2027-02-14",
+          "genre": "dance",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=665",
+          "page": "https://www.teatroarcimboldi.it/fat-event/cenerentola/"
+        },
+        {
+          "id": "teatro-elfo-puccini-love-poetry-2027-02-13",
+          "title": "Love Poetry",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-13",
+          "last": "2027-02-13",
+          "genre": "other",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228702933980",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/il-menu-della-poesia-love-poetry-27.htm"
+        },
+        {
+          "id": "teatro-elfo-puccini-shakespeare-a-merenda-2027-02-13",
+          "title": "Shakespeare a merenda",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-13",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228684861340",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/shakespeare-a-merenda.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-immacolata-concezione-2027-02-16",
+          "title": "Immacolata Concezione",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-16",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464662",
+          "page": "https://teatrofrancoparenti.it/spettacolo/immacolata-concezione/"
+        },
+        {
+          "id": "teatro-alla-scala-la-boheme-2027-02-16",
+          "title": "La bohème",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-16",
+          "last": "2027-03-07",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/la-boheme.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/la-boheme.html"
+        },
+        {
+          "id": "piccolo-teatro-grassi-prima-del-temporale-2027-02-16",
+          "title": "Prima del Temporale",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-02-16",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284779",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/prima-del-temporale"
+        },
+        {
+          "id": "teatro-franco-parenti-puttana-2027-02-16",
+          "title": "Puttana",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-16",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464663",
+          "page": "https://teatrofrancoparenti.it/spettacolo/puttana/"
+        },
+        {
+          "id": "teatro-carcano-scheda-bianca-2027-02-16",
+          "title": "Scheda bianca",
+          "theatre": "teatro-carcano",
+          "first": "2027-02-16",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/scheda-bianca-rocco-papaleo-serena-sinigaglia-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/scheda-bianca-rocco-papaleo-serena-sinigaglia-2627.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-l-attrice-2027-02-18",
+          "title": "L'attrice",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-18",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884891",
+          "page": "https://teatrofrancoparenti.it/spettacolo/lattrice/"
+        },
+        {
+          "id": "teatro-elfo-puccini-the-elephant-man-2027-02-19",
+          "title": "The Elephant Man",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-19",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528173",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/the-elephant-man.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-buiobu-2027-02-20",
+          "title": "Buiobù",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-20",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449794",
+          "page": "https://teatrofrancoparenti.it/spettacolo/buiobu/"
+        },
+        {
+          "id": "teatro-alla-scala-l-elisir-d-amore-per-i-bambini-2027-02-20",
+          "title": "L'elisir d'amore per i bambini",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-20",
+          "last": "2027-02-20",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/grandi-spettacoli-per-piccoli/grandi-opere-per-piccoli/l-elisir-d-amore-per-i-bambini.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/grandi-spettacoli-per-piccoli/grandi-opere-per-piccoli/l-elisir-d-amore-per-i-bambini.html"
+        },
+        {
+          "id": "teatro-manzoni-altro-di-me-2027-02-22",
+          "title": "Altro di me",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-22",
+          "last": "2027-02-23",
+          "genre": "concert",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=3573784",
+          "page": "https://www.teatromanzoni.it/eventi/altro-di-me/"
+        },
+        {
+          "id": "teatro-elfo-puccini-francesco-arienzo-figliol-prodigo-2027-02-22",
+          "title": "Francesco Arienzo - Figliol prodigo",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-22",
+          "last": "2027-02-22",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/francesco-arienzo-figliol-prodigo-teatro-elfo-puccini-22330293/",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/francesco-arienzo.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-stefano-nazzi-indagini-live-storie-intrecciate-2027-02-22",
+          "title": "Stefano Nazzi – Indagini Live – Storie intrecciate",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-22",
+          "last": "2027-02-23",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=691",
+          "page": "https://www.teatroarcimboldi.it/fat-event/stefano-nazzi-indagini-live-storie-intrecciate/"
+        },
+        {
+          "id": "teatro-franco-parenti-battuage-2027-02-23",
+          "title": "Battuage",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-23",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464665",
+          "page": "https://teatrofrancoparenti.it/spettacolo/battuage/"
+        },
+        {
+          "id": "teatro-franco-parenti-diario-di-lina-2027-02-23",
+          "title": "Diario di Lina",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-23",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228696464664",
+          "page": "https://teatrofrancoparenti.it/spettacolo/diario-di-lina/"
+        },
+        {
+          "id": "teatro-franco-parenti-finale-di-partita-2027-02-23",
+          "title": "Finale di partita",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-23",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884892",
+          "page": "https://teatrofrancoparenti.it/spettacolo/finale-di-partita/"
+        },
+        {
+          "id": "teatro-elfo-puccini-la-guerra-com-e-2027-02-23",
+          "title": "La guerra com'è",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-02-23",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528147",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/la-guerra-com-e.htm"
+        },
+        {
+          "id": "teatro-nazionale-mrs-doubtfire-il-musical-2027-02-23",
+          "title": "Mrs. Doubtfire – Il musical",
+          "theatre": "teatro-nazionale",
+          "first": "2027-02-23",
+          "last": "2027-03-14",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/artist/mrs-doubtfire-musical/",
+          "page": "https://teatronazionale.it/produzione/mrs-doubtfire-il-musical/"
+        },
+        {
+          "id": "teatro-manzoni-i-turni-2027-02-25",
+          "title": "I turni",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-25",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4232991",
+          "page": "https://www.teatromanzoni.it/eventi/i-turni/"
+        },
+        {
+          "id": "teatro-carcano-tre-variazioni-della-vita-2027-02-25",
+          "title": "Tre variazioni della vita",
+          "theatre": "teatro-carcano",
+          "first": "2027-02-25",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/tre-variazioni-della-vita-ugo-dighero-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/tre-variazioni-della-vita-ugo-dighero-2627.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-alessandro-siani-vivavoce-2027-02-26",
+          "title": "Alessandro Siani – VivaVoce",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-26",
+          "last": "2027-02-28",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=661",
+          "page": "https://www.teatroarcimboldi.it/fat-event/alessandro-siani-vivavoce/"
+        },
+        {
+          "id": "teatro-franco-parenti-amici-impossibili-2027-02-27",
+          "title": "Amici impossibili",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-02-27",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449802",
+          "page": "https://teatrofrancoparenti.it/spettacolo/amici-impossibili/"
+        },
+        {
+          "id": "teatro-alla-scala-igor-levit-beethoven-i-2027-02-28",
+          "title": "Igor Levit – Beethoven I",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-02-28",
+          "last": "2027-02-28",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/grandi-pianisti-alla-scala/igor-levit-beethoven-febbraio-2027.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/grandi-pianisti-alla-scala/igor-levit-beethoven-febbraio-2027.html"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-l-ape-maia-il-musical-2027-02-28",
+          "title": "L’ape Maia – Il musical",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-02-28",
+          "last": "2027-02-28",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=679",
+          "page": "https://www.teatroarcimboldi.it/fat-event/l-ape-maia-il-musical-tam-kids/?sd=1803808800&ed=1803816000"
+        },
+        {
+          "id": "teatro-alla-scala-klaus-makela-mahler-7-2027-03-01",
+          "title": "Klaus Mäkelä – Mahler 7",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-01",
+          "last": "2027-03-06",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/klaus-makela-mahler-7.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/klaus-makela-mahler-7.html"
+        },
+        {
+          "id": "teatro-manzoni-vi-racconto-il-cinema-2027-03-01",
+          "title": "Vi racconto il cinema",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-01",
+          "last": "2027-03-01",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4173134",
+          "page": "https://www.teatromanzoni.it/eventi/vi-racconto-il-cinema/"
+        },
+        {
+          "id": "teatro-franco-parenti-concerto-per-uno-sconosciuto-2027-03-02",
+          "title": "Concerto per uno sconosciuto",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-02",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228698753389",
+          "page": "https://teatrofrancoparenti.it/spettacolo/concerto-per-uno-sconosciuto/"
+        },
+        {
+          "id": "teatro-elfo-puccini-l-uomo-la-bestia-e-la-virtu-2027-03-02",
+          "title": "L'uomo, la bestia e la virtù",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-02",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528150",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/l-uomo-la-bestia-e-la-virtu.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-le-smanie-per-la-villeggiatura-2027-03-02",
+          "title": "Le smanie per la villeggiatura",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-02",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884893",
+          "page": "https://teatrofrancoparenti.it/spettacolo/le-smanie-per-la-villeggiatura/"
+        },
+        {
+          "id": "piccolo-teatro-strehler-quinto-non-uccidere-2027-03-02",
+          "title": "Quinto: Non Uccidere",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-03-02",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685339674",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/quinto-non-uccidere"
+        },
+        {
+          "id": "teatro-elfo-puccini-aleksej-e-yulia-2027-03-03",
+          "title": "Aleksej e Yulia",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-03",
+          "last": "2027-03-25",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528189",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/aleksej-e-yulia.htm"
+        },
+        {
+          "id": "teatro-alla-scala-giselle-2027-03-03",
+          "title": "Giselle",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-03",
+          "last": "2027-03-16",
+          "genre": "dance",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/giselle.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/giselle.html"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-marco-travaglio-cornuti-e-contenti-2027-03-03",
+          "title": "Marco Travaglio – Cornuti e contenti",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-03",
+          "last": "2027-03-03",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=702",
+          "page": "https://www.teatroarcimboldi.it/fat-event/marco-travaglio/?sd=1804104000&ed=1804111200"
+        },
+        {
+          "id": "piccolo-teatro-grassi-viaggio-a-hong-kong-2027-03-03",
+          "title": "Viaggio a Hong Kong",
+          "theatre": "piccolo-teatro-grassi",
+          "first": "2027-03-03",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685339679",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/viaggio-a-hong-kong"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-angelo-pintus-loro-non-sanno-niente-2027-03-04",
+          "title": "Angelo Pintus – Loro non sanno niente",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-04",
+          "last": "2027-03-07",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=648",
+          "page": "https://www.teatroarcimboldi.it/fat-event/angelo-pintus-loro-non-sanno-niente/?sd=1798751700&ed=1798757940"
+        },
+        {
+          "id": "teatro-franco-parenti-cost-of-living-2027-03-04",
+          "title": "Cost of living",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-04",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884886",
+          "page": "https://teatrofrancoparenti.it/spettacolo/cost-of-living/"
+        },
+        {
+          "id": "teatro-carcano-seasons-oltre-le-stagioni-2027-03-04",
+          "title": "Seasons – Oltre le stagioni",
+          "theatre": "teatro-carcano",
+          "first": "2027-03-04",
+          "last": "2027-03-07",
+          "genre": "dance",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/seasons-oltre-le-stagioni-kataklo-athletic-dance-theatre-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/seasons-oltre-le-stagioni-kataklo-athletic-dance-theatre-2627.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-les-etoiles-2027-03-06",
+          "title": "Les Étoiles",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-06",
+          "last": "2027-03-07",
+          "genre": "dance",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=709",
+          "page": "https://www.teatroarcimboldi.it/fat-event/les-etoiles/"
+        },
+        {
+          "id": "teatro-franco-parenti-un-due-tre-turandot-2027-03-06",
+          "title": "Un, due, tre... Turandot!",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-06",
+          "last": "2027-03-07",
+          "genre": "opera",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449803",
+          "page": "https://teatrofrancoparenti.it/spettacolo/un-due-tre-turandot/"
+        },
+        {
+          "id": "teatro-elfo-puccini-chiara-pagliaccia-la-rabbia-2027-03-08",
+          "title": "Chiara Pagliaccia - La rabbia",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-08",
+          "last": "2027-03-08",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/artist/chiara-pagliaccia/chiara-pagliaccia-la-rabbia-3971831/",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/chiara-pagliaccia.htm"
+        },
+        {
+          "id": "teatro-carcano-eumenidi-2027-03-09",
+          "title": "Eumenidi",
+          "theatre": "teatro-carcano",
+          "first": "2027-03-09",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/eumenidi-serena-sinigaglia-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/eumenidi-serena-sinigaglia-2627.htm"
+        },
+        {
+          "id": "teatro-manzoni-il-babysitter-quando-diventerai-piccolo-capirai-2027-03-09",
+          "title": "Il babysitter - Quando diventerai piccolo capirai",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-09",
+          "last": "2027-03-10",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=3857869",
+          "page": "https://www.teatromanzoni.it/eventi/il-babysitter-3/"
+        },
+        {
+          "id": "teatro-elfo-puccini-re-lear-e-morto-a-mosca-2027-03-09",
+          "title": "Re Lear è morto a Mosca",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-09",
+          "last": "2027-03-25",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528174",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/re-lear-e-morto-a-mosca.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-23-ore-e-mezza-2027-03-10",
+          "title": "23 ore e mezza",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-10",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884894",
+          "page": "https://teatrofrancoparenti.it/spettacolo/23-ore-e-mezza/"
+        },
+        {
+          "id": "teatro-elfo-puccini-orlando-la-commedia-2027-03-10",
+          "title": "Orlando. La commedia",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-10",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528151",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/orlando-la-commedia.htm"
+        },
+        {
+          "id": "teatro-manzoni-a-casa-tutti-bene-2027-03-11",
+          "title": "A casa tutti bene",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-11",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=2150886",
+          "page": "https://www.teatromanzoni.it/eventi/a-casa-tutti-bene/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-notre-dame-de-paris-2027-03-11",
+          "title": "Notre Dame de Paris",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-11",
+          "last": "2027-03-29",
+          "genre": "musical",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=673",
+          "page": "https://www.teatroarcimboldi.it/fat-event/notre-dame-de-paris/"
+        },
+        {
+          "id": "teatro-elfo-puccini-felicia-2027-03-13",
+          "title": "Felicia",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-13",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228684861343",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/felicia.htm"
+        },
+        {
+          "id": "piccolo-teatro-strehler-la-fiaba-delle-fiabe-2027-03-13",
+          "title": "La fiaba delle fiabe",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-03-13",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228698237901",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-fiaba-delle-fiabe"
+        },
+        {
+          "id": "teatro-franco-parenti-sasso-liscio-foglia-rossa-guscio-di-noce-2027-03-13",
+          "title": "Sasso liscio, foglia rossa, guscio di noce",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-13",
+          "last": "2027-03-13",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449804",
+          "page": "https://teatrofrancoparenti.it/spettacolo/sasso-liscio-foglia-rossa-guscio-di-noce/"
+        },
+        {
+          "id": "teatro-manzoni-la-favola-del-re-leone-2027-03-14",
+          "title": "La favola del Re Leone",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-14",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4026755",
+          "page": "https://www.teatromanzoni.it/eventi/la-favola-del-re-leone-2/"
+        },
+        {
+          "id": "teatro-alla-scala-quintetto-di-fiati-del-teatro-alla-scala-con-michele-gamba-2027-03-14",
+          "title": "Quintetto di fiati del Teatro alla Scala con Michele Gamba",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-14",
+          "last": "2027-03-14",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/musica-da-camera-al-ridotto-toscanini/quintetto-di-fiati-del-teatro-alla-scala-con-michele-gamba.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/musica-da-camera-al-ridotto-toscanini/quintetto-di-fiati-del-teatro-alla-scala-con-michele-gamba.html"
+        },
+        {
+          "id": "teatro-elfo-puccini-dylan-moran-looking-for-trouble-2027-03-15",
+          "title": "Dylan Moran - Looking for Trouble",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-15",
+          "last": "2027-03-15",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/dylan-moran-teatro-elfo-puccini-22207316/",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/dylan-moran-looking-for-trouble.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-gio-evan-persone-luminose-2027-03-15",
+          "title": "Gio Evan – Persone luminose",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-15",
+          "last": "2027-03-15",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=703",
+          "page": "https://www.teatroarcimboldi.it/fat-event/gio-evan/?sd=1805140800&ed=1805148000"
+        },
+        {
+          "id": "teatro-franco-parenti-gli-anni-70-sole-e-luna-2027-03-15",
+          "title": "Gli anni '70, sole e luna",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-15",
+          "last": "2027-03-16",
+          "genre": "other",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228702933777",
+          "page": "https://teatrofrancoparenti.it/spettacolo/gli-anni-70-sole-e-luna/"
+        },
+        {
+          "id": "teatro-manzoni-minimi-sistemi-e-poco-altro-2027-03-15",
+          "title": "Minimi sistemi e poco altro",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-15",
+          "last": "2027-03-15",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4207629",
+          "page": "https://www.teatromanzoni.it/eventi/minimi-sistemi-e-poco-altro/"
+        },
+        {
+          "id": "teatro-alla-scala-sir-simon-rattle-matthaus-passion-freiburger-barockorchester-2027-03-15",
+          "title": "Sir Simon Rattle – Matthäus-Passion – Freiburger Barockorchester",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-15",
+          "last": "2027-03-15",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/orchestre-ospiti/sir-simon-rattle-matthaus-passion-freiburger-barockorchester.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/orchestre-ospiti/sir-simon-rattle-matthaus-passion-freiburger-barockorchester.html"
+        },
+        {
+          "id": "teatro-elfo-puccini-improvvisamente-l-estate-scorsa-2027-03-16",
+          "title": "Improvvisamente l'estate scorsa",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-16",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528152",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/improvvisamente-l-estate-scorsa.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-la-cerimonia-del-massaggio-2027-03-16",
+          "title": "La cerimonia del massaggio",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-16",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228697818000",
+          "page": "https://teatrofrancoparenti.it/spettacolo/la-cerimonia-del-massaggio/"
+        },
+        {
+          "id": "piccolo-teatro-strehler-mont-ventoux-2027-03-17",
+          "title": "Mont Ventoux",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-03-17",
+          "last": "2027-03-21",
+          "genre": "dance",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284775",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/mont-ventoux"
+        },
+        {
+          "id": "teatro-franco-parenti-odissea-2027-03-17",
+          "title": "Odissea",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-17",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228688884895",
+          "page": "https://teatrofrancoparenti.it/spettacolo/odissea/"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-castelli-di-rabbia-2027-03-18",
+          "title": "Castelli di rabbia",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-03-18",
+          "last": "2027-04-09",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284755",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/castelli-di-rabbia"
+        },
+        {
+          "id": "teatro-carcano-too-late-2027-03-18",
+          "title": "Too Late",
+          "theatre": "teatro-carcano",
+          "first": "2027-03-18",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/too-late-anna-bonaiuto-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/too-late-anna-bonaiuto-2627.htm"
+        },
+        {
+          "id": "piccolo-teatro-strehler-la-fiaba-delle-fiabe-2027-03-20",
+          "title": "La fiaba delle fiabe",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-03-20",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228698237901",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/la-fiaba-delle-fiabe"
+        },
+        {
+          "id": "teatro-elfo-puccini-sono-nata-il-21-a-primavera-2027-03-20",
+          "title": "Sono nata il 21 a primavera",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-20",
+          "last": "2027-03-20",
+          "genre": "other",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228702933981",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/il-menu-della-poesia-primavera-27.htm"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-rapunzel-2027-03-21",
+          "title": "Rapunzel",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-21",
+          "last": "2027-03-21",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=680",
+          "page": "https://www.teatroarcimboldi.it/fat-event/rapunzel-tam-kids/?sd=1805623200&ed=1805630400"
+        },
+        {
+          "id": "teatro-nazionale-abba-dancing-queen-and-much-more-2027-03-22",
+          "title": "ABBA – Dancing Queen and Much More",
+          "theatre": "teatro-nazionale",
+          "first": "2027-03-22",
+          "last": "2027-03-22",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/eventseries/abba-dancing-queen-and-much-more-4248540/",
+          "page": "https://teatronazionale.it/produzione/abba-dancing-queen-and-much-more/"
+        },
+        {
+          "id": "piccolo-teatro-studio-melato-arianna-fedra-didone-2027-03-22",
+          "title": "Arianna, Fedra, Didone",
+          "theatre": "piccolo-teatro-studio-melato",
+          "first": "2027-03-22",
+          "last": "2027-03-22",
+          "genre": "concert",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228706107114",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/arianna-fedra-didone"
+        },
+        {
+          "id": "piccolo-teatro-strehler-il-sindaco-del-rione-sanita-2027-03-22",
+          "title": "Il sindaco del rione Sanità",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-03-22",
+          "last": "2027-03-25",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685284764",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/il-sindaco-del-rione-sanita"
+        },
+        {
+          "id": "teatro-manzoni-la-rivalutazione-della-tristezza-2027-03-22",
+          "title": "La rivalutazione della tristezza",
+          "theatre": "teatro-manzoni",
+          "first": "2027-03-22",
+          "last": "2027-03-23",
+          "genre": "concert",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=3851904",
+          "page": "https://www.teatromanzoni.it/eventi/la-rivalutazione-della-tristezza/"
+        },
+        {
+          "id": "teatro-degli-arcimboldi-paolo-crepet-riprendersi-l-anima-2027-03-22",
+          "title": "Paolo Crepet – Riprendersi l’anima",
+          "theatre": "teatro-degli-arcimboldi",
+          "first": "2027-03-22",
+          "last": "2027-03-22",
+          "genre": "other",
+          "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=642",
+          "page": "https://www.teatroarcimboldi.it/fat-event/paolocrepet-2/?sd=1805745600&ed=1805752800"
+        },
+        {
+          "id": "teatro-nazionale-grupo-compay-segundo-da-buena-vista-social-club-2027-03-23",
+          "title": "Grupo Compay Segundo da Buena Vista Social Club",
+          "theatre": "teatro-nazionale",
+          "first": "2027-03-23",
+          "last": "2027-03-23",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/grupo-compay-segundo-de-buena-vista-social-club-teatro-nazionale-italiana-assicurazioni-22302856/",
+          "page": "https://teatronazionale.it/produzione/grupo-compay-segundo-da-buena-vista-social-club/"
+        },
+        {
+          "id": "teatro-franco-parenti-intelligenza-naturale-2027-03-23",
+          "title": "Intelligenza Naturale",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-23",
+          "last": "2027-03-24",
+          "genre": "other",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228697818001",
+          "page": "https://teatrofrancoparenti.it/spettacolo/intelligenza-naturale/"
+        },
+        {
+          "id": "teatro-elfo-puccini-lapocalisse-2027-03-23",
+          "title": "Lapocalisse",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-23",
+          "last": "2027-03-25",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528156",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/lapocalisse.htm"
+        },
+        {
+          "id": "teatro-alla-scala-riccardo-chailly-johannes-passion-2027-03-23",
+          "title": "Riccardo Chailly – Johannes-Passion",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-23",
+          "last": "2027-03-26",
+          "genre": "concert",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/riccardo-chailly-johannes-passion.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/concerti/stagione-sinfonica/riccardo-chailly-johannes-passion.html"
+        },
+        {
+          "id": "teatro-alla-scala-anna-bolena-2027-03-30",
+          "title": "Anna Bolena",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-03-30",
+          "last": "2027-04-16",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/anna-bolena.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/anna-bolena.html"
+        },
+        {
+          "id": "teatro-elfo-puccini-cuore-di-porco-2027-03-30",
+          "title": "Cuore di porco",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-30",
+          "last": "2027-04-01",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528175",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/cuore-di-porco.htm"
+        },
+        {
+          "id": "teatro-franco-parenti-io-mai-niente-con-nessuno-avevo-fatto-2027-03-30",
+          "title": "Io, mai niente con nessuno avevo fatto",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-30",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228698753390",
+          "page": "https://teatrofrancoparenti.it/spettacolo/io-mai-niente-con-nessuno-avevo-fatto/"
+        },
+        {
+          "id": "teatro-franco-parenti-lettera-di-una-sconosciuta-2027-03-30",
+          "title": "Lettera di una sconosciuta",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-30",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228699342114",
+          "page": "https://teatrofrancoparenti.it/spettacolo/lettera-di-una-sconosciuta/"
+        },
+        {
+          "id": "teatro-franco-parenti-resteremo-per-sempre-qui-buone-ad-aspettarti-2027-03-30",
+          "title": "Resteremo per sempre qui buone ad aspettarti",
+          "theatre": "teatro-franco-parenti",
+          "first": "2027-03-30",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228697818002",
+          "page": "https://teatrofrancoparenti.it/spettacolo/resteremo-per-sempre-qui-buone-ad-aspettarti/"
+        },
+        {
+          "id": "teatro-elfo-puccini-a-mirror-uno-spettacolo-falso-e-non-autorizzato-2027-03-31",
+          "title": "A Mirror. Uno spettacolo falso e non autorizzato",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-03-31",
+          "last": "2027-04-04",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228683528153",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/a-mirror.htm"
+        }
+      ]
+    },
+    {
+      "id": "roma",
+      "name": "Roma",
+      "country": "IT",
+      "zone": "Europe/Rome",
+      "latitude": 41.9,
+      "longitude": 12.496,
+      "theatres": [
+        {
+          "name": "Il Sistina",
+          "latitude": 41.904,
+          "longitude": 12.487,
+          "site": "https://ilsistina.it/",
+          "id": "il-sistina"
+        },
+        {
+          "name": "Teatro Brancaccio",
+          "latitude": 41.893,
+          "longitude": 12.501,
+          "site": "https://teatrobrancaccio.it/",
+          "id": "teatro-brancaccio"
+        },
+        {
+          "name": "Teatro Ambra Jovinelli",
+          "latitude": 41.896,
+          "longitude": 12.508,
+          "site": "https://www.ambrajovinelli.org/",
+          "id": "teatro-ambra-jovinelli"
+        },
+        {
+          "name": "Teatro Argentina",
+          "latitude": 41.896,
+          "longitude": 12.476,
+          "site": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
+          "id": "teatro-argentina"
+        },
+        {
+          "name": "Teatro India",
+          "latitude": 41.869,
+          "longitude": 12.472,
+          "site": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/",
+          "id": "teatro-india"
+        },
+        {
+          "name": "Teatro Torlonia",
+          "latitude": 41.913,
+          "longitude": 12.512,
+          "site": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/",
+          "id": "teatro-torlonia"
+        },
+        {
+          "name": "Teatro Valle",
+          "latitude": 41.897,
+          "longitude": 12.475,
+          "site": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/",
+          "id": "teatro-valle"
+        }
+      ],
+      "shows": [
+        {
+          "id": "teatro-torlonia-la-mosca-verdolina-2026-12-17",
+          "title": "La mosca Verdolina",
+          "theatre": "teatro-torlonia",
+          "first": "2026-12-17",
+          "last": "2027-01-06",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/la-mosca-verdolina/318273",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/la-mosca-verdolina/"
+        },
+        {
+          "id": "il-sistina-mamma-mia-il-musical-2026-12-17",
+          "title": "Mamma Mia! Il musical",
+          "theatre": "il-sistina",
+          "first": "2026-12-17",
+          "last": "2027-01-17",
+          "genre": "musical",
+          "tickets": "https://ilsistina.18tickets.it/event/55850",
+          "page": "https://ilsistina.it/mamma-mia-2026/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-ruoli-secondari-2026-12-22",
+          "title": "Ruoli secondari",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2026-12-22",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/ruoli-secondari/303749",
+          "page": "https://www.ambrajovinelli.org/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetekdal-22-dicembre-26-al-10-gennaio-27/"
+        },
+        {
+          "id": "teatro-india-storie-di-natale-2026-12-22",
+          "title": "Storie di Natale",
+          "theatre": "teatro-india",
+          "first": "2026-12-22",
+          "last": "2027-01-06",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/storie-di-natale/318279",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/storie-di-natale-6/"
+        },
+        {
+          "id": "teatro-brancaccio-assassinio-sull-orient-express-2026-12-26",
+          "title": "Assassinio sull'Orient Express",
+          "theatre": "teatro-brancaccio",
+          "first": "2026-12-26",
+          "last": "2027-01-10",
+          "genre": "play",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=869",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/"
+        },
+        {
+          "id": "teatro-valle-dialoghi-sinfonici-operette-2026-12-29",
+          "title": "Dialoghi sinfonici – Operette",
+          "theatre": "teatro-valle",
+          "first": "2026-12-29",
+          "last": "2026-12-30",
+          "genre": "concert",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/operette-le-grandi-melodie-di-franz-lehar/328411",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/dialoghi-sinfonici-operette/"
+        },
+        {
+          "id": "teatro-argentina-la-pazzia-di-re-giorgio-2027-01-09",
+          "title": "La pazzia di Re Giorgio",
+          "theatre": "teatro-argentina",
+          "first": "2027-01-09",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/la-pazzia-di-re-giorgio/319272",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/la-pazzia-di-re-giorgio-con-massimo-popolizio/"
+        },
+        {
+          "id": "teatro-brancaccio-commedia-musicale-tour-2027-01-12",
+          "title": "Commedia musicale Tour",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-12",
+          "last": "2027-01-12",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/michele-bravi-teatri-2026-teatro-brancaccio-21867405/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/commedia-musicale-tour/"
+        },
+        {
+          "id": "teatro-torlonia-ritratto-d-autore-2027-01-12",
+          "title": "Ritratto d'autore",
+          "theatre": "teatro-torlonia",
+          "first": "2027-01-12",
+          "last": "2027-01-12",
+          "genre": "concert",
+          "tickets": "https://www.vivaticket.com/it/tour/ritratto-d-autore/5072",
+          "page": "https://www.teatrodiroma.net/progetti/attivita-culturali/rassegna-ritratto-dautore-a-cura-di-roma-tre-orchestra/"
+        },
+        {
+          "id": "teatro-torlonia-inaudite-suffragista-2027-01-13",
+          "title": "Inaudite – Suffragista",
+          "theatre": "teatro-torlonia",
+          "first": "2027-01-13",
+          "last": "2027-01-13",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/inaudite-storie-di-sei-donne-dell-assemblea-costituente-suffragista/329374",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/inaudite/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-la-cosa-giusta-2027-01-13",
+          "title": "La cosa giusta",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-01-13",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/la-cosa-giusta/303746",
+          "page": "https://www.ambrajovinelli.org/la-cosa-giusta-dal-13-al-24-gennaio-2027/"
+        },
+        {
+          "id": "teatro-brancaccio-usa-il-cervello-2027-01-13",
+          "title": "Usa il cervello",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-13",
+          "last": "2027-01-13",
+          "genre": "other",
+          "tickets": "https://www.clappit.com/biglietti-hce/biglietti-hce/biglietti/usa-il-cervello-13-gennaio-2027-teatro-brancaccio-roma-42949.html",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/usa-il-cervello/"
+        },
+        {
+          "id": "teatro-valle-stato-contro-nolan-2027-01-14",
+          "title": "Stato contro Nolan",
+          "theatre": "teatro-valle",
+          "first": "2027-01-14",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/stato-contro-nolan-un-posto-tranquillo/318859",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/stato-contro-nolan/"
+        },
+        {
+          "id": "teatro-brancaccio-solo-2027-01-15",
+          "title": "Solo",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-15",
+          "last": "2027-01-17",
+          "genre": "other",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=879",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/solo/"
+        },
+        {
+          "id": "teatro-torlonia-petites-histoires-sans-paroles-2027-01-16",
+          "title": "Petites histoires sans paroles",
+          "theatre": "teatro-torlonia",
+          "first": "2027-01-16",
+          "last": "2027-01-17",
+          "genre": "other",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/petites-histoires-sans-paroles/320687",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/petites-histoires-sans-paroles-2/"
+        },
+        {
+          "id": "il-sistina-amedeo-minghi-anniversari-tour-2027-01-18",
+          "title": "Amedeo Minghi – Anniversari Tour",
+          "theatre": "il-sistina",
+          "first": "2027-01-18",
+          "last": "2027-01-18",
+          "genre": "concert",
+          "tickets": "https://ilsistina.18tickets.it/event/69116",
+          "page": "https://ilsistina.it/amedeo-minghi-2027/"
+        },
+        {
+          "id": "il-sistina-lunga-vita-agli-alberi-2027-01-19",
+          "title": "Lunga vita agli alberi",
+          "theatre": "il-sistina",
+          "first": "2027-01-19",
+          "last": "2027-01-19",
+          "genre": "play",
+          "tickets": "https://ilsistina.18tickets.it/event/67037",
+          "page": "https://ilsistina.it/lunga-vita-agli-alberi/"
+        },
+        {
+          "id": "teatro-brancaccio-gaber-mi-fa-male-il-mondo-2027-01-20",
+          "title": "Gaber – Mi fa male il mondo",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-20",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=885",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/gaber-mi-fa-male-il-mondo/"
+        },
+        {
+          "id": "il-sistina-maccio-capatonda-spettacolo-teatrale-2027-01-20",
+          "title": "Maccio Capatonda – Spettacolo teatrale",
+          "theatre": "il-sistina",
+          "first": "2027-01-20",
+          "last": "2027-01-21",
+          "genre": "play",
+          "tickets": "https://ilsistina.18tickets.it/event/74198",
+          "page": "https://ilsistina.it/maccio-capatonda/"
+        },
+        {
+          "id": "teatro-torlonia-quartett-2027-01-21",
+          "title": "Quartett",
+          "theatre": "teatro-torlonia",
+          "first": "2027-01-21",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/quartett/319266",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/quartet-heiner-mulle/"
+        },
+        {
+          "id": "il-sistina-totalmente-incompatibili-2027-01-22",
+          "title": "Totalmente incompatibili",
+          "theatre": "il-sistina",
+          "first": "2027-01-22",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://ilsistina.18tickets.it/event/57665",
+          "page": "https://ilsistina.it/totalmente-incompatibili/"
+        },
+        {
+          "id": "teatro-india-marmocchio-2027-01-23",
+          "title": "Marmocchio",
+          "theatre": "teatro-india",
+          "first": "2027-01-23",
+          "last": "2027-01-24",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/marmocchio-una-specie-di-pinocchio-di-marmo/319247",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/marmocchio/"
+        },
+        {
+          "id": "teatro-brancaccio-cornuti-e-contenti-2027-01-25",
+          "title": "Cornuti e contenti",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-25",
+          "last": "2027-01-25",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/marco-travaglio-cornuti-e-contenti-teatro-brancaccio-21655905/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/cornuti-e-contenti-2027/"
+        },
+        {
+          "id": "teatro-brancaccio-fatti-di-musica-2027-01-26",
+          "title": "Fatti di musica",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-26",
+          "last": "2027-01-26",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/pietro-morello-fatti-di-musica-teatro-brancaccio-22128093/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/fatti-di-musica/"
+        },
+        {
+          "id": "teatro-valle-il-male-oscuro-2027-01-26",
+          "title": "Il male oscuro",
+          "theatre": "teatro-valle",
+          "first": "2027-01-26",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/il-male-oscuro/318912",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/il-male-oscuro/"
+        },
+        {
+          "id": "teatro-brancaccio-il-cantico-2027-01-27",
+          "title": "Il Cantico",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-27",
+          "last": "2027-01-27",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/angelo-branduardi-il-cantico-teatro-brancaccio-22149218/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/il-cantico/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-incendi-2027-01-27",
+          "title": "Incendi",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-01-27",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/incendi/303745",
+          "page": "https://www.ambrajovinelli.org/incendi-dal-27-gennaio-al-7-febbraio-2027/"
+        },
+        {
+          "id": "teatro-india-lu-santo-jullare-francesco-2027-01-27",
+          "title": "Lu Santo Jullàre Francesco",
+          "theatre": "teatro-india",
+          "first": "2027-01-27",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/lu-santo-jullare-fran%C3%A7esco/319248",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/lu-santo-jullare-francesco/"
+        },
+        {
+          "id": "il-sistina-voglio-vederti-danzare-2027-01-27",
+          "title": "Voglio vederti danzare",
+          "theatre": "il-sistina",
+          "first": "2027-01-27",
+          "last": "2027-01-27",
+          "genre": "concert",
+          "tickets": "https://ilsistina.18tickets.it/event/104360",
+          "page": "https://ilsistina.it/voglio-vederti-danzare/"
+        },
+        {
+          "id": "teatro-brancaccio-all-you-need-is-love-2027-01-28",
+          "title": "All You Need Is Love",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-28",
+          "last": "2027-01-28",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/event/all-you-need-is-love-teatro-brancaccio-22360044/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/all-you-need-is-love/"
+        },
+        {
+          "id": "teatro-torlonia-crisotemi-2027-01-28",
+          "title": "Crisotemi",
+          "theatre": "teatro-torlonia",
+          "first": "2027-01-28",
+          "last": "2027-01-31",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/crisotemi/319267",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/crisotemi/"
+        },
+        {
+          "id": "teatro-brancaccio-prima-della-prima-il-mio-viaggio-nei-sentimenti-2027-01-30",
+          "title": "Prima della prima – Il mio viaggio nei sentimenti",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-01-30",
+          "last": "2027-01-31",
+          "genre": "other",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=882",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/prima-della-prima/"
+        },
+        {
+          "id": "teatro-argentina-una-delle-ultime-sere-di-carnovale-2027-02-02",
+          "title": "Una delle ultime sere di Carnovale",
+          "theatre": "teatro-argentina",
+          "first": "2027-02-02",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/una-delle-ultime-sere-di-carnovale/319273",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/una-delle-ultime-sere-di-carnovale/"
+        },
+        {
+          "id": "teatro-brancaccio-bare-bones-live-2027-02-03",
+          "title": "Bare Bones Live",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-02-03",
+          "last": "2027-02-03",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/bryan-adams-bare-bones-teatro-brancaccio-22309556/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/bare-bones-live/"
+        },
+        {
+          "id": "teatro-torlonia-gertrude-lucia-e-le-altre-2027-02-03",
+          "title": "Gertrude, Lucia e le altre",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-03",
+          "last": "2027-02-07",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/gertrude-lucia-e-le-altre-le-donne-del-rivoluzionario-manzoni/319270",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/gertrude-lucia-e-le-altre/"
+        },
+        {
+          "id": "teatro-valle-dopo-la-prova-2027-02-04",
+          "title": "Dopo la prova",
+          "theatre": "teatro-valle",
+          "first": "2027-02-04",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/dopo-la-prova/318846",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/dopo-la-prova/"
+        },
+        {
+          "id": "teatro-brancaccio-fuori-di-tela-2027-02-04",
+          "title": "Fuori di tela",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-02-04",
+          "last": "2027-02-04",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/filippo-caccamo-fuori-di-tela-teatro-brancaccio-21870948/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/fuori-di-tela/"
+        },
+        {
+          "id": "teatro-brancaccio-la-mente-in-scena-2027-02-05",
+          "title": "La mente in scena",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-02-05",
+          "last": "2027-02-05",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/stefania-andreoli-la-mente-in-scena-teatro-brancaccio-21872418/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/la-mente-in-scena/"
+        },
+        {
+          "id": "teatro-india-classics-2027-02-06",
+          "title": "Clàssics",
+          "theatre": "teatro-india",
+          "first": "2027-02-06",
+          "last": "2027-02-07",
+          "genre": "other",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/classics/319249",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/classics/"
+        },
+        {
+          "id": "teatro-brancaccio-on-the-road-again-2027-02-06",
+          "title": "On the Road Again",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-02-06",
+          "last": "2027-02-06",
+          "genre": "concert",
+          "tickets": "https://www.ticketone.it/event/pfm-premiata-forneria-marconi-on-the-road-again-cook-la-buona-novella-teatro-brancaccio-21972589/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/on-the-road-again/"
+        },
+        {
+          "id": "teatro-india-vorrei-una-voce-2027-02-09",
+          "title": "Vorrei una voce",
+          "theatre": "teatro-india",
+          "first": "2027-02-09",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/vorrei-una-voce/319242",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/vorrei-una-voce-le-canzoni-di-mina/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-educazione-sentimentale-2027-02-10",
+          "title": "Educazione sentimentale",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-02-10",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/educazione-sentimentale/303744",
+          "page": "https://www.ambrajovinelli.org/educazione-sentimentale-dal-10-al-21-febbraio-2027/"
+        },
+        {
+          "id": "il-sistina-priscilla-la-regina-del-deserto-2027-02-10",
+          "title": "Priscilla – La regina del deserto",
+          "theatre": "il-sistina",
+          "first": "2027-02-10",
+          "last": "2027-02-21",
+          "genre": "musical",
+          "tickets": "https://ilsistina.18tickets.it/event/55883",
+          "page": "https://ilsistina.it/priscilla/"
+        },
+        {
+          "id": "teatro-brancaccio-raffaella-il-musical-2027-02-10",
+          "title": "Raffaella il musical",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-02-10",
+          "last": "2027-03-06",
+          "genre": "musical",
+          "tickets": "https://www.ticketone.it/artist/raffaella-musical/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/raffaella-il-musical/"
+        },
+        {
+          "id": "teatro-torlonia-week-end-2027-02-11",
+          "title": "Week-end",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-11",
+          "last": "2027-02-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/week-end/319271",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/week-end/"
+        },
+        {
+          "id": "teatro-torlonia-ritratto-d-autore-2027-02-16",
+          "title": "Ritratto d'autore",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-16",
+          "last": "2027-02-16",
+          "genre": "concert",
+          "tickets": "https://www.vivaticket.com/it/tour/ritratto-d-autore/5072",
+          "page": "https://www.teatrodiroma.net/progetti/attivita-culturali/rassegna-ritratto-dautore-a-cura-di-roma-tre-orchestra/"
+        },
+        {
+          "id": "teatro-torlonia-inaudite-presidente-2027-02-17",
+          "title": "Inaudite – Presidente",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-17",
+          "last": "2027-02-17",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/inaudite-storie-di-sei-donne-dell-assemblea-costituente-presidente/329372",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/inaudite/"
+        },
+        {
+          "id": "teatro-argentina-non-posso-narrare-la-mia-vita-2027-02-18",
+          "title": "Non posso narrare la mia vita",
+          "theatre": "teatro-argentina",
+          "first": "2027-02-18",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/non-posso-narrare-la-mia-vita/319274",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/non-posso-narrare-la-mia-vita/"
+        },
+        {
+          "id": "teatro-torlonia-ho-un-pezzettino-in-gola-2027-02-20",
+          "title": "Ho un pezzettino in gola",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-20",
+          "last": "2027-02-21",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/ho-un-pezzettino-in-gola/319278",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/ho-un-pezzettino-in-gola/"
+        },
+        {
+          "id": "teatro-india-the-body-of-an-american-2027-02-20",
+          "title": "The Body of an American",
+          "theatre": "teatro-india",
+          "first": "2027-02-20",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/the-body-of-an-american/319250",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/the-body-of-an-america/"
+        },
+        {
+          "id": "teatro-valle-la-governante-2027-02-23",
+          "title": "La governante",
+          "theatre": "teatro-valle",
+          "first": "2027-02-23",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/la-governante/318860",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/la-governante/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-replica-2027-02-23",
+          "title": "Replica",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-02-23",
+          "last": "2027-02-23",
+          "genre": "dance",
+          "tickets": "https://www.vivaticket.com/it/ticket/replica/323473"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-otello-2027-02-24",
+          "title": "Otello",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-02-24",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/otello/303763",
+          "page": "https://www.ambrajovinelli.org/otello-dal-24-febbraio-al-7-marzo-2027/"
+        },
+        {
+          "id": "teatro-torlonia-lei-non-sa-cosa-vuole-2027-02-25",
+          "title": "Lei non sa cosa vuole",
+          "theatre": "teatro-torlonia",
+          "first": "2027-02-25",
+          "last": "2027-02-28",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/lei-non-sa-cosa-vuole/319281",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/lei-non-sa-cosa-vuole/"
+        },
+        {
+          "id": "teatro-argentina-amleto-2027-03-02",
+          "title": "Amleto",
+          "theatre": "teatro-argentina",
+          "first": "2027-03-02",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/amleto/319276",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/amleto-3/"
+        },
+        {
+          "id": "teatro-brancaccio-in-buona-fede-2027-03-03",
+          "title": "In buona fede",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-03",
+          "last": "2027-03-03",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/tiziano-la-bella-teatro-brancaccio-22335495/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/in-buona-fede-2/"
+        },
+        {
+          "id": "teatro-india-la-firma-non-ti-fidare-2027-03-03",
+          "title": "La Firma. Non ti fidare",
+          "theatre": "teatro-india",
+          "first": "2027-03-03",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/la-firma-non-ti-fidare/319251",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/la-firma-non-ti-fidare/"
+        },
+        {
+          "id": "teatro-torlonia-beata-oscenita-2027-03-04",
+          "title": "Beata oscenità",
+          "theatre": "teatro-torlonia",
+          "first": "2027-03-04",
+          "last": "2027-03-07",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/beata-oscenita/319284",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/beata-oscenita/"
+        },
+        {
+          "id": "teatro-india-flusso-2027-03-06",
+          "title": "Flusso",
+          "theatre": "teatro-india",
+          "first": "2027-03-06",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/flusso/314971",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/flusso/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-faun-la-morte-del-cigno-elegia-2027-03-08",
+          "title": "Faun / La morte del cigno / Elegia",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-03-08",
+          "last": "2027-03-08",
+          "genre": "dance",
+          "tickets": "https://www.vivaticket.com/it/ticket/faun-la-morte-del-cigno-elegia/323472"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-le-nostre-donne-2027-03-10",
+          "title": "Le nostre donne",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-03-10",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/le-nostre-donne/303742",
+          "page": "https://www.ambrajovinelli.org/le-nostre-donne-dal-10-al-21-marzo-2027/"
+        },
+        {
+          "id": "teatro-valle-la-reginetta-di-leenane-2027-03-11",
+          "title": "La Reginetta di Leenane",
+          "theatre": "teatro-valle",
+          "first": "2027-03-11",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/la-reginetta-di-leenane/318858",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/la-reginetta-di-leenane/"
+        },
+        {
+          "id": "teatro-torlonia-fare-un-fuoco-2027-03-13",
+          "title": "Fare un fuoco",
+          "theatre": "teatro-torlonia",
+          "first": "2027-03-13",
+          "last": "2027-03-14",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/fare-un-fuoco/319285",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/fare-un-fuoco/"
+        },
+        {
+          "id": "teatro-brancaccio-salotto-paolantoni-2027-03-15",
+          "title": "Salotto Paolantoni",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-15",
+          "last": "2027-03-15",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/francesco-paolantoni-salotto-paolantoni-teatro-brancaccio-21912501/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/salotto-paolantoni/"
+        },
+        {
+          "id": "teatro-argentina-lo-zar-2027-03-16",
+          "title": "Lo zar",
+          "theatre": "teatro-argentina",
+          "first": "2027-03-16",
+          "last": "2027-03-25",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/lo-zar/319277",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/lo-zar-di-e-con-stefano-massini/"
+        },
+        {
+          "id": "teatro-brancaccio-frida-opera-musical-2027-03-17",
+          "title": "Frida Opera Musical",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-17",
+          "last": "2027-03-21",
+          "genre": "musical",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=867",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/frida-opera-musical-2026-2027/"
+        },
+        {
+          "id": "teatro-india-madri-2027-03-17",
+          "title": "Madri",
+          "theatre": "teatro-india",
+          "first": "2027-03-17",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/madri/319252",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/madri-un-viaggio-tra-memoria-ricordi-e-rapporto-madre-figlio/"
+        },
+        {
+          "id": "teatro-torlonia-archimede-2027-03-18",
+          "title": "Archimede",
+          "theatre": "teatro-torlonia",
+          "first": "2027-03-18",
+          "last": "2027-03-21",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/archimede-la-solitudine-di-un-genio/319293",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/archimede/"
+        },
+        {
+          "id": "teatro-brancaccio-le-donne-non-fanno-ridere-2027-03-22",
+          "title": "Le donne non fanno ridere",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-22",
+          "last": "2027-03-22",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/paolo-ruffini-le-donne-non-fanno-ridere-teatro-brancaccio-22190660/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/le-donne-non-fanno-ridere/"
+        },
+        {
+          "id": "teatro-brancaccio-ti-lascio-andare-2027-03-23",
+          "title": "Ti lascio andare",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-23",
+          "last": "2027-03-23",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/daniel-lumera-ti-lascio-andare-teatro-brancaccio-22190665/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/ti-lascio-andare/"
+        },
+        {
+          "id": "teatro-torlonia-inaudite-fata-2027-03-24",
+          "title": "Inaudite – Fata",
+          "theatre": "teatro-torlonia",
+          "first": "2027-03-24",
+          "last": "2027-03-24",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/inaudite-storie-di-sei-donne-dell-assemblea-costituente-fata/329375",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/inaudite/"
+        },
+        {
+          "id": "teatro-brancaccio-viaggio-al-centro-della-fisica-2027-03-24",
+          "title": "Viaggio al centro della fisica",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-24",
+          "last": "2027-03-24",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/vincenzo-schettini-viaggio-al-centro-della-fisica-teatro-brancaccio-22190662/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/viaggio-al-centro-della-fisica-lo-spettacolo-della-conoscenza/"
+        },
+        {
+          "id": "teatro-brancaccio-inimitabile-2027-03-25",
+          "title": "Inimitabile",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-25",
+          "last": "2027-03-25",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/ubaldo-pantani-inimitabile-teatro-brancaccio-22190664/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/inimitabile/"
+        },
+        {
+          "id": "teatro-brancaccio-din-don-down-2027-03-27",
+          "title": "Din Don Down",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-27",
+          "last": "2027-03-27",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/paolo-ruffini-din-don-down-teatro-brancaccio-22190663/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/din-don-down-2026-2027/"
+        },
+        {
+          "id": "teatro-ambra-jovinelli-moliere-l-arte-della-beffa-2027-03-31",
+          "title": "Molière – L'arte della beffa",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-03-31",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/moliere-l-arte-della-beffa/303743",
+          "page": "https://www.ambrajovinelli.org/moliere-larte-della-beffa-dal-31-marzo-al-11-aprile-2027/"
+        },
+        {
+          "id": "teatro-brancaccio-mrs-doubtfire-il-musical-2027-03-31",
+          "title": "Mrs Doubtfire il musical",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-03-31",
+          "last": "2027-04-18",
+          "genre": "musical",
+          "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=864",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/mrs-doubtfire/"
+        },
+        {
+          "id": "teatro-argentina-platonov-2027-03-31",
+          "title": "Platonov",
+          "theatre": "teatro-argentina",
+          "first": "2027-03-31",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/platonov/319279",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/platonov/"
+        }
+      ]
+    }
+  ]
+}
