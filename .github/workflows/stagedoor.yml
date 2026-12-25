@@ -1,9 +1,11 @@
 name: StageDoor programmes
 on:
+  schedule:
+    - cron: '23 4 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/stagedoor.yml', '.github/stagedoor/**', 'stagedoor/shows.json']
+    paths: ['.github/workflows/stagedoor.yml', '.github/stagedoor/**']
 permissions:
   contents: read
 concurrency:
@@ -11,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  verify:
+  collect:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
@@ -19,8 +21,64 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m pip install --disable-pip-version-check beautifulsoup4==4.14.3
+      - name: Test the extractors and publication checks
+        working-directory: .github/stagedoor
+        run: python3 -m unittest -q
       - name: Check both cities and collect public performances
         run: |
-          python3 -u .github/stagedoor/refresh.py
-          python3 .github/stagedoor/validate.py stagedoor/shows.json
-          git diff --stat -- stagedoor/shows.json
+          set -o pipefail
+          python3 -u .github/stagedoor/refresh.py | tee -a "$GITHUB_STEP_SUMMARY"
+          mkdir "$RUNNER_TEMP/checked"
+          cp stagedoor/shows.json .github/stagedoor/pending.json "$RUNNER_TEMP/checked/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checked-programme
+          path: ${{ runner.temp }}/checked/*.json
+          retention-days: 2
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: checked-programme
+          path: ${{ runner.temp }}/checked
+      - name: Validate the data and publish only the programme and its check dates
+        run: |
+          python3 .github/stagedoor/validate.py "$RUNNER_TEMP/checked/shows.json"
+          cp "$RUNNER_TEMP/checked/shows.json" stagedoor/shows.json
+          cp "$RUNNER_TEMP/checked/pending.json" .github/stagedoor/pending.json
+          git add -- stagedoor/shows.json .github/stagedoor/pending.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh StageDoor programmes for Milan and Rome"
+            git fetch --no-tags origin main
+            git diff --quiet "$GITHUB_SHA" origin/main -- stagedoor/shows.json .github/stagedoor .github/workflows/stagedoor.yml
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Request Pages publication and check the URL used by the app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          live=https://mattb4906.github.io/app-support/stagedoor/shows.json
+          published() {
+            curl -fsS --max-time 12 "$live" -o "$RUNNER_TEMP/live.json" && cmp -s stagedoor/shows.json "$RUNNER_TEMP/live.json"
+          }
+          if published; then exit 0; fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          for attempt in {1..30}; do
+            sleep 15
+            if published; then exit 0; fi
+          done
+          echo "::error::Public programme has not matched the verified file yet"
+          exit 1
