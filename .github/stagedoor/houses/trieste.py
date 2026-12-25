@@ -1,34 +1,25 @@
-"""Trieste: the Politeama Rossetti, home of the Teatro Stabile del Friuli Venezia Giulia, and the opera house, Teatro Lirico Giuseppe Verdi."""
+"""Trieste: the opera house, Teatro Lirico Giuseppe Verdi. The Politeama Rossetti refuses GitHub's servers (403, 25 December 2026) and is left out."""
 
 import re
-from collections import Counter
 from datetime import date
 
-from .tools import Source, links, month, show, text, venue
+from .tools import Source, show, text, venue
 
 ID = "trieste"
 TOWN = dict(name="Trieste", country="IT", zone="Europe/Rome", latitude=45.6495, longitude=13.7768, radius=20)
 
-ROSSETTI = "https://www.ilrossetti.it"
 VERDI = "https://www.teatroverdi-trieste.com"
 
 PAGES = {
-    "www.ilrossetti.it": r"https://www\.ilrossetti\.it(/it/spettacoli/[a-z0-9-]+)?/?",
     "www.teatroverdi-trieste.com": r"https://www\.teatroverdi-trieste\.com(/it/spettacoli/[a-z0-9-]+)?/?",
 }
 TICKETS = {
-    "ilrossetti.vivaticket.it": r"https://ilrossetti\.vivaticket\.it/it/event/[a-z0-9-]+/\d+",
     "www.teatroverdi-trieste.com": r"https://www\.teatroverdi-trieste\.com/it/spettacoli/[a-z0-9-]+/",
     "www.vivaticket.com": r"https://www\.vivaticket\.com/it/ticket/[a-z0-9-]+/\d+",
 }
 DELAYS = {}
 NOTES = []
 
-# Everything else in the list plays elsewhere: a circus tent, the park of Miramare, the opera house.
-HALLS = {"Sala Assicurazioni Generali": "politeama-rossetti", "Sala Bartoli": "politeama-rossetti-sala-bartoli"}
-# "Scena contemporanea" and "Teatro brillante" hold plays, concerts and stand-up alike, so they stay "other".
-LABELS = {"PROSA": "play", "MUSICAL": "musical", "CONCERTI & MUSICA": "concert"}
-DANCE = re.compile(r"\b(ballet|balletto|danza|tango|schiaccianoci|lago dei cigni)\b", re.I)
 LEFT_OUT = re.compile(r"\bgalà|\b(fiaba|bambini|famiglie|scuole)\b", re.I)
 
 
@@ -38,67 +29,6 @@ def dates(read, words):
         return read(words)
     except (ValueError, TypeError):
         return []
-
-
-def run(words):
-    """"20 Gen 2027", "21 - 24 Gen 2027", "22/1 - 7/2 2027" or "30/12/2026 - 3/1/2027" as first and last day."""
-    found = re.fullmatch(r"(\d+)(?: - (\d+))? ([A-Za-z]{3}) (20\d\d)", words)
-    if found:
-        first, last, name, year = found.groups()
-        return [date(int(year), month(name, "it"), int(d)) for d in (first, last or first)]
-    found = re.fullmatch(r"(\d+)/(\d+)(?:/(20\d\d))? - (\d+)/(\d+)[ /](20\d\d)", words)
-    if not found:
-        return []
-    a, b, begun, c, d, year = (int(n or 0) for n in found.groups())
-    return [date(begun or year - (b > d), b, a), date(year, d, c)]
-
-
-def written(title, page):
-    """The list has many titles in capitals; the text about the show often has the usual form."""
-    form = r"\b" + r"\W+".join(re.findall(r"\w+", title)) + r"\b"
-    forms = Counter(f[0].upper() + f[1:] for f in re.findall(form, text(page), re.I) if not f.isupper() and not f.islower())
-    return forms.most_common(1)[0][0] if forms else title
-
-
-def rossetti(reader, today):
-    # The season changes in August; its successor is in the menu as soon as it is announced.
-    year = today.year - (today.month < 8)
-    seasons = [f"{ROSSETTI}/it/stagione/il-cartellone-{year}-{(year + 1) % 100}"]
-    home = reader.page(ROSSETTI + "/")
-    seasons += [u for u in links(home, ROSSETTI, "a[href*='/stagione/il-cartellone-']") if u.startswith(ROSSETTI + "/") and u not in seasons] if home else []
-    seen = set()
-    for season in seasons:
-        index = reader.page(season)
-        for card in index.select(".single-show") if index else []:
-            link = card.select_one(".single-show__title a[href]")
-            sale = card.select_one("a.btn--vivaticket[href*='/event/']")
-            hall = HALLS.get(text(card.select_one(".single-show__place")))
-            days = dates(run, text(card.select_one(".single-show__date")))
-            if not (link and sale and hall and days) or days[0] > days[1] or days[1] < today:
-                continue
-            title, url, tickets = text(link), ROSSETTI + link["href"], sale["href"].split("?")[0]
-            label = text(card.select_one(".single-show__category"))
-            if url in seen or label.startswith("EVENTI") or LEFT_OUT.search(title):
-                continue
-            # One address of another form would hold back the whole town in validate.py.
-            if not (re.fullmatch(PAGES["www.ilrossetti.it"], url) and re.fullmatch(TICKETS["ilrossetti.vivaticket.it"], tickets)):
-                continue
-            seen.add(url)
-            # A postponed show stays only when the list already has the new day.
-            moved = re.search(r"\s*-\s*ATTENZIONE.*\bRINVIATO(?: ALL?'?\s*(\d+))?.*", title)
-            if moved:
-                if moved[1] != str(days[0].day):
-                    continue
-                title = title[: moved.start()]
-            elif "rinviat" in title.lower():
-                continue
-            if title.isupper():
-                title = written(title, reader.page(url))
-            genre = LABELS.get(label) or ("dance" if label.startswith("DANZA") and DANCE.search(title) else "other")
-            # Under "Musical" stand also a singer's evening and a show on skates.
-            if genre == "musical":
-                genre = "concert" if re.search(r"\blive\b", title, re.I) else "other" if re.search(r"\bon ice\b", title, re.I) else genre
-            yield show(title, hall, days, genre, tickets, url)
 
 
 ITALIAN = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
@@ -144,13 +74,5 @@ def verdi(reader, today):
 
 
 SOURCES = [
-    Source(
-        "rossetti",
-        [
-            venue("politeama-rossetti", "Politeama Rossetti", 45.65238, 13.78459, ROSSETTI),
-            venue("politeama-rossetti-sala-bartoli", "Politeama Rossetti – Sala Bartoli", 45.65238, 13.78459, ROSSETTI),
-        ],
-        rossetti,
-    ),
     Source("verdi", [venue("teatro-verdi-trieste", "Teatro Lirico Giuseppe Verdi", 45.650705, 13.768756, VERDI)], verdi),
 ]

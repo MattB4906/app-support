@@ -10603,20 +10603,6 @@
       "updated": "2026-12-25",
       "theatres": [
         {
-          "id": "politeama-rossetti",
-          "name": "Politeama Rossetti",
-          "latitude": 45.65238,
-          "longitude": 13.78459,
-          "site": "https://www.ilrossetti.it"
-        },
-        {
-          "id": "politeama-rossetti-sala-bartoli",
-          "name": "Politeama Rossetti – Sala Bartoli",
-          "latitude": 45.65238,
-          "longitude": 13.78459,
-          "site": "https://www.ilrossetti.it"
-        },
-        {
           "id": "teatro-verdi-trieste",
           "name": "Teatro Lirico Giuseppe Verdi",
           "latitude": 45.650705,
@@ -10626,26 +10612,6 @@
       ],
       "shows": [
         {
-          "title": "U.C.B. Ballet Company - Lo Schiaccianoci",
-          "theatre": "politeama-rossetti",
-          "first": "2026-12-27",
-          "last": "2026-12-27",
-          "genre": "dance",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/lo-schiaccianoci/320095",
-          "page": "https://www.ilrossetti.it/it/spettacoli/u-c-b-ballet-company-lo-schiaccianoci-3778",
-          "id": "politeama-rossetti-u-c-b-ballet-company-lo-schiaccianoci-2026-12-27"
-        },
-        {
-          "title": "Cinderella on Ice",
-          "theatre": "politeama-rossetti",
-          "first": "2026-12-30",
-          "last": "2027-01-03",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/cinderella-on-ice/320145",
-          "page": "https://www.ilrossetti.it/it/spettacoli/cinderella-on-ice-3768",
-          "id": "politeama-rossetti-cinderella-on-ice-2026-12-30"
-        },
-        {
           "title": "Concerto di Fine Anno",
           "theatre": "teatro-verdi-trieste",
           "first": "2026-12-31",
@@ -10654,46 +10620,6 @@
           "tickets": "https://www.vivaticket.com/it/ticket/conc-di-fine-anno-2026/308252",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/concerto-di-fine-anno-2/",
           "id": "teatro-verdi-trieste-concerto-di-fine-anno-2026-12-31"
-        },
-        {
-          "title": "Nel Blu",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-01-04",
-          "last": "2027-01-05",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/nel-blu-avere-tra-le-braccia-tanta-felicita/322399",
-          "page": "https://www.ilrossetti.it/it/spettacoli/nel-blu-3746",
-          "id": "politeama-rossetti-sala-bartoli-nel-blu-2027-01-04"
-        },
-        {
-          "title": "Buon Anno Trieste",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-06",
-          "last": "2027-01-06",
-          "genre": "concert",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/buon-anno-trieste-40-fingers-lve/325199",
-          "page": "https://www.ilrossetti.it/it/spettacoli/buon-anno-trieste-3814",
-          "id": "politeama-rossetti-buon-anno-trieste-2027-01-06"
-        },
-        {
-          "title": "John Owen Jones Live in Trieste",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-07",
-          "last": "2027-01-07",
-          "genre": "concert",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/john-owen-jones-live-in-trieste/320093",
-          "page": "https://www.ilrossetti.it/it/spettacoli/john-owen-jones-live-in-trieste-3776",
-          "id": "politeama-rossetti-john-owen-jones-live-in-trieste-2027-01-07"
-        },
-        {
-          "title": "Les Virtuoses",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-12",
-          "last": "2027-01-12",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/les-virtuoses/320094",
-          "page": "https://www.ilrossetti.it/it/spettacoli/les-virtuoses-3779",
-          "id": "politeama-rossetti-les-virtuoses-2027-01-12"
         },
         {
           "title": "Don Giovanni",
@@ -10706,46 +10632,6 @@
           "id": "teatro-verdi-trieste-don-giovanni-2027-01-15"
         },
         {
-          "title": "LA VARIANTE DI LÜNEBURG",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-01-18",
-          "last": "2027-01-21",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/la-variante-di-luneburg/322397",
-          "page": "https://www.ilrossetti.it/it/spettacoli/la-variante-di-lueneburg-3747",
-          "id": "politeama-rossetti-sala-bartoli-la-variante-di-luneburg-2027-01-18"
-        },
-        {
-          "title": "PEOPLE, PLACES AND THINGS",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-21",
-          "last": "2027-01-24",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/people-places-things/323347",
-          "page": "https://www.ilrossetti.it/it/spettacoli/people-places-and-things-3724",
-          "id": "politeama-rossetti-people-places-and-things-2027-01-21"
-        },
-        {
-          "title": "Quando scende la notte",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-01-22",
-          "last": "2027-02-07",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/quando-scende-la-notte/309951",
-          "page": "https://www.ilrossetti.it/it/spettacoli/quando-scende-la-notte-3725",
-          "id": "politeama-rossetti-sala-bartoli-quando-scende-la-notte-2027-01-22"
-        },
-        {
-          "title": "Complexions Contemporary Ballet",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-26",
-          "last": "2027-01-26",
-          "genre": "dance",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/complexions/323360",
-          "page": "https://www.ilrossetti.it/it/spettacoli/complexions-contemporary-ballet-3780",
-          "id": "politeama-rossetti-complexions-contemporary-ballet-2027-01-26"
-        },
-        {
           "title": "7° Concerto",
           "theatre": "teatro-verdi-trieste",
           "first": "2027-01-28",
@@ -10754,66 +10640,6 @@
           "tickets": "https://www.teatroverdi-trieste.com/it/spettacoli/7-concerto-2/",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/7-concerto-2/",
           "id": "teatro-verdi-trieste-7-concerto-2027-01-28"
-        },
-        {
-          "title": "Non ti pago",
-          "theatre": "politeama-rossetti",
-          "first": "2027-01-28",
-          "last": "2027-01-31",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/non-ti-pago/323346",
-          "page": "https://www.ilrossetti.it/it/spettacoli/non-ti-pago-3726",
-          "id": "politeama-rossetti-non-ti-pago-2027-01-28"
-        },
-        {
-          "title": "Bryan Adams: BARE BONES – ACOUSTIC SOLO SHOW",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-02",
-          "last": "2027-02-02",
-          "genre": "concert",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/bryan-adams-bare-bones/322821",
-          "page": "https://www.ilrossetti.it/it/spettacoli/bryan-adams-bare-bones-acoustic-solo-show-3805",
-          "id": "politeama-rossetti-bryan-adams-bare-bones-acoustic-solo-show-2027-02-02"
-        },
-        {
-          "title": "GLORIA - IL MUSICAL",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-04",
-          "last": "2027-02-07",
-          "genre": "musical",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/gloria-il-musical/298592",
-          "page": "https://www.ilrossetti.it/it/spettacoli/gloria-il-musical-3702",
-          "id": "politeama-rossetti-gloria-il-musical-2027-02-04"
-        },
-        {
-          "title": "Arturo Brachetti \"SOLO\" Decima stagione",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-09",
-          "last": "2027-02-10",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/solo-the-legend-of-quick-change/325182",
-          "page": "https://www.ilrossetti.it/it/spettacoli/arturo-brachetti-solo-decima-stagione-3781",
-          "id": "politeama-rossetti-arturo-brachetti-solo-decima-stagione-2027-02-09"
-        },
-        {
-          "title": "Vergarolla. La strage italiana dimenticata",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-02-09",
-          "last": "2027-02-14",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/vergarolla-la-strage-italiana-dimenticata/325925",
-          "page": "https://www.ilrossetti.it/it/spettacoli/vergarolla-la-strage-italiana-dimenticata-3748",
-          "id": "politeama-rossetti-sala-bartoli-vergarolla-la-strage-italiana-dimenticata-2027-02-09"
-        },
-        {
-          "title": "LA MANDRAGOLA",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-11",
-          "last": "2027-02-13",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/la-mandragola/323345",
-          "page": "https://www.ilrossetti.it/it/spettacoli/la-mandragola-3727",
-          "id": "politeama-rossetti-la-mandragola-2027-02-11"
         },
         {
           "title": "L’elisir d’amore",
@@ -10826,66 +10652,6 @@
           "id": "teatro-verdi-trieste-l-elisir-d-amore-2027-02-12"
         },
         {
-          "title": "Isidoro",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-02-15",
-          "last": "2027-02-17",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/isidoro/325922",
-          "page": "https://www.ilrossetti.it/it/spettacoli/isidoro-3749",
-          "id": "politeama-rossetti-sala-bartoli-isidoro-2027-02-15"
-        },
-        {
-          "title": "Romeo e Giulietta",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-17",
-          "last": "2027-02-17",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/romeo-e-giulietta/323348",
-          "page": "https://www.ilrossetti.it/it/spettacoli/romeo-e-giulietta-3773",
-          "id": "politeama-rossetti-romeo-e-giulietta-2027-02-17"
-        },
-        {
-          "title": "La forza debole",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-02-18",
-          "last": "2027-02-21",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/la-forza-debole/325923",
-          "page": "https://www.ilrossetti.it/it/spettacoli/la-forza-debole-3750",
-          "id": "politeama-rossetti-sala-bartoli-la-forza-debole-2027-02-18"
-        },
-        {
-          "title": "Frida Opera Musical",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-19",
-          "last": "2027-02-21",
-          "genre": "musical",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/frida-opera-musical/323344",
-          "page": "https://www.ilrossetti.it/it/spettacoli/frida-opera-musical-3769",
-          "id": "politeama-rossetti-frida-opera-musical-2027-02-19"
-        },
-        {
-          "title": "Rock the Ballet",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-23",
-          "last": "2027-02-24",
-          "genre": "dance",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/rock-the-ballet/316322",
-          "page": "https://www.ilrossetti.it/it/spettacoli/rock-the-ballet-3782",
-          "id": "politeama-rossetti-rock-the-ballet-2027-02-23"
-        },
-        {
-          "title": "SORRIDERE, RIDERE, SGANASCIARSI, SCOMPISCIARSI",
-          "theatre": "politeama-rossetti-sala-bartoli",
-          "first": "2027-02-23",
-          "last": "2027-02-26",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/sorridere-ridere-sganasciarsi-scompisciarsi/325924",
-          "page": "https://www.ilrossetti.it/it/spettacoli/sorridere-ridere-sganasciarsi-scompisciarsi-3751",
-          "id": "politeama-rossetti-sala-bartoli-sorridere-ridere-sganasciarsi-scompisciarsi-2027-02-23"
-        },
-        {
           "title": "8° Concerto",
           "theatre": "teatro-verdi-trieste",
           "first": "2027-02-24",
@@ -10894,46 +10660,6 @@
           "tickets": "https://www.teatroverdi-trieste.com/it/spettacoli/8-concerto-2/",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/8-concerto-2/",
           "id": "teatro-verdi-trieste-8-concerto-2027-02-24"
-        },
-        {
-          "title": "Orlando Furioso",
-          "theatre": "politeama-rossetti",
-          "first": "2027-02-27",
-          "last": "2027-02-28",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/orlando-furioso/327527",
-          "page": "https://www.ilrossetti.it/it/spettacoli/orlando-furioso-3728",
-          "id": "politeama-rossetti-orlando-furioso-2027-02-27"
-        },
-        {
-          "title": "MISURARE IL SALTO DELLE RANE",
-          "theatre": "politeama-rossetti",
-          "first": "2027-03-01",
-          "last": "2027-03-01",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/misurare-il-salto-delle-rane/327540",
-          "page": "https://www.ilrossetti.it/it/spettacoli/misurare-il-salto-delle-rane-3730",
-          "id": "politeama-rossetti-misurare-il-salto-delle-rane-2027-03-01"
-        },
-        {
-          "title": "Enigma",
-          "theatre": "politeama-rossetti",
-          "first": "2027-03-04",
-          "last": "2027-03-07",
-          "genre": "play",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/enigma-breaking-the-code/327526",
-          "page": "https://www.ilrossetti.it/it/spettacoli/enigma-3731",
-          "id": "politeama-rossetti-enigma-2027-03-04"
-        },
-        {
-          "title": "Slava's Snowshow",
-          "theatre": "politeama-rossetti",
-          "first": "2027-03-09",
-          "last": "2027-03-14",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/slava-s-snowshow/325181",
-          "page": "https://www.ilrossetti.it/it/spettacoli/slava-s-snowshow-3783",
-          "id": "politeama-rossetti-slava-s-snowshow-2027-03-09"
         },
         {
           "title": "La Bohème",
@@ -10946,16 +10672,6 @@
           "id": "teatro-verdi-trieste-la-boheme-2027-03-12"
         },
         {
-          "title": "Nel mondo, CON LE STELLE",
-          "theatre": "politeama-rossetti",
-          "first": "2027-03-16",
-          "last": "2027-03-16",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/nel-mondo-con-le-stelle/325180",
-          "page": "https://www.ilrossetti.it/it/spettacoli/nel-mondo-con-le-stelle-3784",
-          "id": "politeama-rossetti-nel-mondo-con-le-stelle-2027-03-16"
-        },
-        {
           "title": "9° Concerto",
           "theatre": "teatro-verdi-trieste",
           "first": "2027-03-24",
@@ -10964,26 +10680,6 @@
           "tickets": "https://www.teatroverdi-trieste.com/it/spettacoli/9-concerto/",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/9-concerto/",
           "id": "teatro-verdi-trieste-9-concerto-2027-03-24"
-        },
-        {
-          "title": "All you need is love",
-          "theatre": "politeama-rossetti",
-          "first": "2027-03-31",
-          "last": "2027-03-31",
-          "genre": "musical",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/all-you-need-is-love/328850",
-          "page": "https://www.ilrossetti.it/it/spettacoli/all-you-need-is-love-3770",
-          "id": "politeama-rossetti-all-you-need-is-love-2027-03-31"
-        },
-        {
-          "title": "MARCO GOLDIN - MONET UNA VITA A COLORI",
-          "theatre": "politeama-rossetti",
-          "first": "2027-04-07",
-          "last": "2027-04-07",
-          "genre": "concert",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/marco-goldin-monet-una-vita-a-colori/327338",
-          "page": "https://www.ilrossetti.it/it/spettacoli/marco-goldin-monet-una-vita-a-colori-3823",
-          "id": "politeama-rossetti-marco-goldin-monet-una-vita-a-colori-2027-04-07"
         },
         {
           "title": "Jeanne d’Arc au bucher/Jeanne Dark",
@@ -10996,16 +10692,6 @@
           "id": "teatro-verdi-trieste-jeanne-d-arc-au-bucher-jeanne-dark-2027-04-09"
         },
         {
-          "title": "Luis Bravo's Forever Tango",
-          "theatre": "politeama-rossetti",
-          "first": "2027-04-15",
-          "last": "2027-04-16",
-          "genre": "dance",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/forever-tango/328104",
-          "page": "https://www.ilrossetti.it/it/spettacoli/luis-bravo-s-forever-tango-attenzione-rinviato-ad-aprile-3777",
-          "id": "politeama-rossetti-luis-bravo-s-forever-tango-2027-04-15"
-        },
-        {
           "title": "10° Concerto",
           "theatre": "teatro-verdi-trieste",
           "first": "2027-04-21",
@@ -11014,16 +10700,6 @@
           "tickets": "https://www.teatroverdi-trieste.com/it/spettacoli/10-concerto/",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/10-concerto/",
           "id": "teatro-verdi-trieste-10-concerto-2027-04-21"
-        },
-        {
-          "title": "Phantom of the Opera",
-          "theatre": "politeama-rossetti",
-          "first": "2027-04-30",
-          "last": "2027-05-09",
-          "genre": "musical",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/the-phantom-of-the-opera/321611",
-          "page": "https://www.ilrossetti.it/it/spettacoli/phantom-of-the-opera-3771",
-          "id": "politeama-rossetti-phantom-of-the-opera-2027-04-30"
         },
         {
           "title": "Aida",
@@ -11036,16 +10712,6 @@
           "id": "teatro-verdi-trieste-aida-2027-05-07"
         },
         {
-          "title": "Yoann Bourgeois Art Company - The Infinte Approach",
-          "theatre": "politeama-rossetti",
-          "first": "2027-05-18",
-          "last": "2027-05-19",
-          "genre": "other",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/the-infinite-approach/328852",
-          "page": "https://www.ilrossetti.it/it/spettacoli/yoann-bourgeois-art-company-the-infinte-approach-3786",
-          "id": "politeama-rossetti-yoann-bourgeois-art-company-the-infinte-approach-2027-05-18"
-        },
-        {
           "title": "11° Concerto",
           "theatre": "teatro-verdi-trieste",
           "first": "2027-05-19",
@@ -11054,26 +10720,6 @@
           "tickets": "https://www.teatroverdi-trieste.com/it/spettacoli/11-concerto/",
           "page": "https://www.teatroverdi-trieste.com/it/spettacoli/11-concerto/",
           "id": "teatro-verdi-trieste-11-concerto-2027-05-19"
-        },
-        {
-          "title": "Il ragazzo dai pantaloni rosa - Il musical",
-          "theatre": "politeama-rossetti",
-          "first": "2027-05-26",
-          "last": "2027-05-27",
-          "genre": "musical",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/il-ragazzo-dai-pantaloni-rosa/328851",
-          "page": "https://www.ilrossetti.it/it/spettacoli/il-ragazzo-dai-pantaloni-rosa-il-musical-3772",
-          "id": "politeama-rossetti-il-ragazzo-dai-pantaloni-rosa-il-musical-2027-05-26"
-        },
-        {
-          "title": "CANTO LIBERO- OMAGGIO A BATTISTI E MOGOL",
-          "theatre": "politeama-rossetti",
-          "first": "2027-05-28",
-          "last": "2027-05-28",
-          "genre": "concert",
-          "tickets": "https://ilrossetti.vivaticket.it/it/event/canto-libero-omaggio-a-battisti-e-mogol/324518",
-          "page": "https://www.ilrossetti.it/it/spettacoli/canto-libero-omaggio-a-battisti-e-mogol-3822",
-          "id": "politeama-rossetti-canto-libero-omaggio-a-battisti-e-mogol-2027-05-28"
         },
         {
           "title": "Norma",
