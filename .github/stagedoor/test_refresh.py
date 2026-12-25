@@ -227,7 +227,7 @@ class Programmes(TestCase):
         self.assertEqual(late(dict(towns=towns), 4, date(2026, 12, 25)), ["a"])
 
     def test_the_support_page_names_every_house(self):
-        self.assertEqual(credits.PAGE.read_text(), credits.render(credits.PAGE.read_text(), loads(r.PROGRAMME.read_text())))
+        self.assertEqual(credits.PAGE.read_text("utf-8"), credits.render(credits.PAGE.read_text("utf-8"), loads(r.PROGRAMME.read_text("utf-8"))))
 
     def test_no_house_makes_up_a_show_from_a_page_that_is_gone_or_empty(self):
         class Gone:

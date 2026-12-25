@@ -35,5 +35,5 @@ def render(page, programme):
 
 
 if __name__ == "__main__":
-    PAGE.write_text(render(PAGE.read_text(), json.loads((ROOT / "stagedoor/shows.json").read_text())))
+    PAGE.write_text(render(PAGE.read_text("utf-8"), json.loads((ROOT / "stagedoor/shows.json").read_text("utf-8"))), "utf-8")
     print(2 + len(SOURCES), "towns")

@@ -139,7 +139,7 @@ def late(data, days, today):
 
 
 if __name__ == "__main__":
-    programme = json.loads(Path(sys.argv[1]).read_text())
+    programme = json.loads(Path(sys.argv[1]).read_text("utf-8"))
     validate(programme)
     if len(sys.argv) > 2 and (towns := late(programme, int(sys.argv[2]), date.today())):
         sys.exit(f"::error::Not checked for more than {sys.argv[2]} days: {', '.join(towns)}")

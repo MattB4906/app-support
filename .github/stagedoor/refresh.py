@@ -538,7 +538,7 @@ def usable(s, venues):
 if __name__ == "__main__":
     CACHE.mkdir(parents=True, exist_ok=True)
     data, unresolved = refresh(
-        json.loads(PROGRAMME.read_text()), json.loads(STATE.read_text()) if STATE.exists() else {}
+        json.loads(PROGRAMME.read_text("utf-8")), json.loads(STATE.read_text("utf-8")) if STATE.exists() else {}
     )
     for path, content in [(PROGRAMME, data), (STATE, unresolved)]:
-        path.write_text(json.dumps(content, ensure_ascii=False, indent=2) + "\n")
+        path.write_text(json.dumps(content, ensure_ascii=False, indent=2) + "\n", "utf-8")
