@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +24,7 @@ jobs:
       - name: Test the extractors and publication checks
         working-directory: .github/stagedoor
         run: python3 -m unittest -q
-      - name: Check both cities and collect public performances
+      - name: Check every town and collect public performances
         run: |
           set -o pipefail
           python3 -u .github/stagedoor/refresh.py | tee -a "$GITHUB_STEP_SUMMARY"
@@ -60,7 +60,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Refresh StageDoor programmes for Milan and Rome"
+            git commit -m "Refresh StageDoor programmes"
             git fetch --no-tags origin main
             git diff --quiet "$GITHUB_SHA" origin/main -- stagedoor/shows.json .github/stagedoor .github/workflows/stagedoor.yml
             git rebase origin/main
@@ -82,3 +82,5 @@ jobs:
           done
           echo "::error::Public programme has not matched the verified file yet"
           exit 1
+      - name: Report a town that has not been checked for days
+        run: python3 .github/stagedoor/validate.py stagedoor/shows.json 4

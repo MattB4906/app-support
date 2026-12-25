@@ -1,14 +1,22 @@
 """Small, fictional offline fixtures. Run from this directory with python -m unittest."""
 
+import re
 from datetime import date
+from json import loads
+from math import cos, hypot, radians
 from unittest import TestCase
 from unittest.mock import patch
+from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
 
+import credits
 import refresh as r
+import towns
+from houses.tools import Source, by_weekday, english_range
 from sources import clean_shop, dates, extract
-from validate import validate
+from towns import TOWNS
+from validate import late, validate
 
 PAGE = "https://www.teatrocarcano.com/eventi/2026-2027/faro.htm"
 
@@ -36,14 +44,17 @@ def sample():
         updated="2026-12-25",
         towns=[
             dict(
+                TOWNS[name],
                 id=name,
-                name=name,
-                latitude=45,
-                longitude=9,
-                country="IT",
-                zone="Europe/Rome",
+                updated="2026-12-25",
                 theatres=[
-                    dict(id=v, name="Teatro", latitude=45, longitude=9, site="https://www.teatrocarcano.com/")
+                    dict(
+                        id=v,
+                        name="Teatro",
+                        latitude=TOWNS[name]["latitude"],
+                        longitude=TOWNS[name]["longitude"],
+                        site="https://www.teatrocarcano.com/",
+                    )
                 ],
                 shows=[entry(i, v) for i in range(base, base + 10)],
             )
@@ -53,10 +64,32 @@ def sample():
 
 
 class Programmes(TestCase):
+    def setUp(self):
+        # Never the network, and only the two first towns unless a test brings its own.
+        house = {"www.teatrocarcano.com": r"https://www\.teatrocarcano\.com/eventi/[a-z0-9/.?=-]+(#table)?"}
+        for change in [patch.dict(towns.PAGES, new=house), patch.dict(towns.TICKETS, new=house), patch.object(r, "SOURCES", {}), patch.object(r, "download", side_effect=AssertionError("network"))]:
+            change.start()
+            self.addCleanup(change.stop)
+
     def test_dates(self):
         self.assertEqual(dates("29 dicembre / 6 gennaio 2027"), [date(2026, 12, 29), date(2027, 1, 6)])
         self.assertEqual(dates("9 – 12 gennaio 2027"), [date(2027, 1, 9), date(2027, 1, 12)])
         self.assertEqual(dates("9 gennaio"), [])
+
+    def test_english_dates(self):
+        for words, days in [
+            ("December 2, 2026 – January 3, 2027", (date(2026, 12, 2), date(2027, 1, 3))),
+            ("Dec. 28 - Jan 3, 2027", (date(2026, 12, 28), date(2027, 1, 3))),
+            ("Feb. 5 – 28, 2027", (date(2027, 2, 5), date(2027, 2, 28))),
+            ("Friday, March 5th, 2027", (date(2027, 3, 5),)),
+            ("February 23 - March 21", ()),
+            ("January 9 at 8:00", ()),
+        ]:
+            self.assertEqual(tuple(english_range(words)), days, words)
+
+    def test_a_weekday_settles_the_year(self):
+        self.assertEqual(by_weekday(30, 1, 5, date(2026, 12, 25)), date(2027, 1, 30))
+        self.assertIsNone(by_weekday(30, 1, 4, date(2026, 12, 25)))
 
     def test_tickets(self):
         self.assertEqual(
@@ -98,10 +131,34 @@ class Programmes(TestCase):
                 validate(data)
 
     @patch.object(r, "TODAY", date(2026, 12, 26))
-    def test_failed_city_does_not_publish(self):
+    def test_nothing_is_published_when_every_city_fails(self):
         with patch.object(r, "by_host", side_effect=[[], []]):
             with self.assertRaises(ValueError):
                 r.refresh(sample(), {})
+
+    @patch.object(r, "TODAY", date(2026, 12, 26))
+    def test_a_failed_city_keeps_its_programme_and_its_date(self):
+        data = sample()
+        milan = [("confirmed", s) for s in data["towns"][0]["shows"]]
+        with patch.object(r, "by_host", side_effect=[[], milan]):
+            updated, pending = r.refresh(data, {"lanterna-12": "2026-12-20", "lanterna-3": "2026-12-20"})
+        self.assertEqual([t["updated"] for t in updated["towns"]], ["2026-12-26", "2026-12-25"])
+        self.assertEqual(updated["updated"], "2026-12-25", "Version 1.1 (5) must not call Rome fresher than it is")
+        self.assertEqual(len(updated["towns"][1]["shows"]), 10)
+        self.assertEqual(pending, {"lanterna-12": "2026-12-20"})
+
+    @patch.object(r, "TODAY", date(2026, 12, 26))
+    def test_the_file_of_build_5_is_taken_over(self):
+        data = sample()
+        for town in data["towns"]:
+            del town["updated"], town["radius"]
+        verified = [("confirmed", s) for t in data["towns"] for s in t["shows"]]
+        with patch.object(r, "by_host", side_effect=[[], verified]):
+            updated, _ = r.refresh(data, {})
+        self.assertEqual([(t["radius"], t["updated"]) for t in updated["towns"]], [(25, "2026-12-26")] * 2)
+        # What version 1.1 (5) reads is all still there.
+        self.assertEqual(updated["format"], 1)
+        self.assertEqual([t["id"] for t in updated["towns"]], ["milano", "roma"])
 
     @patch.object(r, "TODAY", date(2026, 12, 26))
     def test_unreachable_pages_do_not_gain_freshness(self):
@@ -113,11 +170,91 @@ class Programmes(TestCase):
         self.assertEqual(pending["lanterna-1"], "2026-12-25")
         self.assertNotIn("lanterna-0", pending)
 
+    def other_town(self, found, shows, today, pending=None, updated="2026-12-20"):
+        """One invented house, read whole. Returns the shows and what waits for confirmation."""
+
+        def read(reader, day):
+            if isinstance(found, Exception):
+                raise found
+            return [{k: v for k, v in s.items() if k != "id"} for s in found]
+
+        source = Source("carcano", [dict(id="teatro-carcano")], read)
+        with patch.object(r, "TODAY", date.fromisoformat(today)):
+            return r.collect(dict(id="new", updated=updated, shows=shows), [source], pending or {})
+
+    def runs(self, *numbers, first="2027-01-05"):
+        return [
+            dict(entry(i), title="Lanterna " + "abcdefgh"[i], tickets=PAGE + f"?event={i}#table", first=first)
+            for i in numbers
+        ]
+
+    def test_another_town_keeps_ids_and_the_first_day_of_a_run_that_has_begun(self):
+        before = self.runs(1, 2, 3)
+        shows, waiting = self.other_town(self.runs(1, 2, 3, 4, first="2027-01-07"), before, "2027-01-06")
+        self.assertEqual([s["id"] for s in shows][:3], ["lanterna-1", "lanterna-2", "lanterna-3"])
+        self.assertEqual([s["first"] for s in shows], ["2027-01-05"] * 3 + ["2027-01-07"])
+        self.assertEqual(shows[3]["id"], "teatro-carcano-lanterna-e-2027-01-07")
+        self.assertEqual(waiting, {})
+
+    def test_another_town_drops_what_its_house_no_longer_lists(self):
+        shows, waiting = self.other_town(self.runs(1, 2, 3), self.runs(1, 2, 3, 4), "2026-12-26")
+        self.assertEqual(len(shows), 3)
+        self.assertEqual(waiting, {})
+
+    def test_another_town_is_not_refreshed_from_a_broken_house(self):
+        for found in [[], ValueError("markup"), self.runs(1)]:
+            with self.assertRaises(ValueError):
+                self.other_town(found, self.runs(1, 2, 3, 4), "2026-12-26")
+
+    def test_tours_and_canceled_entries_are_left_out(self):
+        extra = dict(self.runs(5)[0], title="Lanterna: visita guidata")
+        shows, _ = self.other_town(self.runs(1, 2, 3) + [extra], [], "2026-12-26", updated=None)
+        self.assertEqual(len(shows), 3)
+
+    def test_one_odd_address_costs_one_run_only(self):
+        extra = dict(self.runs(5)[0], tickets="https://www.teatrocarcano.com/")
+        shows, _ = self.other_town(self.runs(1, 2, 3) + [extra], [], "2026-12-26", updated=None)
+        self.assertEqual(len(shows), 3)
+
     def test_only_real_sold_out_rows_count(self):
         full = '<li class="performance sold_out">Sold out</li>'
         self.assertTrue(r.fully_booked(html(full + full)))
         self.assertFalse(r.fully_booked(html(full + '<li class="performance limited">Seats</li>')))
         self.assertFalse(r.fully_booked(html('<div class="sold_out">Hidden message</div>')))
+
+    def test_a_late_town_is_named_but_stays_valid(self):
+        towns = [dict(id="a", updated="2026-12-20"), dict(id="b", updated="2026-12-24")]
+        self.assertEqual(late(dict(towns=towns), 4, date(2026, 12, 25)), ["a"])
+
+    def test_the_support_page_names_every_house(self):
+        self.assertEqual(credits.PAGE.read_text(), credits.render(credits.PAGE.read_text(), loads(r.PROGRAMME.read_text())))
+
+    def test_no_house_makes_up_a_show_from_a_page_that_is_gone_or_empty(self):
+        class Gone:
+            page = json = text = staticmethod(lambda url: None)
+
+        class Empty:
+            page = staticmethod(lambda url: html("<html><title>Pagina</title><h1>Programma</h1></html>"))
+            json = staticmethod(lambda url: {})
+            text = staticmethod(lambda url: "")
+
+        for sources in towns.SOURCES.values():
+            for source in sources:
+                for reader in (Gone, Empty):
+                    try:
+                        self.assertEqual([s for s in source.read(reader, date(2027, 1, 5)) if s], [], source.id)
+                    except r.UNREADABLE:
+                        pass
+
+    def test_every_house_lies_in_its_town_and_has_its_own_id(self):
+        houses = [(t, v) for t, sources in towns.SOURCES.items() for s in sources for v in s.venues]
+        self.assertEqual(len({v["id"] for _, v in houses}), len(houses))
+        for town, house in houses:
+            middle = TOWNS[town]
+            north = (house["latitude"] - middle["latitude"]) * 111.2
+            east = (house["longitude"] - middle["longitude"]) * 111.3 * cos(radians(middle["latitude"]))
+            self.assertLess(hypot(north, east), middle["radius"], house["id"])
+            self.assertTrue(re.fullmatch(towns.PAGES[town][urlsplit(house["site"]).netloc], house["site"]), house["site"])
 
     def test_no_lecture_or_screening(self):
         doc = html("""<h1>La lanterna</h1><div class="field--name-field-theatre">Teatro Grassi</div>

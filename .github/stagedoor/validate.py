@@ -7,6 +7,8 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
+from towns import HOSTS, LEGACY, PAGES, TICKETS, TOWNS, summary
+
 SITES = set(
     """www.piccoloteatro.org www.elfo.org www.teatromanzoni.it
 teatrofrancoparenti.it teatronazionale.it www.teatroarcimboldi.it www.teatrocarcano.com
@@ -42,68 +44,102 @@ def address(url, allowed):
     return u
 
 
+def exact(url, forms):
+    """An address of a town in houses/: each of its hosts has one exact form."""
+    require(len(url) < 1500 and re.fullmatch(forms.get(urlsplit(url).netloc, "-"), url), "unexpected address " + url[:200])
+
+
 def validate(data):
     require(set(data) == {"format", "updated", "towns"} and data["format"] == 1, "wrong format")
-    date.fromisoformat(data["updated"])
-    require([t["id"] for t in data["towns"]] == ["milano", "roma"], "missing city")
+    ids = [t["id"] for t in data["towns"]]
+    require(ids[: len(LEGACY)] == list(LEGACY) and len(set(ids)) == len(ids), "missing or repeated town")
     seen = set()
     for city in data["towns"]:
+        validate_town(city, seen)
+        print(city["name"], len(city["shows"]), "runs,", city["updated"])
+    require(data["updated"] == summary(data["towns"]), "the top date is not that of the two first towns")
+
+
+def validate_town(city, seen):
+    known = TOWNS.get(city["id"])
+    require(known is not None, "unknown town")
+    require(set(city) == set(known) | {"id", "updated", "theatres", "shows"}, "unexpected town fields")
+    require(all(city[k] == v for k, v in known.items()), "town differs from towns.py")
+    date.fromisoformat(city["updated"])
+    require(re.fullmatch(r"\d{4}-\d{2}-\d{2}", city["updated"]), "invalid date")
+    venues = {v["id"] for v in city["theatres"]}
+    require(len(venues) == len(city["theatres"]), "repeated venue")
+    for v in city["theatres"]:
+        require(set(v) == {"id", "name", "latitude", "longitude", "site"}, "unexpected venue fields")
         require(
-            set(city) == {"id", "name", "country", "zone", "latitude", "longitude", "theatres", "shows"},
-            "unexpected city fields",
+            abs(v["latitude"] - city["latitude"]) < 1 and abs(v["longitude"] - city["longitude"]) < 1.3,
+            "venue is far from its town",
         )
-        venues = {v["id"] for v in city["theatres"]}
-        require(city["country"] == "IT" and city["zone"] == "Europe/Rome", "wrong region")
-        for v in city["theatres"]:
-            require(set(v) == {"id", "name", "latitude", "longitude", "site"}, "unexpected venue fields")
-            address(v["site"], SITES)
-        require(0 < len(city["shows"]) <= 900, "unexpected size")
-        for s in city["shows"]:
-            require(
-                set(s) - {"page"} == {"id", "theatre", "first", "last", "title", "genre", "tickets"},
-                "unexpected fields",
-            )
-            require(
-                s["theatre"] in venues
-                and s["genre"] in {"musical", "play", "dance", "opera", "concert", "other"},
-                "invalid venue or genre",
-            )
-            require(
-                s["id"] not in seen and re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", s["id"]),
-                "duplicate or invalid id",
-            )
-            seen.add(s["id"])
-            require(
-                1 < len(s["title"]) <= 200
-                and s["title"] == " ".join(s["title"].split())
-                and not re.search(r"[<>]", s["title"]),
-                "invalid title",
-            )
-            require(date.fromisoformat(s["first"]) <= date.fromisoformat(s["last"]), "reversed dates")
-            if s.get("page"):
-                address(s["page"], SITES)
-            u = address(s["tickets"], SHOPS)
-            params = dict(parse_qsl(u.query))
-            if "eventim-inhouse" in u.netloc:
-                require(params.get("production", "").isdigit(), "missing production")
-            if u.netloc in (
-                "ticket.elfo.org",
-                "ticketshop.piccoloteatro.org",
-                "ticketing.teatrofrancoparenti.it",
-            ):
-                require(params.get("productId", "").isdigit(), "missing product")
-            if u.netloc == "www.teatromanzoni.it":
-                require(params.get("event", "").isdigit(), "missing event")
-            if u.netloc == "www.teatrocarcano.com":
-                require(u.path.startswith("/eventi/") and u.fragment == "table", "missing date picker")
-            if u.netloc == "www.teatroallascala.org":
-                require(u.path.startswith("/it/stagione/"), "missing production")
-            require(
-                len(u.path.strip("/")) > 4 and not re.search(r"/(search|ricerca|affiliate|partner)/", u.path),
-                "general ticket URL",
-            )
-        print(city["name"], len(city["shows"]), "runs")
+        require(urlsplit(v["site"]).scheme == "https" and urlsplit(v["site"]).netloc in SITES | HOSTS, "unknown site")
+    require(0 < len(city["shows"]) <= 900, "unexpected size")
+    for s in city["shows"]:
+        validate_show(s, venues, seen, city["id"])
+
+
+def validate_show(s, venues, seen, town):
+    require(
+        set(s) - {"page"} == {"id", "theatre", "first", "last", "title", "genre", "tickets"},
+        "unexpected fields",
+    )
+    require(
+        s["theatre"] in venues
+        and s["genre"] in {"musical", "play", "dance", "opera", "concert", "other"},
+        "invalid venue or genre",
+    )
+    require(
+        s["id"] not in seen and re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", s["id"]),
+        "duplicate or invalid id",
+    )
+    seen.add(s["id"])
+    require(
+        1 < len(s["title"]) <= 200
+        and s["title"] == " ".join(s["title"].split())
+        and not re.search(r"[<>]", s["title"]),
+        "invalid title",
+    )
+    require(date.fromisoformat(s["first"]) <= date.fromisoformat(s["last"]), "reversed dates")
+    if town not in LEGACY:
+        if "page" in s:
+            exact(s["page"], PAGES[town])
+        exact(s["tickets"], TICKETS[town])
+        require(not re.search(r"/(search|ricerca|affiliate|partner)/", s["tickets"]), "general ticket URL")
+        return
+    if s.get("page"):
+        address(s["page"], SITES)
+    u = address(s["tickets"], SHOPS)
+    params = dict(parse_qsl(u.query))
+    if "eventim-inhouse" in u.netloc:
+        require(params.get("production", "").isdigit(), "missing production")
+    if u.netloc in (
+        "ticket.elfo.org",
+        "ticketshop.piccoloteatro.org",
+        "ticketing.teatrofrancoparenti.it",
+    ):
+        require(params.get("productId", "").isdigit(), "missing product")
+    if u.netloc == "www.teatromanzoni.it":
+        require(params.get("event", "").isdigit(), "missing event")
+    if u.netloc == "www.teatrocarcano.com":
+        require(u.path.startswith("/eventi/") and u.fragment == "table", "missing date picker")
+    if u.netloc == "www.teatroallascala.org":
+        require(u.path.startswith("/it/stagione/"), "missing production")
+    require(
+        len(u.path.strip("/")) > 4 and not re.search(r"/(search|ricerca|affiliate|partner)/", u.path),
+        "general ticket URL",
+    )
+
+
+def late(data, days, today):
+    """The towns whose last good check is more than `days` old. Their programmes stay published; the run only ends in red."""
+    return [t["id"] for t in data["towns"] if (today - date.fromisoformat(t["updated"])).days > days]
 
 
 if __name__ == "__main__":
-    validate(json.loads(Path(sys.argv[1]).read_text()))
+    programme = json.loads(Path(sys.argv[1]).read_text())
+    validate(programme)
+    if len(sys.argv) > 2 and (towns := late(programme, int(sys.argv[2]), date.today())):
+        sys.exit(f"::error::Not checked for more than {sys.argv[2]} days: {', '.join(towns)}")

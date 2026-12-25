@@ -1,29 +1,17 @@
 """Public HTML only. No account, seller API, embedded scripts or general web search."""
 
 import re
-import unicodedata
 from datetime import date, datetime, timedelta
 from html import unescape
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit
 
+from houses.tools import key, text
 from validate import SHOPS, address
 
 MONTHS = "gen feb mar apr mag giu lug ago set ott nov dic".split()
 MONTH = "(?:" + "|".join(MONTHS) + ")[a-z]*"
 ITALIAN = re.compile(r"\b(\d{1,2})\s+(" + MONTH + r")\b(?:\s+(20\d\d))?", re.I)
 DANCE = "https://www.ambrajovinelli.org/orbita-spellbound-stagione-di-danza/"
-
-
-def text(node):
-    return " ".join(node.get_text(" ", strip=True).split()) if node else ""
-
-
-def key(title):
-    return re.sub(
-        "[^a-z0-9]+",
-        "-",
-        "".join(c for c in unicodedata.normalize("NFD", title.lower()) if not unicodedata.combining(c)),
-    ).strip("-")
 
 
 def numeric(s):
