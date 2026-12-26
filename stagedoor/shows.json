@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -2051,7 +2051,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2922,7 +2922,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -2966,6 +2966,16 @@
           "tickets": "https://tickets.staatsoper-berlin.de/webshop/webticket/shop?language=de&production=866",
           "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/",
           "id": "staatsoper-unter-den-linden-die-zauberflote-2026-12-26"
+        },
+        {
+          "title": "La traviata",
+          "theatre": "deutsche-oper-berlin",
+          "first": "2026-12-26",
+          "last": "2027-06-20",
+          "genre": "opera",
+          "tickets": "https://deutscheoperberlin.de/de_DE/production/la-traviata.1385739",
+          "page": "https://deutscheoperberlin.de/de_DE/production/la-traviata.1385739",
+          "id": "deutsche-oper-berlin-la-traviata-2026-12-26"
         },
         {
           "title": "Hänsel und Gretel",
@@ -3687,7 +3697,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -4729,7 +4739,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -6225,7 +6235,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -7268,7 +7278,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -7529,16 +7539,6 @@
           "id": "south-coast-repertory-the-importance-of-being-earnest-2027-01-23"
         },
         {
-          "title": "The Last Tape",
-          "theatre": "redcat",
-          "first": "2027-01-28",
-          "last": "2027-01-30",
-          "genre": "play",
-          "tickets": "https://ci.ovationtix.com/34348/production/1291503",
-          "page": "https://www.redcat.org/events/last-tape",
-          "id": "redcat-the-last-tape-2027-01-28"
-        },
-        {
           "title": "A Night of Comedy and Music with Michael Winslow",
           "theatre": "broadstage",
           "first": "2027-01-29",
@@ -7633,7 +7633,7 @@
           "theatre": "la-mirada-theatre",
           "first": "2027-02-05",
           "last": "2027-02-28",
-          "genre": "play",
+          "genre": "other",
           "tickets": "https://cart.lamiradatheatre.com/overview/3888",
           "page": "https://lamiradatheatre.gov/current_events/mockingbird/",
           "id": "la-mirada-theatre-to-kill-a-mockingbird-2027-02-05"
@@ -8368,7 +8368,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9098,7 +9098,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9949,7 +9949,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10590,7 +10590,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10731,7 +10731,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -12373,7 +12373,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12927,7 +12927,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -12959,16 +12959,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "La bella addormentata – Balletto di Verona",
-          "theatre": "teatro-nuovo-verona",
-          "first": "2026-12-25",
-          "last": "2026-12-25",
-          "genre": "dance",
-          "tickets": "https://www.boxol.it/next/it/BoxofficeLive/select-seat/641835/biglietti-la-bella-addormentata-teatro-nuovo-verona",
-          "page": "https://www.teatrostabileverona.it/event/la-bella-addormentata-balletto-di-verona/",
-          "id": "teatro-nuovo-verona-la-bella-addormentata-balletto-di-verona-2026-12-25"
-        },
         {
           "title": "Raffaella – Sognando la Carrà",
           "theatre": "teatro-nuovo-verona",
