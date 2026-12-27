@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -186,7 +186,7 @@
           "title": "Otello",
           "theatre": "teatro-alla-scala",
           "first": "2026-12-29",
-          "last": "2027-01-05",
+          "last": "2027-01-02",
           "genre": "opera",
           "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
           "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
@@ -760,16 +760,6 @@
           "genre": "play",
           "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=662",
           "page": "https://www.teatroarcimboldi.it/fat-event/il-badante-paolo-ruffini/"
-        },
-        {
-          "id": "teatro-elfo-puccini-l-agnese-va-a-morire-2027-01-28",
-          "title": "L'Agnese va a morire",
-          "theatre": "teatro-elfo-puccini",
-          "first": "2027-01-28",
-          "last": "2027-01-31",
-          "genre": "play",
-          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228687846898",
-          "page": "https://www.elfo.org/spettacoli/2026-2027/l-agnese-va-a-morire.htm"
         },
         {
           "id": "teatro-nazionale-amelie-il-musical-2027-01-29",
@@ -2040,6 +2030,16 @@
           "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/elettra-1944-2627.htm#table",
           "page": "https://www.teatrocarcano.com/eventi/2026-2027/elettra-1944-2627.htm",
           "id": "teatro-carcano-elettra-1944-2027-04-08"
+        },
+        {
+          "title": "PIERINO E IL LUPO",
+          "theatre": "teatro-elfo-puccini",
+          "first": "2027-04-11",
+          "last": "2027-04-11",
+          "genre": "play",
+          "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228687284513",
+          "page": "https://www.elfo.org/spettacoli/2026-2027/pierino-e-il-lupo.htm",
+          "id": "teatro-elfo-puccini-pierino-e-il-lupo-2027-04-11"
         }
       ]
     },
@@ -2051,7 +2051,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2922,7 +2922,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -3697,7 +3697,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -4739,7 +4739,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -6235,7 +6235,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -7278,7 +7278,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -7633,7 +7633,7 @@
           "theatre": "la-mirada-theatre",
           "first": "2027-02-05",
           "last": "2027-02-28",
-          "genre": "other",
+          "genre": "play",
           "tickets": "https://cart.lamiradatheatre.com/overview/3888",
           "page": "https://lamiradatheatre.gov/current_events/mockingbird/",
           "id": "la-mirada-theatre-to-kill-a-mockingbird-2027-02-05"
@@ -8368,7 +8368,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9098,7 +9098,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9949,7 +9949,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10590,7 +10590,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10731,7 +10731,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -12373,7 +12373,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12927,7 +12927,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -13648,6 +13648,16 @@
           "tickets": "https://www.arena.it/arena-opera-festival/aida-ed-stefano-poda/",
           "page": "https://www.arena.it/arena-opera-festival/aida-ed-stefano-poda/",
           "id": "arena-di-verona-aida-ed-stefano-poda-2027-08-12"
+        },
+        {
+          "title": "Viva Vivaldi. The Four Seasons Immersive Concert",
+          "theatre": "arena-di-verona",
+          "first": "2027-08-24",
+          "last": "2027-08-24",
+          "genre": "concert",
+          "tickets": "https://www.arena.it/arena-opera-festival/viva-vivaldi/",
+          "page": "https://www.arena.it/arena-opera-festival/viva-vivaldi/",
+          "id": "arena-di-verona-viva-vivaldi-the-four-seasons-immersive-concert-2027-08-24"
         }
       ]
     }
