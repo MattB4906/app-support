@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "towns": [
     {
       "id": "milano",
@@ -172,16 +172,6 @@
           "page": "https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse"
         },
         {
-          "id": "teatro-alla-scala-lo-schiaccianoci-2027-01-10",
-          "title": "Lo schiaccianoci",
-          "theatre": "teatro-alla-scala",
-          "first": "2026-12-30",
-          "last": "2027-01-03",
-          "genre": "dance",
-          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html",
-          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html"
-        },
-        {
           "id": "teatro-franco-parenti-age-pride-2026-12-31",
           "title": "Age Pride",
           "theatre": "teatro-franco-parenti",
@@ -270,6 +260,16 @@
           "genre": "other",
           "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4244282",
           "page": "https://www.teatromanzoni.it/eventi/buon-compleanno-raul/"
+        },
+        {
+          "id": "teatro-alla-scala-lo-schiaccianoci-2027-01-10",
+          "title": "Lo schiaccianoci",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-03",
+          "last": "2027-01-13",
+          "genre": "dance",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html"
         },
         {
           "id": "teatro-alla-scala-otello-2026-12-29",
@@ -2041,7 +2041,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2893,6 +2893,16 @@
           "id": "teatro-india-asfalto-2027-04-02"
         },
         {
+          "title": "IL GENIO ITALIANO",
+          "theatre": "teatro-brancaccio",
+          "first": "2027-04-05",
+          "last": "2027-04-05",
+          "genre": "other",
+          "tickets": "https://www.ticketone.it/event/aldo-cazzullo-il-genio-italiano-teatro-brancaccio-22583579/",
+          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/il-genio-italiano/",
+          "id": "teatro-brancaccio-il-genio-italiano-2027-04-05"
+        },
+        {
           "title": "Visita al padre",
           "theatre": "teatro-valle",
           "first": "2027-04-08",
@@ -3006,16 +3016,6 @@
           "tickets": "https://tickets.staatsoper-berlin.de/webshop/webticket/shop?language=de&production=1180",
           "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/2-chapters-love.13679/",
           "id": "staatsoper-unter-den-linden-2-chapters-love-2026-12-28"
-        },
-        {
-          "title": "Orpheus in der Unterwelt",
-          "theatre": "komische-oper-berlin",
-          "first": "2026-12-28",
-          "last": "2026-12-31",
-          "genre": "opera",
-          "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/orpheus-in-der-unterwelt/",
-          "page": "https://www.komische-oper-berlin.de/spielplan/a-z/orpheus-in-der-unterwelt/",
-          "id": "komische-oper-berlin-orpheus-in-der-unterwelt-2026-12-28"
         },
         {
           "title": "Hänsel und Gretel",
@@ -4020,6 +4020,16 @@
           "id": "teatro-celebrazioni-prima-della-prima-2027-02-06"
         },
         {
+          "title": "Bryan Adams – Bare Bones Live",
+          "theatre": "teatro-europauditorium",
+          "first": "2027-02-07",
+          "last": "2027-06-13",
+          "genre": "concert",
+          "tickets": "https://teatroeuropa.vivaticket.it/it/event/the-phantom-of-the-opera/321223",
+          "page": "https://teatroeuropa.it/stagione-26-27-bryan-adams-7-febbraio-2027/",
+          "id": "teatro-europauditorium-phantom-of-the-opera-2027-06-09"
+        },
+        {
           "title": "PFM – On The Road Again",
           "theatre": "teatro-europauditorium",
           "first": "2027-02-08",
@@ -4440,6 +4450,16 @@
           "id": "teatro-europauditorium-frida-opera-musical-2027-04-10"
         },
         {
+          "title": "E se domani…",
+          "theatre": "teatro-europauditorium",
+          "first": "2027-04-12",
+          "last": "2027-04-12",
+          "genre": "other",
+          "tickets": "https://teatroeuropa.vivaticket.it/it/event/panariello-e-se-domani/328496",
+          "page": "https://teatroeuropa.it/stagione-26-27-giorgio-panariello-12-aprile-2027/",
+          "id": "teatro-europauditorium-e-se-domani-2027-04-12"
+        },
+        {
           "title": "Così è se vi pare",
           "theatre": "arena-del-sole",
           "first": "2027-04-13",
@@ -4670,16 +4690,6 @@
           "id": "teatro-europauditorium-reunion-2027-05-22"
         },
         {
-          "title": "Phantom Of The Opera",
-          "theatre": "teatro-europauditorium",
-          "first": "2027-06-09",
-          "last": "2027-06-13",
-          "genre": "musical",
-          "tickets": "https://teatroeuropa.vivaticket.it/it/event/the-phantom-of-the-opera/321223",
-          "page": "https://teatroeuropa.it/stagione-26-27-phantom-of-the-opera-9-13-giugno-2027/",
-          "id": "teatro-europauditorium-phantom-of-the-opera-2027-06-09"
-        },
-        {
           "title": "Natasha, Pierre & The Great Comet of 1812",
           "theatre": "teatro-celebrazioni",
           "first": "2027-06-26",
@@ -4709,7 +4719,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -6397,16 +6407,6 @@
           "tickets": "https://schauspielhaus.de/stuecke/perfect-sky",
           "page": "https://schauspielhaus.de/stuecke/perfect-sky",
           "id": "deutsches-schauspielhaus-a-perfect-sky-2026-12-31"
-        },
-        {
-          "title": "Der Nussknacker",
-          "theatre": "hamburgische-staatsoper",
-          "first": "2027-01-01",
-          "last": "2027-01-01",
-          "genre": "dance",
-          "tickets": "https://hamburgballett.die-hamburgische-staatsoper.de/de/programm/ballett/201-der-nussknacker",
-          "page": "https://hamburgballett.die-hamburgische-staatsoper.de/de/programm/ballett/201-der-nussknacker",
-          "id": "hamburgische-staatsoper-der-nussknacker-2027-01-01"
         },
         {
           "title": "Fabian oder Der Gang vor die Hunde",
@@ -9068,7 +9068,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -10560,7 +10560,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
