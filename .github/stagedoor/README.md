@@ -25,3 +25,9 @@ Keep the id of a town and of a theatre for ever: the app remembers shows by them
 ## Running it
 
 From this directory, install the Beautiful Soup version in the workflow, run python3 -m unittest, then python3 refresh.py in a clean checkout. Use a fresh temporary directory for STAGEDOOR_CACHE for each independent run. The temporary cache is for the current run only. Treat page layout changes and new seasons as reasons to verify the selectors. Do not retry refusals or replace a missing date with a guess.
+
+## Lotteries and rush tickets
+
+stagedoor/lotteries.json is written by hand. No script reads or changes the offers: the operators do not allow it. Only a person opens their pages. For every entry looked at again, set `checked` to that day, then run `python3 lotteries_check.py ../../stagedoor/lotteries.json` and the tests. A null price or hour means that no official page states it, never a guess. Link to official pages; Telecharge and Broadway in Hollywood only to their front page.
+
+The daily job ends in red once an entry has not been checked for 35 days. The app hides its price and hours after 45 days and the entry after 120.

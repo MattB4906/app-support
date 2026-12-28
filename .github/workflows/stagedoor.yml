@@ -103,3 +103,8 @@ jobs:
           exit 1
       - name: Report a town that has not been checked for days
         run: python3 .github/stagedoor/validate.py stagedoor/shows.json 4
+      # The list of lotteries is written by hand: no operator allows scripts. This only reads its dates, and ends in red (which
+      # sends an email) once an entry has not been checked for 35 days. The app hides prices and hours after 45.
+      - name: Report lotteries that have not been checked for five weeks
+        if: ${{ !cancelled() }}
+        run: python3 .github/stagedoor/lotteries_check.py stagedoor/lotteries.json --max-age 35
