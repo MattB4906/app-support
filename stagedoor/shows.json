@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -172,6 +172,16 @@
           "page": "https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse"
         },
         {
+          "id": "teatro-alla-scala-otello-2026-12-29",
+          "title": "Otello",
+          "theatre": "teatro-alla-scala",
+          "first": "2026-12-29",
+          "last": "2027-01-05",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
+        },
+        {
           "id": "teatro-franco-parenti-age-pride-2026-12-31",
           "title": "Age Pride",
           "theatre": "teatro-franco-parenti",
@@ -260,26 +270,6 @@
           "genre": "other",
           "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4244282",
           "page": "https://www.teatromanzoni.it/eventi/buon-compleanno-raul/"
-        },
-        {
-          "id": "teatro-alla-scala-lo-schiaccianoci-2027-01-10",
-          "title": "Lo schiaccianoci",
-          "theatre": "teatro-alla-scala",
-          "first": "2027-01-03",
-          "last": "2027-01-13",
-          "genre": "dance",
-          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html",
-          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/balletto/lo-schiaccianoci.html"
-        },
-        {
-          "id": "teatro-alla-scala-otello-2026-12-29",
-          "title": "Otello",
-          "theatre": "teatro-alla-scala",
-          "first": "2027-01-05",
-          "last": "2027-01-05",
-          "genre": "opera",
-          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
-          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
         },
         {
           "id": "teatro-nazionale-usa-il-cervello-2027-01-05",
@@ -2030,6 +2020,26 @@
           "tickets": "https://ticket.elfo.org/selection/event/date?productId=10228687284513",
           "page": "https://www.elfo.org/spettacoli/2026-2027/pierino-e-il-lupo.htm",
           "id": "teatro-elfo-puccini-pierino-e-il-lupo-2027-04-11"
+        },
+        {
+          "title": "LE NOSTRE DONNE",
+          "theatre": "teatro-carcano",
+          "first": "2027-04-13",
+          "last": "2027-04-18",
+          "genre": "play",
+          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/le-nostre-donne-bizzarri-paci-zavatteri-2627.htm#table",
+          "page": "https://www.teatrocarcano.com/eventi/2026-2027/le-nostre-donne-bizzarri-paci-zavatteri-2627.htm",
+          "id": "teatro-carcano-le-nostre-donne-2027-04-13"
+        },
+        {
+          "title": "Sabato, domenica e lunedì",
+          "theatre": "piccolo-teatro-strehler",
+          "first": "2027-04-13",
+          "last": "2027-04-24",
+          "genre": "play",
+          "tickets": "https://ticketshop.piccoloteatro.org/selection/event/date?lang=it&productId=10228685339675",
+          "page": "https://www.piccoloteatro.org/it/2026-2027/sabato-domenica-e-lunedi",
+          "id": "piccolo-teatro-strehler-sabato-domenica-e-lunedi-2027-04-13"
         }
       ]
     },
@@ -2041,7 +2051,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2911,6 +2921,16 @@
           "tickets": "https://teatrodiroma.vivaticket.it/it/event/visita-al-padre/318961",
           "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/visita-al-padre/",
           "id": "teatro-valle-visita-al-padre-2027-04-08"
+        },
+        {
+          "title": "Lettera di una sconosciuta",
+          "theatre": "teatro-india",
+          "first": "2027-04-13",
+          "last": "2027-04-18",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/lettera-di-una-sconosciuta/319254",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/lettera-di-una-sconosciuta/",
+          "id": "teatro-india-lettera-di-una-sconosciuta-2027-04-13"
         }
       ]
     },
@@ -2922,7 +2942,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -3076,6 +3096,16 @@
           "tickets": "https://tickets.staatsoper-berlin.de/webshop/webticket/shop?language=de&production=983",
           "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/",
           "id": "staatsoper-unter-den-linden-tosca-2027-01-08"
+        },
+        {
+          "title": "Echnaton (Akhnaten)",
+          "theatre": "komische-oper-berlin",
+          "first": "2027-01-09",
+          "last": "2027-02-20",
+          "genre": "opera",
+          "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/akhnaten-echnaton/",
+          "page": "https://www.komische-oper-berlin.de/spielplan/a-z/akhnaten-echnaton/",
+          "id": "komische-oper-berlin-echnaton-akhnaten-2027-01-09"
         },
         {
           "title": "Nixon in China",
@@ -3677,7 +3707,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -4018,16 +4048,6 @@
           "tickets": "https://teatrocelebrazioni.vivaticket.it/it/event/filippo-bisciglia-prima-della-prima/306106",
           "page": "https://teatrocelebrazioni.it/stagione-26-27-filippo-bisciglia-6-febbraio-2027/",
           "id": "teatro-celebrazioni-prima-della-prima-2027-02-06"
-        },
-        {
-          "title": "Bryan Adams – Bare Bones Live",
-          "theatre": "teatro-europauditorium",
-          "first": "2027-02-07",
-          "last": "2027-06-13",
-          "genre": "concert",
-          "tickets": "https://teatroeuropa.vivaticket.it/it/event/the-phantom-of-the-opera/321223",
-          "page": "https://teatroeuropa.it/stagione-26-27-bryan-adams-7-febbraio-2027/",
-          "id": "teatro-europauditorium-phantom-of-the-opera-2027-06-09"
         },
         {
           "title": "PFM – On The Road Again",
@@ -4690,6 +4710,16 @@
           "id": "teatro-europauditorium-reunion-2027-05-22"
         },
         {
+          "title": "Phantom Of The Opera",
+          "theatre": "teatro-europauditorium",
+          "first": "2027-06-09",
+          "last": "2027-06-13",
+          "genre": "musical",
+          "tickets": "https://teatroeuropa.vivaticket.it/it/event/the-phantom-of-the-opera/321223",
+          "page": "https://teatroeuropa.it/stagione-26-27-phantom-of-the-opera-9-13-giugno-2027/",
+          "id": "teatro-europauditorium-phantom-of-the-opera-2027-06-09"
+        },
+        {
           "title": "Natasha, Pierre & The Great Comet of 1812",
           "theatre": "teatro-celebrazioni",
           "first": "2027-06-26",
@@ -4719,7 +4749,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -5636,6 +5666,16 @@
           "id": "teatro-cartiere-carrara-angelo-duro-2027-03-25"
         },
         {
+          "title": "Mozart Requiem - Giulio Prandi",
+          "theatre": "teatro-del-maggio-musicale-fiorentino",
+          "first": "2027-03-26",
+          "last": "2027-03-26",
+          "genre": "concert",
+          "tickets": "https://www.vivaticket.com/it/ticket/mozart-requiem-giulio-prandi/307002",
+          "page": "https://www.maggiofiorentino.com/events/mozart-requiem-giulio-prandi",
+          "id": "teatro-del-maggio-musicale-fiorentino-mozart-requiem-giulio-prandi-2027-03-26"
+        },
+        {
           "title": "The Horse of Jenin",
           "theatre": "teatro-puccini-firenze",
           "first": "2027-03-31",
@@ -6215,7 +6255,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -7258,7 +7298,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -8338,7 +8378,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9003,7 +9043,7 @@
           "theatre": "teatro-espanol-salon-de-los-balcones",
           "first": "2027-06-10",
           "last": "2027-06-27",
-          "genre": "play",
+          "genre": "other",
           "tickets": "https://tienda.madrid-destino.com/es/teatro-espanol/mi-vida",
           "page": "https://www.teatroespanol.es/mi-vida",
           "id": "teatro-espanol-salon-de-los-balcones-mi-vida-2027-06-10"
@@ -9068,7 +9108,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9919,7 +9959,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10560,7 +10600,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10701,7 +10741,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -12343,7 +12383,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12897,7 +12937,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -12929,16 +12969,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Abbadream",
-          "theatre": "teatro-nuovo-verona",
-          "first": "2026-12-28",
-          "last": "2026-12-28",
-          "genre": "other",
-          "tickets": "https://www.ticketone.it/event/abbadream-teatro-nuovo-21548771/",
-          "page": "https://www.teatrostabileverona.it/event/abbadream/",
-          "id": "teatro-nuovo-verona-abbadream-2026-12-28"
-        },
         {
           "title": "Il Lago dei Cigni",
           "theatre": "teatro-filarmonico-verona",
@@ -13340,7 +13370,7 @@
           "id": "teatro-nuovo-verona-il-genio-italiano-2027-04-01"
         },
         {
-          "title": "Giovanna dei disoccupati – Un apocrifo brechtiano",
+          "title": "Natalino Balasso – Giovanna dei disoccupati: Un apocrifo brechtiano",
           "theatre": "teatro-nuovo-verona",
           "first": "2027-04-02",
           "last": "2027-04-02",
