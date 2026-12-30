@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -172,16 +172,6 @@
           "page": "https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse"
         },
         {
-          "id": "teatro-alla-scala-otello-2026-12-29",
-          "title": "Otello",
-          "theatre": "teatro-alla-scala",
-          "first": "2026-12-29",
-          "last": "2027-01-05",
-          "genre": "opera",
-          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
-          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
-        },
-        {
           "id": "teatro-franco-parenti-age-pride-2026-12-31",
           "title": "Age Pride",
           "theatre": "teatro-franco-parenti",
@@ -250,6 +240,16 @@
           "genre": "play",
           "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449789",
           "page": "https://teatrofrancoparenti.it/spettacolo/il-gatto-con-gli-stivali/"
+        },
+        {
+          "id": "teatro-alla-scala-otello-2026-12-29",
+          "title": "Otello",
+          "theatre": "teatro-alla-scala",
+          "first": "2027-01-02",
+          "last": "2027-01-05",
+          "genre": "opera",
+          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
+          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
         },
         {
           "id": "teatro-franco-parenti-terzo-tempo-2027-01-02",
@@ -2942,7 +2942,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -3096,16 +3096,6 @@
           "tickets": "https://tickets.staatsoper-berlin.de/webshop/webticket/shop?language=de&production=983",
           "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/",
           "id": "staatsoper-unter-den-linden-tosca-2027-01-08"
-        },
-        {
-          "title": "Echnaton (Akhnaten)",
-          "theatre": "komische-oper-berlin",
-          "first": "2027-01-09",
-          "last": "2027-02-20",
-          "genre": "opera",
-          "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/akhnaten-echnaton/",
-          "page": "https://www.komische-oper-berlin.de/spielplan/a-z/akhnaten-echnaton/",
-          "id": "komische-oper-berlin-echnaton-akhnaten-2027-01-09"
         },
         {
           "title": "Nixon in China",
@@ -6255,7 +6245,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -6397,16 +6387,6 @@
           "tickets": "https://schauspielhaus.de/stuecke/medea-korinth",
           "page": "https://schauspielhaus.de/stuecke/medea-korinth",
           "id": "deutsches-schauspielhaus-medea-in-korinth-2026-12-28"
-        },
-        {
-          "title": "KDK Stand Up",
-          "theatre": "st-pauli-theater",
-          "first": "2026-12-29",
-          "last": "2026-12-29",
-          "genre": "other",
-          "tickets": "https://tickets.st-pauli-theater.de/webshop/webticket/shop?production=649",
-          "page": "https://www.st-pauli-theater.de/programm/kdk-stand-up/",
-          "id": "st-pauli-theater-kdk-stand-up-2026-12-29"
         },
         {
           "title": "Männerbeschaffungsmaßnahmen",
@@ -7298,7 +7278,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -7547,6 +7527,16 @@
           "tickets": "https://www.scr.org/plays/productions/26-27-season/the-importance-of-being-earnest/#tickets",
           "page": "https://www.scr.org/plays/productions/26-27-season/the-importance-of-being-earnest/",
           "id": "south-coast-repertory-the-importance-of-being-earnest-2027-01-23"
+        },
+        {
+          "title": "The Last Tape",
+          "theatre": "redcat",
+          "first": "2027-01-28",
+          "last": "2027-01-30",
+          "genre": "play",
+          "tickets": "https://ci.ovationtix.com/34348/production/1291503",
+          "page": "https://www.redcat.org/events/last-tape",
+          "id": "redcat-the-last-tape-2027-01-28"
         },
         {
           "title": "A Night of Comedy and Music with Michael Winslow",
@@ -8378,7 +8368,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9043,7 +9033,7 @@
           "theatre": "teatro-espanol-salon-de-los-balcones",
           "first": "2027-06-10",
           "last": "2027-06-27",
-          "genre": "other",
+          "genre": "play",
           "tickets": "https://tienda.madrid-destino.com/es/teatro-espanol/mi-vida",
           "page": "https://www.teatroespanol.es/mi-vida",
           "id": "teatro-espanol-salon-de-los-balcones-mi-vida-2027-06-10"
@@ -9959,7 +9949,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10741,7 +10731,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -10803,16 +10793,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Lo Schiaccianoci",
-          "theatre": "teatro-regio-torino",
-          "first": "2026-12-18",
-          "last": "2026-12-29",
-          "genre": "dance",
-          "tickets": "https://teatroregiotorino.vivaticket.it/ita/event/teatro-regio-di-torino/307845",
-          "page": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/lo-schiaccianoci",
-          "id": "teatro-regio-torino-lo-schiaccianoci-2026-12-18"
-        },
         {
           "title": "A Qualcuno Piace Caldo",
           "theatre": "teatro-gioiello-torino",
@@ -12383,7 +12363,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "theatres": [
         {
           "id": "teatro-la-fenice",
