@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -212,16 +212,6 @@
           "page": "https://www.teatrocarcano.com/eventi/2026-2027/gioele-dix-late-night-show-2627.htm"
         },
         {
-          "id": "teatro-franco-parenti-terzo-tempo-2026-12-31",
-          "title": "Terzo Tempo",
-          "theatre": "teatro-franco-parenti",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "play",
-          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968850",
-          "page": "https://teatrofrancoparenti.it/spettacolo/terzo-tempo/"
-        },
-        {
           "id": "teatro-franco-parenti-age-pride-2027-01-02",
           "title": "Age Pride",
           "theatre": "teatro-franco-parenti",
@@ -246,7 +236,7 @@
           "title": "Otello",
           "theatre": "teatro-alla-scala",
           "first": "2027-01-02",
-          "last": "2027-01-05",
+          "last": "2027-01-02",
           "genre": "opera",
           "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
           "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
@@ -932,6 +922,16 @@
           "page": "https://www.elfo.org/spettacoli/2026-2027/figli-d-anima.htm"
         },
         {
+          "title": "Avengersers Boomsday e Principesse 2027",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-06",
+          "last": "2027-02-06",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4245256",
+          "page": "https://www.teatromanzoni.it/eventi/avengersers-boomsday-e-principesse-2027/",
+          "id": "teatro-manzoni-avengersers-boomsday-e-principesse-2027-2027-02-06"
+        },
+        {
           "id": "piccolo-teatro-studio-melato-guida-pratica-per-orientarsi-nella-selva-oscura-2027-02-06",
           "title": "Guida pratica per orientarsi nella selva oscura",
           "theatre": "piccolo-teatro-studio-melato",
@@ -1320,6 +1320,16 @@
           "genre": "play",
           "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449802",
           "page": "https://teatrofrancoparenti.it/spettacolo/amici-impossibili/"
+        },
+        {
+          "title": "Il viaggio di Nemo",
+          "theatre": "teatro-manzoni",
+          "first": "2027-02-27",
+          "last": "2027-02-27",
+          "genre": "other",
+          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4245257",
+          "page": "https://www.teatromanzoni.it/eventi/il-viaggio-di-nemo/",
+          "id": "teatro-manzoni-il-viaggio-di-nemo-2027-02-27"
         },
         {
           "id": "teatro-alla-scala-igor-levit-beethoven-i-2027-02-28",
@@ -2051,7 +2061,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2153,16 +2163,6 @@
           "genre": "play",
           "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=869",
           "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/"
-        },
-        {
-          "id": "teatro-valle-dialoghi-sinfonici-operette-2026-12-29",
-          "title": "Dialoghi sinfonici – Operette",
-          "theatre": "teatro-valle",
-          "first": "2026-12-29",
-          "last": "2026-12-30",
-          "genre": "concert",
-          "tickets": "https://teatrodiroma.vivaticket.it/it/event/operette-le-grandi-melodie-di-franz-lehar/328411",
-          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/dialoghi-sinfonici-operette/"
         },
         {
           "title": "SPECIALE CAPODANNO: ASSASSINIO SULL’ORIENT EXPRESS",
@@ -2931,6 +2931,26 @@
           "tickets": "https://teatrodiroma.vivaticket.it/it/event/lettera-di-una-sconosciuta/319254",
           "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/lettera-di-una-sconosciuta/",
           "id": "teatro-india-lettera-di-una-sconosciuta-2027-04-13"
+        },
+        {
+          "title": "L’angelo del focolare",
+          "theatre": "teatro-argentina",
+          "first": "2027-04-14",
+          "last": "2027-04-25",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/l-angelo-del-focolare/319280",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/langelo-del-focolare/",
+          "id": "teatro-argentina-l-angelo-del-focolare-2027-04-14"
+        },
+        {
+          "title": "SCHEDA BIANCA",
+          "theatre": "teatro-ambra-jovinelli",
+          "first": "2027-04-14",
+          "last": "2027-04-25",
+          "genre": "play",
+          "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/scheda-bianca/303762",
+          "page": "https://www.ambrajovinelli.org/scheda-bianca-dal-14-al-25-aprile-2027/",
+          "id": "teatro-ambra-jovinelli-scheda-bianca-2027-04-14"
         }
       ]
     },
@@ -2942,7 +2962,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -2967,16 +2987,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Bretter, die die Welt bedeuten",
-          "theatre": "komische-oper-berlin",
-          "first": "2026-12-26",
-          "last": "2026-12-30",
-          "genre": "musical",
-          "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/bretter-die-die-welt-bedeuten/",
-          "page": "https://www.komische-oper-berlin.de/spielplan/a-z/bretter-die-die-welt-bedeuten/",
-          "id": "komische-oper-berlin-bretter-die-die-welt-bedeuten-2026-12-26"
-        },
         {
           "title": "Die Zauberflöte",
           "theatre": "staatsoper-unter-den-linden",
@@ -3066,16 +3076,6 @@
           "tickets": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/",
           "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/",
           "id": "staatsoper-unter-den-linden-konzert-zum-jahreswechsel-2026-12-31"
-        },
-        {
-          "title": "HOPPla, jetzt komm ich!",
-          "theatre": "komische-oper-berlin",
-          "first": "2027-01-01",
-          "last": "2027-01-01",
-          "genre": "concert",
-          "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/neujahrskonzert/",
-          "page": "https://www.komische-oper-berlin.de/spielplan/a-z/neujahrskonzert/",
-          "id": "komische-oper-berlin-hoppla-jetzt-komm-ich-2027-01-01"
         },
         {
           "title": "La traviata",
@@ -3697,7 +3697,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -4580,6 +4580,16 @@
           "id": "teatro-celebrazioni-odio-l-estate-2027-04-23"
         },
         {
+          "title": "Live nei Teatri 2027",
+          "theatre": "teatro-celebrazioni",
+          "first": "2027-04-27",
+          "last": "2027-04-27",
+          "genre": "other",
+          "tickets": "https://teatrocelebrazioni.vivaticket.it/it/event/francesca-michielin-live-nei-teatri-2027/329247",
+          "page": "https://teatrocelebrazioni.it/stagione-26-27-francesca-michielin-27-aprile-2027/",
+          "id": "teatro-celebrazioni-live-nei-teatri-2027-2027-04-27"
+        },
+        {
           "title": "Marco Masini – Teatri 2027",
           "theatre": "teatro-europauditorium",
           "first": "2027-04-27",
@@ -4608,6 +4618,16 @@
           "tickets": "https://teatrocelebrazioni.vivaticket.it/it/event/long-live-the-queen-il-grande-tributo-queen/324929",
           "page": "https://teatrocelebrazioni.it/stagione-26-27-long-live-the-queen-29-aprile-2027/",
           "id": "teatro-celebrazioni-long-live-the-queen-2027-04-29"
+        },
+        {
+          "title": "Retrofuturo",
+          "theatre": "teatro-celebrazioni",
+          "first": "2027-05-04",
+          "last": "2027-05-04",
+          "genre": "play",
+          "tickets": "https://teatrocelebrazioni.vivaticket.it/it/event/retrofuturo/329252",
+          "page": "https://teatrocelebrazioni.it/retrofuturo-4-maggio-2027/",
+          "id": "teatro-celebrazioni-retrofuturo-2027-05-04"
         },
         {
           "title": "Fotofinish",
@@ -4739,7 +4759,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -4854,16 +4874,6 @@
           "tickets": "https://www.ticketone.it/event/alessandro-paci-non-solo-barzellette-teatro-cartiere-carrara-extuscanyhall-21520127/",
           "page": "https://www.teatrocartierecarrara.it/eventi/alessandro-paci/",
           "id": "teatro-cartiere-carrara-alessandro-paci-2027-01-05"
-        },
-        {
-          "title": "Beatrice Rana",
-          "theatre": "teatro-del-maggio-musicale-fiorentino",
-          "first": "2027-01-09",
-          "last": "2027-01-09",
-          "genre": "concert",
-          "tickets": "https://maggiofiorentino.vivaticket.it/it/event/beatrice-rana-pianoforte/314024",
-          "page": "https://www.maggiofiorentino.com/events/beatrice-rana",
-          "id": "teatro-del-maggio-musicale-fiorentino-beatrice-rana-2027-01-09"
         },
         {
           "title": "Mistero buffo",
@@ -5656,16 +5666,6 @@
           "id": "teatro-cartiere-carrara-angelo-duro-2027-03-25"
         },
         {
-          "title": "Mozart Requiem - Giulio Prandi",
-          "theatre": "teatro-del-maggio-musicale-fiorentino",
-          "first": "2027-03-26",
-          "last": "2027-03-26",
-          "genre": "concert",
-          "tickets": "https://www.vivaticket.com/it/ticket/mozart-requiem-giulio-prandi/307002",
-          "page": "https://www.maggiofiorentino.com/events/mozart-requiem-giulio-prandi",
-          "id": "teatro-del-maggio-musicale-fiorentino-mozart-requiem-giulio-prandi-2027-03-26"
-        },
-        {
           "title": "The Horse of Jenin",
           "theatre": "teatro-puccini-firenze",
           "first": "2027-03-31",
@@ -6245,7 +6245,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -6357,16 +6357,6 @@
           "tickets": "https://schauspielhaus.de/stuecke/kabale-und-liebe-allerdings-mit-anderem-text-und-auch-anderer-melodie",
           "page": "https://schauspielhaus.de/stuecke/kabale-und-liebe-allerdings-mit-anderem-text-und-auch-anderer-melodie",
           "id": "deutsches-schauspielhaus-kabale-und-liebe-allerdings-mit-anderem-text-und-auch-anderer-melodie-2026-12-27"
-        },
-        {
-          "title": "La bohème",
-          "theatre": "hamburgische-staatsoper",
-          "first": "2026-12-28",
-          "last": "2026-12-30",
-          "genre": "opera",
-          "tickets": "https://www.die-hamburgische-staatsoper.de/de/programm/oper/368-la-boheme",
-          "page": "https://www.die-hamburgische-staatsoper.de/de/programm/oper/368-la-boheme",
-          "id": "hamburgische-staatsoper-la-boheme-2026-12-28"
         },
         {
           "title": "Medea in Kolchis",
@@ -7278,7 +7268,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -8368,7 +8358,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9098,7 +9088,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9177,15 +9167,6 @@
           "tickets": "https://www.azzurroservice.net/biglietti/versi-proibiti/",
           "page": "https://www.teatrobellini.it/spettacolo/versi-proibiti-stagione26-27/",
           "id": "piccolo-bellini-napoli-versi-proibiti-2026-12-22"
-        },
-        {
-          "title": "Gianni Fiorellino",
-          "theatre": "teatro-troisi-napoli",
-          "first": "2026-12-25",
-          "last": "2026-12-30",
-          "genre": "concert",
-          "tickets": "https://www.etes.it/sale/calendar/100290/GIANNI+FIORELLINO+IN+CONCERTO",
-          "id": "teatro-troisi-napoli-gianni-fiorellino-2026-12-25"
         },
         {
           "title": "Vivavoce",
@@ -9949,7 +9930,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10590,7 +10571,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10731,7 +10712,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -12363,7 +12344,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12917,7 +12898,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -12950,14 +12931,14 @@
       ],
       "shows": [
         {
-          "title": "Il Lago dei Cigni",
+          "title": "Il Lago dei Cigni 2026",
           "theatre": "teatro-filarmonico-verona",
           "first": "2026-12-31",
           "last": "2026-12-31",
           "genre": "dance",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
-          "id": "teatro-filarmonico-verona-il-lago-dei-cigni-2026-12-31"
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/il-lado-dei-cigni-2026/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/il-lado-dei-cigni-2026/",
+          "id": "teatro-filarmonico-verona-il-lago-dei-cigni-2026-2026-12-31"
         },
         {
           "title": "A Christmas Carol",
@@ -13055,8 +13036,8 @@
           "first": "2027-01-17",
           "last": "2027-01-24",
           "genre": "opera",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/il-ratto-dal-serraglio/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/il-ratto-dal-serraglio/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/il-ratto-dal-serraglio/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/il-ratto-dal-serraglio/",
           "id": "teatro-filarmonico-verona-il-ratto-dal-serraglio-2027-01-17"
         },
         {
@@ -13105,8 +13086,8 @@
           "first": "2027-01-29",
           "last": "2027-01-29",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/brahms-un-requiem-tedesco/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/brahms-un-requiem-tedesco/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/brahms-un-requiem-tedesco/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/brahms-un-requiem-tedesco/",
           "id": "teatro-filarmonico-verona-brahms-un-requiem-tedesco-2027-01-29"
         },
         {
@@ -13145,8 +13126,8 @@
           "first": "2027-02-05",
           "last": "2027-02-06",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/mahler-il-canto-della-terra/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/mahler-il-canto-della-terra/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/mahler-il-canto-della-terra/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/mahler-il-canto-della-terra/",
           "id": "teatro-filarmonico-verona-mahler-il-canto-della-terra-2027-02-05"
         },
         {
@@ -13175,8 +13156,8 @@
           "first": "2027-02-12",
           "last": "2027-02-13",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/respighi-fontane-di-roma/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/respighi-fontane-di-roma/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/respighi-fontane-di-roma/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/respighi-fontane-di-roma/",
           "id": "teatro-filarmonico-verona-respighi-fontane-di-roma-2027-02-12"
         },
         {
@@ -13265,8 +13246,8 @@
           "first": "2027-03-14",
           "last": "2027-03-21",
           "genre": "opera",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/alzira/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/alzira/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/alzira/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/alzira/",
           "id": "teatro-filarmonico-verona-alzira-2027-03-14"
         },
         {
@@ -13365,8 +13346,8 @@
           "first": "2027-04-02",
           "last": "2027-04-03",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/cajkovskij-variazioni-rococo/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/cajkovskij-variazioni-rococo/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/cajkovskij-variazioni-rococo/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/cajkovskij-variazioni-rococo/",
           "id": "teatro-filarmonico-verona-cajkovskij-variazioni-rococo-2027-04-02"
         },
         {
@@ -13405,7 +13386,7 @@
           "first": "2027-04-06",
           "last": "2027-04-10",
           "genre": "play",
-          "tickets": "https://www.boxol.it/next/en/BoxofficeLive/events/631857/events-contrazioni-pericolose-roco-muoz-morales",
+          "tickets": "https://www.boxol.it/next/it/boxofficelive/events/631857/eventi-contrazioni-pericolose-roco-muoz-morales",
           "page": "https://www.teatrostabileverona.it/event/contrazioni-pericolose/2027-04-06/",
           "id": "teatro-nuovo-verona-contrazioni-pericolose-2027-04-06"
         },
@@ -13425,8 +13406,8 @@
           "first": "2027-04-11",
           "last": "2027-04-18",
           "genre": "opera",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/fidelio/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/fidelio/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/fidelio/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/fidelio/",
           "id": "teatro-filarmonico-verona-fidelio-2027-04-11"
         },
         {
@@ -13475,8 +13456,8 @@
           "first": "2027-04-23",
           "last": "2027-04-24",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/schumann-concerto/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/schumann-concerto/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/schumann-concerto/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/schumann-concerto/",
           "id": "teatro-filarmonico-verona-schumann-concerto-2027-04-23"
         },
         {
@@ -13495,8 +13476,8 @@
           "first": "2027-04-30",
           "last": "2027-05-01",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/wagner-parsifal-suite/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/wagner-parsifal-suite/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/wagner-parsifal-suite/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/wagner-parsifal-suite/",
           "id": "teatro-filarmonico-verona-wagner-parsifal-suite-2027-04-30"
         },
         {
@@ -13505,8 +13486,8 @@
           "first": "2027-05-07",
           "last": "2027-05-08",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/stravinsky-sagra-della-primavera/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/stravinsky-sagra-della-primavera/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/stravinsky-sagra-della-primavera/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/stravinsky-sagra-della-primavera/",
           "id": "teatro-filarmonico-verona-stravinsky-sagra-della-primavera-2027-05-07"
         },
         {
@@ -13515,8 +13496,8 @@
           "first": "2027-05-14",
           "last": "2027-05-15",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/rach-2/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/rach-2/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/rach-2/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/rach-2/",
           "id": "teatro-filarmonico-verona-rach-2-2027-05-14"
         },
         {
@@ -13525,8 +13506,8 @@
           "first": "2027-05-21",
           "last": "2027-05-22",
           "genre": "concert",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/2027/beethoven-concerto-per-violino/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/2027/beethoven-concerto-per-violino/",
+          "tickets": "https://www.arena.it/teatro-filarmonico-verona/beethoven-concerto-per-violino/",
+          "page": "https://www.arena.it/teatro-filarmonico-verona/beethoven-concerto-per-violino/",
           "id": "teatro-filarmonico-verona-beethoven-concerto-per-violino-2027-05-21"
         },
         {
