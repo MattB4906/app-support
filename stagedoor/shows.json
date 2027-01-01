@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -172,16 +172,6 @@
           "page": "https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse"
         },
         {
-          "id": "teatro-franco-parenti-age-pride-2026-12-31",
-          "title": "Age Pride",
-          "theatre": "teatro-franco-parenti",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "play",
-          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968851",
-          "page": "https://teatrofrancoparenti.it/spettacolo/age-pride/"
-        },
-        {
           "id": "teatro-degli-arcimboldi-angelo-pintus-loro-non-sanno-niente-2026-12-31",
           "title": "Angelo Pintus – Loro non sanno niente",
           "theatre": "teatro-degli-arcimboldi",
@@ -190,26 +180,6 @@
           "genre": "other",
           "tickets": "https://teatroarcimboldi.eventim-inhouse.it/webshop/webticket/shop?production=648",
           "page": "https://www.teatroarcimboldi.it/fat-event/angelo-pintus-loro-non-sanno-niente/?sd=1798751700&ed=1798757940"
-        },
-        {
-          "id": "teatro-franco-parenti-confesso-che-ho-vissuto-2026-12-31",
-          "title": "Confesso che ho vissuto",
-          "theatre": "teatro-franco-parenti",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "play",
-          "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228708968849",
-          "page": "https://teatrofrancoparenti.it/spettacolo/confesso-che-ho-vissuto/"
-        },
-        {
-          "id": "teatro-carcano-gioele-dix-late-night-show-chi-ride-a-capodanno-2026-12-31",
-          "title": "Gioele Dix Late Night Show – Chi ride a Capodanno…",
-          "theatre": "teatro-carcano",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://www.teatrocarcano.com/eventi/2026-2027/gioele-dix-late-night-show-2627.htm#table",
-          "page": "https://www.teatrocarcano.com/eventi/2026-2027/gioele-dix-late-night-show-2627.htm"
         },
         {
           "id": "teatro-franco-parenti-age-pride-2027-01-02",
@@ -230,16 +200,6 @@
           "genre": "play",
           "tickets": "https://ticketing.teatrofrancoparenti.it/selection/event/date?productId=10228706449789",
           "page": "https://teatrofrancoparenti.it/spettacolo/il-gatto-con-gli-stivali/"
-        },
-        {
-          "id": "teatro-alla-scala-otello-2026-12-29",
-          "title": "Otello",
-          "theatre": "teatro-alla-scala",
-          "first": "2027-01-02",
-          "last": "2027-01-02",
-          "genre": "opera",
-          "tickets": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html",
-          "page": "https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html"
         },
         {
           "id": "teatro-franco-parenti-terzo-tempo-2027-01-02",
@@ -2061,7 +2021,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2163,16 +2123,6 @@
           "genre": "play",
           "tickets": "https://teatro-brancaccio.eventim-inhouse.de/ticketshop/webticket/shop?production=869",
           "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/"
-        },
-        {
-          "title": "SPECIALE CAPODANNO: ASSASSINIO SULL’ORIENT EXPRESS",
-          "theatre": "teatro-brancaccio",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://www.ticketone.it/event/assassinio-sullorient-express-teatro-brancaccio-22191692/",
-          "page": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/speciale-capodanno-assassinio-sullorient-express/",
-          "id": "teatro-brancaccio-speciale-capodanno-assassinio-sull-orient-express-2026-12-31"
         },
         {
           "id": "teatro-argentina-la-pazzia-di-re-giorgio-2027-01-09",
@@ -2951,6 +2901,16 @@
           "tickets": "https://teatroambrajovinelli.vivaticket.it/it/event/scheda-bianca/303762",
           "page": "https://www.ambrajovinelli.org/scheda-bianca-dal-14-al-25-aprile-2027/",
           "id": "teatro-ambra-jovinelli-scheda-bianca-2027-04-14"
+        },
+        {
+          "title": "Vita a rate",
+          "theatre": "teatro-torlonia",
+          "first": "2027-04-16",
+          "last": "2027-04-30",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/vita-a-rate/319294",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/vita-a-rate/",
+          "id": "teatro-torlonia-vita-a-rate-2027-04-16"
         }
       ]
     },
@@ -2962,7 +2922,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -3697,7 +3657,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -3738,26 +3698,6 @@
           "tickets": "https://teatrocelebrazioni.vivaticket.it/it/event/vito-classescion/306120",
           "page": "https://teatrocelebrazioni.it/stagione-26-27-vito-29-31-dic-e-2-3-gen/",
           "id": "teatro-celebrazioni-classescion-2026-12-29"
-        },
-        {
-          "title": "Titizé",
-          "theatre": "arena-del-sole",
-          "first": "2026-12-29",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://emiliaromagnateatro.vivaticket.it/it/event/titize-a-venetian-dream/306498",
-          "page": "https://bologna.emiliaromagnateatro.com/spettacolo/titize/",
-          "id": "arena-del-sole-titize-2026-12-29"
-        },
-        {
-          "title": "Gran varietà di Capodanno",
-          "theatre": "teatro-europauditorium",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://teatroeuropa.vivaticket.it/it/event/giuseppe-giacobazzi-gran-varieta/306887",
-          "page": "https://teatroeuropa.it/stagione-26-27-gran-varieta-di-capodanno-31-dicembre-2026/",
-          "id": "teatro-europauditorium-gran-varieta-di-capodanno-2026-12-31"
         },
         {
           "title": "Bubbles Revolution",
@@ -4759,7 +4699,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -4826,16 +4766,6 @@
           "id": "teatro-della-pergola-ritorno-a-casa-gori-2026-12-29"
         },
         {
-          "title": "Finale e Gran Finale",
-          "theatre": "teatro-puccini-firenze",
-          "first": "2026-12-30",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://www.ticketone.it/eventseries/banda-osiris-finale-e-gran-finale-4157573/",
-          "page": "https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/",
-          "id": "teatro-puccini-firenze-finale-e-gran-finale-2026-12-30"
-        },
-        {
           "title": "Disney Fantasia – Live in concert",
           "theatre": "teatro-del-maggio-musicale-fiorentino",
           "first": "2026-12-31",
@@ -4844,26 +4774,6 @@
           "tickets": "https://www.vivaticket.com/it/ticket/fantasia-live-in-concert/307171",
           "page": "https://www.maggiofiorentino.com/events/disney-fantasia-live-in-concert-2027",
           "id": "teatro-del-maggio-musicale-fiorentino-disney-fantasia-live-in-concert-2026-12-31"
-        },
-        {
-          "title": "La follia della libertà",
-          "theatre": "nuovo-rifredi-scena-aperta",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "play",
-          "tickets": "https://teatrodellatoscana.vivaticket.it/it/event/la-follia-della-liberta-speciale-capodanno-studi-sulla-follia-da-erasmo-da-rotterdam/326354",
-          "page": "https://www.teatrodellatoscana.it/it/evento/spettacolo/la-follia-della-liberta-rifredi",
-          "id": "nuovo-rifredi-scena-aperta-la-follia-della-liberta-2026-12-31"
-        },
-        {
-          "title": "Lo Show delle Stelle",
-          "theatre": "teatro-cartiere-carrara",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "concert",
-          "tickets": "https://www.ticketone.it/eventseries/speciale-capodanno-musica-dal-vivo-4258691/",
-          "page": "https://www.teatrocartierecarrara.it/eventi/lo-show-delle-stelle/",
-          "id": "teatro-cartiere-carrara-lo-show-delle-stelle-2026-12-31"
         },
         {
           "title": "Alessandro Paci",
@@ -6245,7 +6155,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -6309,16 +6219,6 @@
           "id": "deutsches-schauspielhaus-die-stadt-der-traumenden-bucher-2026-12-25"
         },
         {
-          "title": "Nacht-Tankstelle",
-          "theatre": "st-pauli-theater",
-          "first": "2026-12-25",
-          "last": "2026-12-31",
-          "genre": "musical",
-          "tickets": "https://tickets.st-pauli-theater.de/webshop/webticket/shop?production=639",
-          "page": "https://www.st-pauli-theater.de/programm/nacht-tankstelle-2/",
-          "id": "st-pauli-theater-nacht-tankstelle-2026-12-25"
-        },
-        {
           "title": "Ein Sommer in Niendorf",
           "theatre": "deutsches-schauspielhaus",
           "first": "2026-12-26",
@@ -6327,16 +6227,6 @@
           "tickets": "https://schauspielhaus.de/stuecke/ein-sommer-niendorf",
           "page": "https://schauspielhaus.de/stuecke/ein-sommer-niendorf",
           "id": "deutsches-schauspielhaus-ein-sommer-in-niendorf-2026-12-26"
-        },
-        {
-          "title": "Il barbiere di Siviglia",
-          "theatre": "hamburgische-staatsoper",
-          "first": "2026-12-26",
-          "last": "2026-12-31",
-          "genre": "opera",
-          "tickets": "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1909-il-barbiere-di-siviglia",
-          "page": "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1909-il-barbiere-di-siviglia",
-          "id": "hamburgische-staatsoper-il-barbiere-di-siviglia-2026-12-26"
         },
         {
           "title": "Das Adressbuch",
@@ -7268,7 +7158,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -8358,7 +8248,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -9088,7 +8978,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9930,7 +9820,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10571,7 +10461,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10582,16 +10472,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Concerto di Fine Anno",
-          "theatre": "teatro-verdi-trieste",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "concert",
-          "tickets": "https://www.vivaticket.com/it/ticket/conc-di-fine-anno-2026/308252",
-          "page": "https://www.teatroverdi-trieste.com/it/spettacoli/concerto-di-fine-anno-2/",
-          "id": "teatro-verdi-trieste-concerto-di-fine-anno-2026-12-31"
-        },
         {
           "title": "Don Giovanni",
           "theatre": "teatro-verdi-trieste",
@@ -10712,7 +10592,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -10783,16 +10663,6 @@
           "tickets": "https://www.teatrogioiellotorino.it/a-qualcuno-piace-caldo/",
           "page": "https://www.teatrogioiellotorino.it/a-qualcuno-piace-caldo/",
           "id": "teatro-gioiello-torino-a-qualcuno-piace-caldo-2026-12-26"
-        },
-        {
-          "title": "Heroes",
-          "theatre": "teatro-astra-torino",
-          "first": "2026-12-26",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://www.vivaticket.com/it/ticket/heroes/305180",
-          "page": "https://www.fondazionetpe.it/spettacoli/heroes/",
-          "id": "teatro-astra-torino-heroes-2026-12-26"
         },
         {
           "title": "Il medico dei pazzi",
@@ -12344,7 +12214,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12387,16 +12257,6 @@
           "tickets": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/",
           "page": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/",
           "id": "teatro-la-fenice-concerto-di-capodanno-2027-2026-12-29"
-        },
-        {
-          "title": "Le Betoneghe: Betoneghe D.O.C. (de origine casaina) - Speciale Capodanno 2026",
-          "theatre": "teatro-corso-mestre",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "other",
-          "tickets": "https://www.vivaticket.com/it/ticket/le-betoneghe-betoneghe-d-o-c-capodanno-2026/323027",
-          "page": "https://www.dalvivoeventi.it/spettacoli_view.asp?id=893",
-          "id": "teatro-corso-mestre-le-betoneghe-betoneghe-d-o-c-de-origine-casaina-speciale-capodanno-2026-2026-12-31"
         },
         {
           "title": "Concerto del Coro diretto da Elena Pierini",
@@ -12898,7 +12758,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -12930,16 +12790,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Il Lago dei Cigni 2026",
-          "theatre": "teatro-filarmonico-verona",
-          "first": "2026-12-31",
-          "last": "2026-12-31",
-          "genre": "dance",
-          "tickets": "https://www.arena.it/teatro-filarmonico-verona/il-lado-dei-cigni-2026/",
-          "page": "https://www.arena.it/teatro-filarmonico-verona/il-lado-dei-cigni-2026/",
-          "id": "teatro-filarmonico-verona-il-lago-dei-cigni-2026-2026-12-31"
-        },
         {
           "title": "A Christmas Carol",
           "theatre": "teatro-nuovo-verona",
@@ -13619,6 +13469,16 @@
           "tickets": "https://www.arena.it/arena-opera-festival/paganini-paradise/",
           "page": "https://www.arena.it/arena-opera-festival/paganini-paradise/",
           "id": "arena-di-verona-paganini-paradise-superlive-immersive-concert-2027-08-25"
+        },
+        {
+          "title": "Carmina Burana",
+          "theatre": "arena-di-verona",
+          "first": "2027-08-29",
+          "last": "2027-08-29",
+          "genre": "concert",
+          "tickets": "https://www.arena.it/arena-opera-festival/carmina-burana/",
+          "page": "https://www.arena.it/arena-opera-festival/carmina-burana/",
+          "id": "arena-di-verona-carmina-burana-2027-08-29"
         }
       ]
     }
