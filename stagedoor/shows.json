@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "towns": [
     {
       "id": "milano",
@@ -10,7 +10,7 @@
       "latitude": 45.464,
       "longitude": 9.19,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "name": "Piccolo Teatro Strehler",
@@ -120,16 +120,6 @@
           "genre": "play",
           "tickets": "https://www.ticketone.it/eventseries/il-piccolo-principe-4142305/",
           "page": "https://teatronazionale.it/produzione/il-piccolo-principe/"
-        },
-        {
-          "id": "teatro-manzoni-e-fuori-nevica-2026-12-15",
-          "title": "...e fuori nevica!",
-          "theatre": "teatro-manzoni",
-          "first": "2026-12-15",
-          "last": "2027-01-01",
-          "genre": "play",
-          "tickets": "https://www.teatromanzoni.it/acquista-online/?event=4152592",
-          "page": "https://www.teatromanzoni.it/eventi/e-fuori-nevica/"
         },
         {
           "id": "teatro-degli-arcimboldi-peter-pan-il-musical-2026-12-23",
@@ -2021,7 +2011,7 @@
       "latitude": 41.9,
       "longitude": 12.496,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "name": "Il Sistina",
@@ -2911,6 +2901,16 @@
           "tickets": "https://teatrodiroma.vivaticket.it/it/event/vita-a-rate/319294",
           "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/vita-a-rate/",
           "id": "teatro-torlonia-vita-a-rate-2027-04-16"
+        },
+        {
+          "title": "Il canto della sirena",
+          "theatre": "teatro-india",
+          "first": "2027-04-17",
+          "last": "2027-04-18",
+          "genre": "play",
+          "tickets": "https://teatrodiroma.vivaticket.it/it/event/il-canto-della-sirena/316815",
+          "page": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/il-canto-della-sirena/",
+          "id": "teatro-india-il-canto-della-sirena-2027-04-17"
         }
       ]
     },
@@ -2922,7 +2922,7 @@
       "latitude": 52.52,
       "longitude": 13.405,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "staatsoper-unter-den-linden",
@@ -2978,16 +2978,6 @@
           "id": "deutsche-oper-berlin-hansel-und-gretel-2026-12-27"
         },
         {
-          "title": "La Bohème",
-          "theatre": "staatsoper-unter-den-linden",
-          "first": "2026-12-27",
-          "last": "2027-01-02",
-          "genre": "opera",
-          "tickets": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/",
-          "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/",
-          "id": "staatsoper-unter-den-linden-la-boheme-2026-12-27"
-        },
-        {
           "title": "Madama Butterfly",
           "theatre": "komische-oper-berlin",
           "first": "2026-12-27",
@@ -3026,16 +3016,6 @@
           "tickets": "https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471",
           "page": "https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471",
           "id": "deutsche-oper-berlin-die-zauberflote-2026-12-30"
-        },
-        {
-          "title": "Konzert zum Jahreswechsel",
-          "theatre": "staatsoper-unter-den-linden",
-          "first": "2026-12-31",
-          "last": "2027-01-01",
-          "genre": "concert",
-          "tickets": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/",
-          "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/",
-          "id": "staatsoper-unter-den-linden-konzert-zum-jahreswechsel-2026-12-31"
         },
         {
           "title": "La traviata",
@@ -3316,16 +3296,6 @@
           "tickets": "https://www.komische-oper-berlin.de/spielplan/a-z/der-goldene-hahn/",
           "page": "https://www.komische-oper-berlin.de/spielplan/a-z/der-goldene-hahn/",
           "id": "komische-oper-berlin-der-goldene-hahn-2027-03-27"
-        },
-        {
-          "title": "Festtage-Konzert Staatskapelle Berlin",
-          "theatre": "staatsoper-unter-den-linden",
-          "first": "2027-03-28",
-          "last": "2027-03-28",
-          "genre": "concert",
-          "tickets": "https://www.staatsoper-berlin.de/de/veranstaltungen/festtage-konzert-staatskapelle-berlin.27777/",
-          "page": "https://www.staatsoper-berlin.de/de/veranstaltungen/festtage-konzert-staatskapelle-berlin.27777/",
-          "id": "staatsoper-unter-den-linden-festtage-konzert-staatskapelle-berlin-2027-03-28"
         },
         {
           "title": "Tosca",
@@ -3657,7 +3627,7 @@
       "latitude": 44.4949,
       "longitude": 11.3426,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "arena-del-sole",
@@ -4699,7 +4669,7 @@
       "latitude": 43.7696,
       "longitude": 11.2558,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-del-maggio-musicale-fiorentino",
@@ -6155,7 +6125,7 @@
       "latitude": 53.5511,
       "longitude": 9.9937,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "hamburgische-staatsoper",
@@ -7158,7 +7128,7 @@
       "latitude": 34.052,
       "longitude": -118.244,
       "radius": 60,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "pasadena-playhouse",
@@ -8248,7 +8218,7 @@
       "latitude": 40.4168,
       "longitude": -3.7038,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-de-la-comedia",
@@ -8978,7 +8948,7 @@
       "latitude": 40.8518,
       "longitude": 14.2681,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-mercadante",
@@ -9820,7 +9790,7 @@
       "latitude": 40.759,
       "longitude": -73.986,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "new-york-city-center",
@@ -10461,7 +10431,7 @@
       "latitude": 45.6495,
       "longitude": 13.7768,
       "radius": 20,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-verdi-trieste",
@@ -10592,7 +10562,7 @@
       "latitude": 45.0703,
       "longitude": 7.6869,
       "radius": 25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-carignano",
@@ -12214,7 +12184,7 @@
       "latitude": 45.4408,
       "longitude": 12.3155,
       "radius": 20,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-la-fenice",
@@ -12248,16 +12218,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "Concerto di Capodanno 2027",
-          "theatre": "teatro-la-fenice",
-          "first": "2026-12-29",
-          "last": "2027-01-01",
-          "genre": "concert",
-          "tickets": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/",
-          "page": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/",
-          "id": "teatro-la-fenice-concerto-di-capodanno-2027-2026-12-29"
-        },
         {
           "title": "Concerto del Coro diretto da Elena Pierini",
           "theatre": "teatro-malibran",
@@ -12758,7 +12718,7 @@
       "latitude": 45.4384,
       "longitude": 10.9916,
       "radius": 20,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "theatres": [
         {
           "id": "teatro-nuovo-verona",
@@ -12790,16 +12750,6 @@
         }
       ],
       "shows": [
-        {
-          "title": "A Christmas Carol",
-          "theatre": "teatro-nuovo-verona",
-          "first": "2027-01-01",
-          "last": "2027-01-01",
-          "genre": "musical",
-          "tickets": "https://www.ticketone.it/event/a-christmas-carol-musical-teatro-nuovo-21671950/",
-          "page": "https://www.teatrostabileverona.it/event/a-christmas-carol/",
-          "id": "teatro-nuovo-verona-a-christmas-carol-2027-01-01"
-        },
         {
           "title": "Luca Bono – L’illusionista",
           "theatre": "teatro-nuovo-verona",
